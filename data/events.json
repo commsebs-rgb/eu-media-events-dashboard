@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-11-28T14:23:03+00:00",
+  "last_updated_utc": "2026-11-29T14:25:17+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -1496,43 +1496,11 @@
       "venue": "",
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/federalism-a-route-to-complete-the-single-market/",
-      "description": "REGISTER HERE The single market is Europe’s biggest economic achievement, and it is still unfinished. IMF estimates suggest the non-tariff barriers left between member states work like a 45% tariff on goods and a 110% tariff on services. That is far higher than the 15% tariff the US now charges on European goods. The European Parliamentary Research Service puts the gain from completing the single market at between €651 billion and €1.1 trillion a year. So why, after more than thirty years, is the single market still incomplete? One answer blames how the Union is built. The treaties give the EU five exclusive competences and fifteen shared ones, so the line between Brussels and national capit",
+      "description": "This event is in-person only and will not be livestreamed. REGISTER HERE The single market is Europe’s biggest economic achievement, and it is still unfinished. IMF estimates suggest the non-tariff barriers left between member states work like a 45% tariff on goods and a 110% tariff on services. That is far higher than the 15% tariff the US now charges on European goods. The European Parliamentary Research Service puts the gain from completing the single market at between €651 billion and €1.1 trillion a year. So why, after more than thirty years, is the single market still incomplete? One answer blames how the Union is built. The treaties give the EU five exclusive competences and fifteen s",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
       "id": "f9485ff70a3fba11"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "POLITICO Health Care Summit 2026",
-      "date": "2026-12-01",
-      "date_text": "1–2 December 2026",
-      "end_date": "2026-12-02",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Health",
-      "url": "https://www.politico.eu/health-care-summit-2026/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        },
-        {
-          "name": "EFPIA",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8c798c8412cf3203"
     },
     {
       "organization": "Rapporteur",
