@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-11-29T14:25:17+00:00",
+  "last_updated_utc": "2026-11-30T17:13:35+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -45,6 +45,13 @@
           "confidence": "high"
         },
         {
+          "name": "Herbalife",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards/",
+          "extraction": "auto-section-logo",
+          "confidence": "high"
+        },
+        {
           "name": "EFFAS",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards/",
@@ -53,13 +60,6 @@
         },
         {
           "name": "Aboica",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards/",
-          "extraction": "auto-section-logo",
-          "confidence": "high"
-        },
-        {
-          "name": "Herbalife",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards/",
           "extraction": "auto-section-logo",
@@ -117,7 +117,7 @@
       "time_text": "9:00 am",
       "city": "Brussels",
       "venue": "TownHall Europe",
-      "category": "PM+ Talks",
+      "category": "Summits",
       "url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
@@ -239,6 +239,13 @@
           "confidence": "high"
         },
         {
+          "name": "Metalpackagingeurope",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
           "name": "Suez",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum/",
@@ -247,13 +254,6 @@
         },
         {
           "name": "Unesda",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        },
-        {
-          "name": "Metalpackagingeurope",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum/",
           "extraction": "auto-section-link-domain",
@@ -273,7 +273,7 @@
       "time_text": "9:00 am",
       "city": "Nicosia",
       "venue": "European Parliament Liaison Office",
-      "category": "PM+ Talks",
+      "category": "Summits",
       "url": "https://events.theparliamentmagazine.eu/event/cyprus-forward-shaping-eu-and-mediterranean-horizons/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
@@ -362,14 +362,14 @@
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
         {
-          "name": "GE Aerospace 25 11 38 277993",
+          "name": "Iru",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/european-industry-forum-2026/",
           "extraction": "auto-section-logo",
           "confidence": "high"
         },
         {
-          "name": "Iru",
+          "name": "GE Aerospace 25 11 38 277993",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/european-industry-forum-2026/",
           "extraction": "auto-section-logo",
@@ -396,7 +396,7 @@
       "time_text": "7:00 pm",
       "city": "Brussels",
       "venue": "Stanhope Hotel Brussels",
-      "category": "Policy Events",
+      "category": "Summits",
       "url": "https://events.theparliamentmagazine.eu/event/european-industry-forum-dinner/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [],
@@ -471,14 +471,14 @@
           "confidence": "high"
         },
         {
-          "name": "Microsoft",
+          "name": "Camparigroup",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/mep-awards-2026/",
           "extraction": "auto-section-link-domain",
           "confidence": "high"
         },
         {
-          "name": "Camparigroup",
+          "name": "Microsoft",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/mep-awards-2026/",
           "extraction": "auto-section-link-domain",
@@ -498,7 +498,7 @@
       "time_text": "8:30 am",
       "city": "Brussels",
       "venue": "TownHall Europe",
-      "category": "PM+ Talks",
+      "category": "Summits",
       "url": "https://events.theparliamentmagazine.eu/event/eu-presidency-forum-ireland/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
@@ -605,7 +605,7 @@
       "time_text": "6:30 pm",
       "city": "Brussels",
       "venue": "Café Luxembourg",
-      "category": "PM+ Talks",
+      "category": "Policy Events",
       "url": "https://events.theparliamentmagazine.eu/event/back-to-school-apa-reception/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
@@ -690,13 +690,6 @@
           "confidence": "high"
         },
         {
-          "name": "Brusselsclimateweek",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/brussels-climate-week/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        },
-        {
           "name": "Ecmwf",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/brussels-climate-week/",
@@ -705,6 +698,13 @@
         },
         {
           "name": "Fabasoft",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/brussels-climate-week/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
+          "name": "Brusselsclimateweek",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/brussels-climate-week/",
           "extraction": "auto-section-link-domain",
@@ -1393,7 +1393,7 @@
       "time_text": "9:00 am",
       "city": "Brussels",
       "venue": "Sparks",
-      "category": "Media Partner",
+      "category": "Policy Events",
       "url": "https://events.theparliamentmagazine.eu/event/2nd-european-bioeconomy-conference/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
@@ -1501,6 +1501,38 @@
       "confidence": "high",
       "source_official": true,
       "id": "f9485ff70a3fba11"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO Health Care Summit 2026",
+      "date": "2026-12-01",
+      "date_text": "1–2 December 2026",
+      "end_date": "2026-12-02",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Health",
+      "url": "https://www.politico.eu/health-care-summit-2026/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [
+        {
+          "name": "MedTech Europe",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        },
+        {
+          "name": "EFPIA",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "8c798c8412cf3203"
     },
     {
       "organization": "Rapporteur",
@@ -1685,7 +1717,7 @@
       "time_text": "",
       "city": "Brussels",
       "venue": "European Parliament, Brussels",
-      "category": "Media Partner",
+      "category": "Policy Events",
       "url": "https://events.theparliamentmagazine.eu/event/insects-for-europe-a-blueprint-for-eu-leadership-in-a-circular-bioeconomy/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
