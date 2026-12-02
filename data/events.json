@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-11-30T17:13:35+00:00",
+  "last_updated_utc": "2026-12-02T00:02:47+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -546,23 +546,6 @@
       "id": "e7bac9ffb56e4c7b"
     },
     {
-      "organization": "Rapporteur",
-      "title": "Preparing for RED IV – How can renewable energy deliver for heating, industry and rural communities?",
-      "date": "2026-09-29",
-      "date_text": "29-09-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Hybrid",
-      "venue": "",
-      "category": "Awards, Energy and Environment, Technology",
-      "url": "https://events.rapporteur.com/event/info/preparing-for-red-iv-how-can-renewable-energy-deliver-for-heating-industry-and-rural-communities/",
-      "description": "WATCH THE LIVESTREAM HERE As the European Union begins to reflect on its post-2030 energy framework, discussions are already emerging around the future revision of the Renewable Energy Directive (RED). RED III strengthened renewable energy deployment across the economy and set more ambitious targets, reinforcing the EU’s commitment to climate neutrality. At the same time, the policy landscape is evolving, with the European Commission reviewing the Governance Regulation, assessing progress towards 2040 climate objectives, and preparing new initiatives that will shape renewable energy deployment across sectors. Despite this progress, challenges remain in ensuring that policy objectives transla",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "c13efa37b5cc4f94"
-    },
-    {
       "organization": "Euronews",
       "title": "Euronews Defence & Space Summit 2026",
       "date": "2026-09-30",
@@ -578,23 +561,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "24ac22e4c3539cb7"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Rapporteur Pro Briefing - THE HACK edition III",
-      "date": "2026-09-30",
-      "date_text": "30-09-2026",
-      "end_date": "",
-      "time_text": "8:30",
-      "city": "Rapporteur Office",
-      "venue": "",
-      "category": "Technology, Digital, Energy",
-      "url": "https://events.rapporteur.com/event/info/euractiv-pro-briefing-the-hack-edition-iii/",
-      "description": "This event is exclusive to Rapporteur THE HACK newsletter subscribers. If you are interested in a trial, contact our Pro team here . This in person only event will offer an opportunity to deep-dive into EU policy with Euractiv's Tech Editor, Natasha Lomas, and her team of reporters. You will hear their personal insights by interacting with them in a private, off-the-record setting. Don’t miss this exclusive opportunity to engage with our experts and deepen your understanding of critical tech policies....staying a step ahead! By invitation only. Location Rapporteur Office Boulevard Charlemagne 1, 1041 Brussels Google Maps Schedule 8:30 - 9:30 CET Contact Laurine Augere Laurine.Augere@rapporte",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "a679886dfc935715"
     },
     {
       "organization": "The Parliament",
@@ -634,23 +600,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "0f9a1966db1bf466"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Political Communication Summit 2026",
-      "date": "2026-10-07",
-      "date_text": "07-10-2026",
-      "end_date": "",
-      "time_text": "18:00",
-      "city": "Vienna City Hall (Wiener Rathaus)",
-      "venue": "",
-      "category": "Awards, Digital, Politics",
-      "url": "https://events.rapporteur.com/event/info/political-communication-summit-2026/",
-      "description": "Tickets here . Tuesday 6 October 2026, 18:00–22:00 Partisan Awards Gala 18:00–19:30 · Opening Reception 19:30–22:00 Wednesday 7 October 2026, 09:00–19:00 Full conference programme The rules of political communication are being rewritten. New platforms, new regulation, new messengers, and audiences that no longer arrive through the channels institutions control. The Political Communication Summit is the first European gathering built for the people who do this work: political messaging, public affairs and institutional communications, across borders rather than inside one national bubble. Its inaugural edition brings 500+ professionals to Vienna City Hall for 76 sessions across six halls, wit",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "74d0afb56c526030"
     },
     {
       "organization": "Rapporteur",
@@ -1129,48 +1078,6 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Refining and fuel manufacturing: A strategic asset Europe cannot afford to lose",
-      "date": "2026-11-10",
-      "date_text": "November 10, 2026",
-      "end_date": "2026-11-10",
-      "time_text": "6:30 pm",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/refining-and-fuel-manufacturing-a-strategic-asset-europe-cannot-afford-to-lose/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "649b817c13853e45"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "The future of medical technology in Europe: Innovation, access and trust",
-      "date": "2026-11-10",
-      "date_text": "November 10, 2026",
-      "end_date": "2026-11-10",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/the-future-of-medical-technology-in-europe-innovation-access-and-trust/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/the-future-of-medical-technology-in-europe-innovation-access-and-trust/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "74c7fa814922c065"
-    },
-    {
-      "organization": "The Parliament",
       "title": "Unlocking the Potential of Biocontrol: Towards a Future-Proof, Science-Based Framework for European Agriculture",
       "date": "2026-11-12",
       "date_text": "November 12, 2026",
@@ -1545,7 +1452,7 @@
       "venue": "",
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/the-resilience-of-the-future-tax-base-tax-circular-economy-symposium/",
-      "description": "REGISTER HERE Tax systems play a vital role in shaping economies and society. Major trends, including demographic change, climate risks, the adoption of artificial intelligence, and declining multilateralism are transforming economic activity and the future of tax revenues. The European Business Tax Forum (EBTF) and The Ex’tax Project Foundation invite you to explore how tax frameworks can respond to these developments while supporting Europe’s long-term competitiveness and resilience. The event brings together senior policy makers, business leaders, and fiscal experts for two complementary sessions. Resilience of the Future Tax Base | 12:30-14:15 CET The first session will feature the launc",
+      "description": "WATCH LIVESTREAM Tax systems play a vital role in shaping economies and society. Major trends, including demographic change, climate risks, the adoption of artificial intelligence, and declining multilateralism are transforming economic activity and the future of tax revenues. The European Business Tax Forum (EBTF) and The Ex’tax Project Foundation invite you to explore how tax frameworks can respond to these developments while supporting Europe’s long-term competitiveness and resilience. The event brings together senior policy makers, business leaders, and fiscal experts for two complementary sessions. Resilience of the Future Tax Base | 12:30-14:15 CET The first session will feature the la",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -1685,7 +1592,7 @@
       "venue": "",
       "category": "Economy and Jobs, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/how-can-the-revised-eu-standardisation-regulation-strengthen-europes-future-competitiveness/",
-      "description": "Please note that this event is in-person only and will not be livestreamed. Register here European standards are a key component of the Single Market. They support innovation, market access, and the implementation of EU legislation by translating policy objectives into practical technical solutions. As the EU seeks to strengthen its competitiveness, leadership, and technological sovereignty, policymakers are reviewing the Standardisation Regulation 1025/2012 as part of the broader European Product Act package, alongside revisions to the New Legislative Framework and the Market Surveillance Regulation. The debate comes at a pivotal moment where standardisation is moving from a technical polic",
+      "description": "We have now reached full in-person capacity and are no longer able to accomodate further registrations. Please note that this event is in-person only and will not be livestreamed. European standards are a key component of the Single Market. They support innovation, market access, and the implementation of EU legislation by translating policy objectives into practical technical solutions. As the EU seeks to strengthen its competitiveness, leadership, and technological sovereignty, policymakers are reviewing the Standardisation Regulation 1025/2012 as part of the broader European Product Act package, alongside revisions to the New Legislative Framework and the Market Surveillance Regulation. T",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
