@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-02T00:02:47+00:00",
+  "last_updated_utc": "2026-12-03T05:13:01+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -600,23 +600,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "0f9a1966db1bf466"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "EU Code Week 2026 Launch Event: Building Resilience, Connecting & Empowering Communities in the Age of AI",
-      "date": "2026-10-12",
-      "date_text": "12-10-2026",
-      "end_date": "",
-      "time_text": "14:00 ",
-      "city": "Online",
-      "venue": "",
-      "category": "Technology, Digital, Health",
-      "url": "https://events.rapporteur.com/event/info/eu-code-week-2026-launch-event-building-resilience-connecting-empowering-communities-in-the-age-of-ai/",
-      "description": "WATCH THE RECORDING HERE EU Code Week 2026 will officially begin with an online launch event on 12 October 2026, bringing together the EU Code Week community, educators, policymakers, partners and digital skills advocates from across Europe. Taking place from 14:00 to 16:00 CET , the event will be broadcast online from the Rapporteur studios in the heart of Brussels. This year’s theme, “Building Resilience, Connecting & Empowering Communities in the Age of AI”, reflects the growing importance of digital skills, coding and community-led learning in a rapidly changing technological landscape. As artificial intelligence continues to transform how we learn, work and interact, EU Code Week remain",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "dc5bdda6a4f49e97"
     },
     {
       "organization": "The Parliament",
@@ -1410,38 +1393,6 @@
       "id": "f9485ff70a3fba11"
     },
     {
-      "organization": "POLITICO",
-      "title": "POLITICO Health Care Summit 2026",
-      "date": "2026-12-01",
-      "date_text": "1–2 December 2026",
-      "end_date": "2026-12-02",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Health",
-      "url": "https://www.politico.eu/health-care-summit-2026/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        },
-        {
-          "name": "EFPIA",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8c798c8412cf3203"
-    },
-    {
       "organization": "Rapporteur",
       "title": "Media Partnership: The Resilience of the Future Tax Base, and Tax & Circular Economy Symposium",
       "date": "2026-12-01",
@@ -1519,7 +1470,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/europes-refining-and-fuel-manufacturing-sector-competitiveness-decarbonisation-and-strategic-resilience/",
-      "description": "REGISTER HERE Europe’s ability to compete globally increasingly depends on how effectively it aligns industrial competitiveness with climate and energy objectives, as reflected in initiatives such as the European Green Deal, Fit for 55, REPowerEU and the Clean Industrial Deal. Within this framework, the role of the refining and fuel manufacturing sector remains debated. While some see it as gradually phasing down as the energy system becomes electrified, others consider it will remain essential for the decarbonisation of heavy duty/long distance transports and many manufacturing processes. The sector is also deeply integrated into Europe’s industrial value chains, supplying not only fuels bu",
+      "description": "WAtch livestream HERE Europe’s ability to compete globally increasingly depends on how effectively it aligns industrial competitiveness with climate and energy objectives, as reflected in initiatives such as the European Green Deal, Fit for 55, REPowerEU and the Clean Industrial Deal. Within this framework, the role of the refining and fuel manufacturing sector remains debated. While some see it as gradually phasing down as the energy system becomes electrified, others consider it will remain essential for the decarbonisation of heavy duty/long distance transports and many manufacturing processes. The sector is also deeply integrated into Europe’s industrial value chains, supplying not only ",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -1536,7 +1487,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/energy-environment-policy-conference-2026/",
-      "description": "Building a clean future for Europe REGISTER HERE 09:30 - 09:40 KEYNOTE ADDRESS: Europe’s Energy Transition: Balancing Competitiveness, Security, Climate As Europe enters a new political and economic cycle, the pressure is growing to reconcile climate ambition with industrial competitiveness and energy security. From geopolitical tensions and volatile energy markets to rising global competition, policymakers and businesses are navigating an increasingly complex landscape. At the same time, the clean transition is moving from targets and announcements to implementation, with increasing pressure to simplify rules, accelerate investment, and maintain public support. Against this backdrop, this e",
+      "description": "Building a clean future for Europe Watch Livestream here 09:30 - 09:40 KEYNOTE ADDRESS: Europe’s Energy Transition: Balancing Competitiveness, Security, Climate As Europe enters a new political and economic cycle, the pressure is growing to reconcile climate ambition with industrial competitiveness and energy security. From geopolitical tensions and volatile energy markets to rising global competition, policymakers and businesses are navigating an increasingly complex landscape. At the same time, the clean transition is moving from targets and announcements to implementation, with increasing pressure to simplify rules, accelerate investment, and maintain public support. Against this backdrop",
       "sponsors": [
         {
           "name": "MOL Group",
