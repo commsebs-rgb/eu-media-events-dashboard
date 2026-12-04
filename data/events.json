@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-03T05:13:01+00:00",
+  "last_updated_utc": "2026-12-04T06:06:38+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -663,23 +663,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "09dc3307896570b1"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Integrated welfare payments – How can Europe build more connected and efficient systems?",
-      "date": "2026-10-13",
-      "date_text": "13-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Hybrid",
-      "venue": "",
-      "category": "Economy and Jobs, Technology, Digital",
-      "url": "https://events.rapporteur.com/event/info/integrated-welfare-payments-how-can-europe-build-more-connected-and-efficient-systems/",
-      "description": "Watch the recording HERE As Europe advances its digital transition, payment systems are becoming an increasingly important pillar of the EU’s financial services framework with the goal of securing European autonomy. In this context, EU initiatives in retail payments are shaping the future of financial transactions between citizens, businesses and public authorities. These legislative files have increasingly shown that payment services are a critical component of welfare delivery. A clear and simple payments framework is also key to ensuring the welfare sector functions. As such, the Welfare Sector Payments (WSPs) encompasses not only the transfer of benefits to citizens, but also tax payment",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "b9fdcfee2410783b"
     },
     {
       "organization": "Rapporteur",
@@ -1487,7 +1470,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/energy-environment-policy-conference-2026/",
-      "description": "Building a clean future for Europe Watch Livestream here 09:30 - 09:40 KEYNOTE ADDRESS: Europe’s Energy Transition: Balancing Competitiveness, Security, Climate As Europe enters a new political and economic cycle, the pressure is growing to reconcile climate ambition with industrial competitiveness and energy security. From geopolitical tensions and volatile energy markets to rising global competition, policymakers and businesses are navigating an increasingly complex landscape. At the same time, the clean transition is moving from targets and announcements to implementation, with increasing pressure to simplify rules, accelerate investment, and maintain public support. Against this backdrop",
+      "description": "Building a clean future for Europe Watch the recording 09:30 - 09:40 KEYNOTE ADDRESS: Europe’s Energy Transition: Balancing Competitiveness, Security, Climate As Europe enters a new political and economic cycle, the pressure is growing to reconcile climate ambition with industrial competitiveness and energy security. From geopolitical tensions and volatile energy markets to rising global competition, policymakers and businesses are navigating an increasingly complex landscape. At the same time, the clean transition is moving from targets and announcements to implementation, with increasing pressure to simplify rules, accelerate investment, and maintain public support. Against this backdrop, ",
       "sponsors": [
         {
           "name": "MOL Group",
