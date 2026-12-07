@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-06T14:35:01+00:00",
+  "last_updated_utc": "2026-12-07T17:12:45+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -164,6 +164,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "e0247dcbca38386b"
+    },
+    {
+      "organization": "Rapporteur",
+      "title": "Agrifood Policy Conference 2027",
+      "date": "2026-04-22",
+      "date_text": "22-04-2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Provided upon registration",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Digital",
+      "url": "https://events.rapporteur.com/event/info/agrifood-policy-conference-2027/",
+      "description": "CAP, Cages & Trade: The next chapter for EU farming & food Register here This year’s conference takes place at a pivotal moment for Europe's food and farming sector. The event will bring together policymakers, industry leaders and other stakeholders to discuss some of the key issues shaping the EU agrifood agenda: the future of the Common Agricultural Policy in the context of the long-term budget and possible transitional measures; bargaining power and trading practices in the food supply chain, as the Commission advances work on Unfair Trading Practices (UTPs) and Territorial Supply Constraints (TSCs); the planned phase-out of hen cages; and the expected transition from crates to pen system",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "add387aa93427295"
     },
     {
       "organization": "POLITICO",
@@ -1374,38 +1391,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "f9485ff70a3fba11"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "POLITICO Health Care Summit 2026",
-      "date": "2026-12-01",
-      "date_text": "1–2 December 2026",
-      "end_date": "2026-12-02",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Health",
-      "url": "https://www.politico.eu/health-care-summit-2026/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        },
-        {
-          "name": "EFPIA",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8c798c8412cf3203"
     },
     {
       "organization": "Rapporteur",
