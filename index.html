@@ -1,70 +1,352 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff">
-<title>EU Events Mapping</title><meta name="description" content="EU-focused media events and sponsor mapping.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112957">
+<title>EU Events Mapping</title>
+<meta name="description" content="EU-focused media events and sponsor mapping.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23112957'/%3E%3Cpath d='M8 9h16v3H8zm0 5.5h16v3H8zM8 20h16v3H8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#07184f;--blue:#075bd8;--soft:#e7f0ff;--pale:#f2f7fc;--pale2:#eaf3fb;--line:#cfdeee;--muted:#526a91;--green:#006548;--greenSoft:#e3f6ee;--grey:#edf2f7;--font:"Lexend Deca","Segoe UI",Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--navy);background:#fff;font:14px/1.5 var(--font)}button,input,select{font:inherit}button,select{cursor:pointer}a{color:var(--blue)}:focus-visible{outline:3px solid #7db4ff;outline-offset:2px}
-header{min-height:76px;display:flex;align-items:center;gap:34px;padding:0 clamp(18px,3vw,46px);border-bottom:1px solid var(--line);background:#fff}
-.brand{font-size:clamp(20px,1.9vw,29px);font-weight:800;letter-spacing:-.045em;color:var(--navy);text-decoration:none;white-space:nowrap}
-nav{display:flex;align-self:stretch;align-items:stretch;gap:28px}.navbtn,.navlink{position:relative;display:inline-flex;align-items:center;padding:0;border:0;background:none;color:#16336e;text-decoration:none;font-size:14px;white-space:nowrap}
-.navbtn.active{font-weight:700}.navbtn.active:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--blue)}
-.headnote{margin-left:auto;display:flex;align-items:center;gap:14px;color:#16336e;font-size:12px;text-align:right;line-height:1.5}.flag{width:52px;height:35px;border:1px solid #d8e4f2}
-.hero{position:relative;min-height:262px;display:flex;align-items:center;overflow:hidden;padding:34px clamp(18px,3vw,46px);background:linear-gradient(100deg,#f8fbff,#eaf4fc);border-bottom:1px solid #e1edf8}
-.herocopy{position:relative;z-index:2;max-width:720px}.eyebrow{margin:0 0 8px;color:#0a3e9d;font-size:12px;letter-spacing:.18em}
-h1{margin:0 0 10px;color:var(--navy);font-size:clamp(34px,4vw,58px);line-height:1.08;font-weight:800;letter-spacing:-.055em}.subtitle{max-width:700px;margin:0;color:#16408e;font-size:clamp(15px,1.35vw,19px)}
-.heroart{position:absolute;right:0;bottom:0;width:min(74vw,1242px);height:100%;opacity:1;pointer-events:none}.heroart img{width:100%;height:100%;display:block;object-fit:cover;object-position:center center}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#f8fbff 0%,rgba(248,251,255,.97) 32%,rgba(248,251,255,.62) 48%,rgba(248,251,255,.08) 68%,transparent 100%)}
-main{max-width:1800px;margin:auto;padding:14px clamp(16px,1.8vw,28px) 38px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
-.stat{min-height:104px;display:flex;align-items:center;gap:18px;padding:18px 24px;border:1px solid var(--line);background:#fff}.stat svg{width:38px;height:38px;color:var(--blue);flex:none}.stat strong{display:block;font-size:clamp(25px,2.4vw,36px);line-height:1.05;font-weight:800;letter-spacing:-.04em}.stat span{display:block;margin-top:4px;color:#244a91;font-size:15px}
-.toolbar{display:grid;grid-template-columns:minmax(210px,1.5fr) repeat(4,minmax(125px,.9fr)) minmax(140px,.95fr) auto;gap:12px;align-items:end;padding:13px 16px 16px;margin-bottom:16px;background:var(--pale2);border:1px solid #e1edf8}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.field{min-width:0;display:flex;flex-direction:column;gap:6px}.field label{font-size:12px;font-weight:600}.field input,.field select{width:100%;min-width:0;min-height:44px;padding:10px 12px;border:1px solid #bdd0e5;border-radius:0;background:white;color:#25477f}
-.searchbox{position:relative}.searchbox svg{position:absolute;left:12px;top:50%;width:19px;height:19px;transform:translateY(-50%);pointer-events:none}.searchbox input{padding-left:40px}.field input::placeholder{color:#607aa6}
-.reset{min-height:44px;padding:9px 15px;border:1px solid #9fb9d8;border-radius:0;background:#fff;color:var(--navy);font-weight:600}.reset:hover{background:var(--soft)}
-.tabs{display:flex;border-bottom:1px solid var(--navy);margin-top:16px}.tab{min-height:46px;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 24px;border:1px solid var(--line);border-bottom:0;border-radius:0;background:#fff;color:var(--navy);font-weight:600}.tab svg{width:19px;height:19px}.tab.active{background:#0a347f;border-color:#0a347f;color:#fff}
-.panel{display:none}.panel.active{display:block}.week{margin:0 0 24px;border:1px solid var(--line);border-top:0}.weekhead{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px 10px;background:#fbfdff;border-bottom:1px solid var(--line)}.weekhead h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.035em}.weekhead span{font-size:12px;color:#254a91;white-space:nowrap}
- .eventrow{display:grid;grid-template-columns:105px minmax(190px,1.6fr) minmax(135px,1fr) minmax(110px,.85fr) minmax(150px,.95fr) 32px;align-items:center;gap:10px;padding:10px 13px;border-bottom:1px solid #dce7f3;background:#fff}.eventrow:hover{background:#f8fbff}.datecell{display:flex;align-items:center;gap:9px;min-height:40px;border-right:1px solid var(--line)}.day{font-size:27px;font-weight:800;line-height:1;letter-spacing:-.04em}.dateinfo{font-size:11px;line-height:1.4;color:#20468d;text-transform:uppercase}.dateinfo span{display:block;text-transform:none;color:#54709f}.namecell{min-width:0}.eventtitle{margin:0;font-size:14px;line-height:1.35;font-weight:700}.eventtitle a{color:inherit;text-decoration:none}.eventtitle a:hover{color:var(--blue);text-decoration:underline}.orgname{margin-top:2px;color:#2d559c;font-size:12.5px}
-.location{display:flex;gap:7px;align-items:flex-start;font-size:12px;line-height:1.45;color:#1b3e80}.location svg{width:16px;height:16px;flex:none}.venue{display:block;color:#57709b}.tags,.sponsorbadges{display:flex;flex-wrap:wrap;gap:5px}.tag{padding:4px 8px;background:var(--soft);color:#073c9e;font-size:11px;line-height:1.25}.sponsortoggle{width:100%;min-height:32px;display:flex;align-items:center;gap:6px;padding:5px 8px;border:0;border-radius:0;background:var(--greenSoft);color:#00553f;font-size:10px;text-align:left}.sponsortoggle.none{background:var(--grey);color:#506583}.sponsortoggle svg{width:17px;height:17px;flex:none}.expand{width:30px;height:32px;display:grid;place-items:center;padding:0;border:0;background:transparent;color:#16408e}.expand svg{width:17px;height:17px;transition:transform .15s}.expand[aria-expanded=true] svg{transform:rotate(180deg)}
-.detail{grid-column:1/-1;margin:2px 0 0 114px;padding:13px 14px 15px;background:#f8fbff;border-top:1px solid #dce7f3;color:#38557f;font-size:12px}.detail[hidden]{display:none}.detailtitle{font-weight:700;color:var(--navy)}.detail p{margin:8px 0}.detail-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}.detail-links a{font-weight:600;text-decoration:none}.detail-links a:hover{text-decoration:underline}
-.badge{display:inline-flex;align-items:center;padding:4px 8px;background:#eaf0f8;color:#31486d;font-size:10px;line-height:1.3}.badge.high,.badge.has-sponsor{background:var(--greenSoft);color:var(--green)}.badge.low,.badge.manual{background:#fff1d6;color:#7a4b00}.badge.medium{background:#e8efff;color:#214d9d}.badge.none{background:var(--grey);color:#586c89}
-.tablewrap{overflow-x:auto;border:1px solid var(--line);border-top:0}table{width:100%;border-collapse:collapse;background:#fff}th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:12px}th{background:#f2f7fc;color:#40577d;font-size:10px;text-transform:uppercase;letter-spacing:.06em}tr:last-child td{border-bottom:0}.source{color:#17489c;font-weight:700;text-decoration:none;white-space:nowrap}.source:hover{text-decoration:underline}.small{font-size:11px;color:var(--muted)}.muted{color:var(--muted)}
-.empty{padding:22px;border:1px dashed var(--line);background:#fbfdff;color:var(--muted)}.about{margin-top:24px;padding:16px 18px;border:1px solid var(--line);background:#fbfdff;scroll-margin-top:18px}.about h2{margin:0 0 8px;font-size:16px}.about p,.notes{margin:5px 0;color:var(--muted);font-size:12px}.notes{padding-left:18px}.footer{padding:15px 0 0;color:#60769a;font-size:11px}
-@media(max-width:1300px){.site-header{gap:24px}.main-nav{gap:20px}.toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}.searchfield{grid-column:span 2}.eventrow{grid-template-columns:88px minmax(180px,1.5fr) minmax(125px,1fr) minmax(100px,.8fr) minmax(140px,.9fr) 30px;gap:8px}}
-@media(max-width:960px){.site-header{flex-wrap:wrap;gap:0;padding-top:14px}.brand{margin-right:auto}.main-nav{order:3;width:100%;height:48px;gap:24px}.headnote{margin-left:12px}.hero{min-height:235px}.heroart{width:72vw;opacity:.8}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.eventrow{grid-template-columns:80px minmax(170px,1.5fr) minmax(120px,1fr) 30px}.location{grid-column:3}.tags{grid-column:2}.sponsorcell{grid-column:3;grid-row:2}.expand{grid-column:4;grid-row:1}.detail{margin-left:90px}.toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}.searchfield{grid-column:span 2}}
-@media(max-width:640px){.site-header{padding:13px 16px 0}.brand{font-size:22px}.headnote{display:none}.main-nav{gap:20px;overflow-x:auto}.navbtn,.navlink{font-size:12px}.hero{padding:28px 18px;min-height:220px}.heroart{width:100%;opacity:.35}.heroart img{object-position:70% center}.hero:after{background:linear-gradient(90deg,#f8fbff 0%,rgba(248,251,255,.93) 58%,rgba(248,251,255,.45) 100%)}h1{font-size:36px}.subtitle{font-size:14px}.stats{gap:8px}.stat{min-height:84px;padding:13px;gap:10px}.stat svg{width:27px;height:27px}.stat strong{font-size:25px}.stat span{font-size:11px}.toolbar{grid-template-columns:1fr 1fr;padding:10px;gap:9px}.searchfield{grid-column:1/-1}.field label{font-size:10px}.field input,.field select{min-height:42px;font-size:12px}.tabs .tab{flex:1;padding:10px 8px;font-size:12px}.weekhead{padding:12px 10px}.weekhead h2{font-size:15px}.eventrow{grid-template-columns:64px minmax(0,1fr) 28px;gap:9px;padding:12px 9px}.datecell{grid-column:1;grid-row:1/span 2;align-self:start;gap:6px}.day{font-size:24px}.namecell{grid-column:2;grid-row:1}.location{grid-column:2;grid-row:2}.tags{grid-column:2;grid-row:3}.sponsorcell{grid-column:2;grid-row:4}.expand{grid-column:3;grid-row:1}.detail{grid-column:1/-1;margin:4px 0 0;padding:12px}.eventtitle{font-size:12px}th,td{padding:10px;font-size:11px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* ───────── Tokens ───────── */
+:root{
+  --navy:#112957; --blue:#004084; --mid:#2f6fb5; --sky:#dbe9f7; --mist:#eef4fb; --paper:#f7f9fc;
+  --line:#d5e0ee; --line-strong:#a9bcd5; --ink:#14213d; --muted:#4a5d7e;
+  --ok:#00603d; --ok-bg:#e1f3ea; --warn:#6f4500; --warn-bg:#fdf0d4;
+  --font:"Lexend Deca","Segoe UI",Arial,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --bar-h:0px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 15px/1.55 var(--font);accent-color:var(--blue);caret-color:var(--blue)}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{color:var(--blue)}
+::selection{background:var(--sky);color:var(--navy)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:clamp(16px,3vw,40px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 14px;background:var(--navy);color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+svg{flex:none}
+
+/* ───────── Header ───────── */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:stretch;gap:clamp(20px,3vw,44px);min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);text-decoration:none;font-weight:600;font-size:clamp(17px,1.6vw,20px);letter-spacing:-.02em;white-space:nowrap}
+.brand i{width:26px;height:26px;background:var(--navy);display:grid;place-items:center}
+.brand i svg{width:14px;height:14px;color:#fff}
+.main-nav{display:flex;align-items:stretch;gap:clamp(18px,2.4vw,34px)}
+.navbtn,.navlink{position:relative;display:inline-flex;align-items:center;padding:0;border:0;background:none;color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap;transition:color .15s}
+.navbtn:hover,.navlink:hover{color:var(--navy)}
+.navbtn.active{color:var(--navy);font-weight:600}
+.navbtn.active::after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--blue)}
+.headnote{margin-left:auto;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:12.5px;line-height:1.4;text-align:right}
+.flag{width:42px;height:28px;border:1px solid var(--line)}
+
+/* ───────── Hero ───────── */
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,#f8fbff 0%,#e9f2fa 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{position:relative;z-index:2;display:flex;align-items:center;min-height:clamp(210px,24vw,300px);padding-block:36px}
+.herocopy{max-width:640px}
+h1{margin:0 0 14px;color:var(--navy);font-weight:700;font-size:clamp(36px,4.6vw,60px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+.subtitle{margin:0;max-width:52ch;color:#25457d;font-size:clamp(15px,1.35vw,18px);line-height:1.6}
+.heroart{position:absolute;inset:0 0 0 auto;width:min(66vw,1000px);pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+.heroart img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+
+/* ───────── Stats ───────── */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:-1px 0 0;background:#fff;border:1px solid var(--line);border-top:0}
+.stat{padding:18px clamp(16px,2vw,28px);border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat strong{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:600;line-height:1.1;letter-spacing:-.03em;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+
+/* ───────── Sticky filter bar ───────── */
+.bar{position:sticky;top:0;z-index:30;margin-top:22px;background:#fff;border-block:1px solid var(--line);transition:box-shadow .2s}
+.bar.stuck{box-shadow:0 10px 22px -16px rgba(17,41,87,.45)}
+.bar .wrap{display:grid;grid-template-columns:minmax(220px,1.7fr) repeat(4,minmax(120px,1fr));gap:10px;align-items:center;padding-block:12px}
+.bar .wrap:has(.reset:not([hidden])){grid-template-columns:minmax(220px,1.7fr) repeat(4,minmax(120px,1fr)) auto}
+.searchbox{position:relative}
+.searchbox svg{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.searchbox kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);padding:1px 7px;border:1px solid var(--line-strong);color:var(--muted);font:500 12px var(--font);background:var(--paper)}
+.searchbox input:focus ~ kbd,.searchbox input:not(:placeholder-shown) ~ kbd{display:none}
+.control{width:100%;min-width:0;height:44px;padding:0 14px;border:1px solid var(--line-strong);border-radius:0;background:#fff;color:var(--ink);font-size:14px;transition:border-color .15s,background-color .15s}
+.control:hover{border-color:var(--blue)}
+.searchbox .control{padding-left:42px;padding-right:44px}
+.control::placeholder{color:#5d7092}
+select.control{appearance:none;-webkit-appearance:none;padding-right:34px;text-overflow:ellipsis;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23112957' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center/16px}
+select.control.on{border-color:var(--blue);background-color:var(--mist);font-weight:600;color:var(--navy)}
+.reset{height:44px;padding:0 16px;border:1px solid var(--line-strong);background:#fff;color:var(--navy);font-weight:500;white-space:nowrap;transition:background .15s,border-color .15s}
+.reset:hover{background:var(--mist);border-color:var(--blue)}
+.reset[hidden]{display:none}
+.filtertoggle{display:none}
+
+/* ───────── Results header ───────── */
+.resultsbar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;padding-top:26px}
+.tabs{display:flex;gap:2px}
+.tab{position:relative;display:flex;align-items:center;gap:10px;padding:12px 4px;margin-right:24px;border:0;background:none;color:var(--muted);font-weight:500;font-size:15px;transition:color .15s}
+.tab:hover{color:var(--navy)}
+.tab.active{color:var(--navy);font-weight:600}
+.tab.active::after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--blue)}
+.tabs{border-bottom:1px solid var(--line);padding-right:20px}
+.seg{display:flex;border:1px solid var(--line-strong);margin-bottom:8px}
+.seg button{height:38px;padding:0 16px;border:0;border-left:1px solid var(--line-strong);background:#fff;color:var(--muted);font-size:13.5px;white-space:nowrap;transition:background .15s,color .15s}
+.seg button:first-child{border-left:0}
+.seg button:hover{background:var(--mist);color:var(--navy)}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff;font-weight:500}
+.summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:16px 0 4px;min-height:52px}
+.count{margin-right:6px;font-weight:600;color:var(--navy)}
+.chip{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 6px 0 11px;border:1px solid var(--line-strong);background:var(--mist);color:var(--navy);font-size:13px;transition:background .15s}
+.chip:hover{background:var(--sky)}
+.chip svg{width:14px;height:14px}
+.linkbtn{border:0;background:none;padding:4px 2px;color:var(--blue);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+
+/* ───────── Calendar ───────── */
+.panel{display:none;padding-bottom:8px}.panel.active{display:block}
+.week{margin-top:22px;border:1px solid var(--line);border-top:0}
+.weekhead{position:sticky;top:var(--bar-h);z-index:10;display:flex;align-items:center;gap:12px;padding:12px 18px;background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.weekhead h2{margin:0;font-size:15.5px;font-weight:600;letter-spacing:-.01em;color:var(--navy)}
+.weekhead .wk{color:var(--muted);font-size:13px}
+.now{padding:2px 9px;background:var(--blue);color:#fff;font-size:12px;font-weight:500}
+.weekhead .n{margin-left:auto;color:var(--muted);font-size:13px;white-space:nowrap}
+.ev{display:grid;grid-template-columns:92px minmax(0,1.7fr) minmax(130px,.8fr) minmax(190px,1fr) 40px;column-gap:20px;align-items:start;padding:16px 18px;border-bottom:1px solid var(--line);background:#fff;transition:background .15s}
+.week .ev:last-child{border-bottom:0}
+.ev:hover{background:var(--paper)}
+.when{display:flex;flex-direction:column;gap:2px}
+.dd{font-size:32px;font-weight:600;line-height:1;letter-spacing:-.04em;color:var(--navy);font-variant-numeric:tabular-nums}
+.mm{font-size:13px;color:var(--muted)}
+.rel{margin-top:4px;align-self:flex-start;padding:1px 8px;background:var(--sky);color:var(--navy);font-size:12px;font-weight:500}
+.ev.today .rel{background:var(--blue);color:#fff}
+.what h3{margin:0;font-size:16px;line-height:1.35;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+.what h3 a{color:var(--navy);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s var(--ease)}
+.what h3 a:hover{background-size:100% 1px}
+.meta{margin:5px 0 0;display:flex;flex-wrap:wrap;gap:2px 14px;color:var(--muted);font-size:13.5px}
+.meta .org{color:var(--blue);font-weight:500}
+.meta span{display:inline-flex;align-items:center;gap:5px}
+.meta svg{width:14px;height:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.tag{padding:3px 9px;background:var(--mist);border:1px solid var(--line);color:var(--navy);font-size:12.5px;line-height:1.35}
+.conf{display:inline-flex;align-items:center;gap:6px;width:100%;margin-top:2px;font-size:12.5px;color:var(--muted)}
+.conf::before{content:"";width:7px;height:7px;background:var(--mid)}
+.conf.high::before{background:var(--ok)}.conf.low::before{background:#c98a00}
+.sp{display:flex;align-items:baseline;gap:10px;width:100%;padding:8px 12px;border:1px solid var(--line);background:#fff;text-align:left;font-size:13.5px;line-height:1.4;transition:border-color .15s,background .15s}
+.sp:hover{border-color:var(--blue);background:var(--mist)}
+.sp b{flex:none;min-width:24px;padding:1px 6px;background:var(--ok-bg);color:var(--ok);font-weight:600;text-align:center}
+.sp span{min-width:0;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sp.none{border-style:dashed;color:var(--muted)}
+.sp.none b{display:none}
+.expand{width:36px;height:36px;display:grid;place-items:center;padding:0;border:1px solid transparent;background:none;color:var(--navy);transition:background .15s,border-color .15s}
+.expand:hover{background:var(--mist);border-color:var(--line)}
+.expand svg{width:18px;height:18px;transition:transform .25s var(--ease)}
+.expand[aria-expanded=true] svg{transform:rotate(180deg)}
+.detail{grid-column:2/-1;margin-top:14px;padding:16px 18px 18px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-size:14px;animation:open .3s var(--ease)}
+.detail[hidden]{display:none}
+.detail h4{margin:0 0 10px;font-size:13.5px;font-weight:600;color:var(--navy)}
+.detail p{margin:12px 0 0;max-width:72ch;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.detail-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:14px;font-size:13.5px}
+.detail-links a{font-weight:500;text-underline-offset:3px}
+.sponsorbadges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{display:inline-flex;align-items:center;padding:3px 10px;background:#e9eff8;color:#243d68;font-size:13px;line-height:1.4}
+.badge.high,.badge.has-sponsor{background:var(--ok-bg);color:var(--ok)}
+.badge.low,.badge.manual{background:var(--warn-bg);color:var(--warn)}
+.badge.medium{background:#e4edff;color:#1c4690}
+.badge.none{background:#edf1f6;color:#52657f}
+.divider{margin:44px 0 0;padding-bottom:10px;border-bottom:2px solid var(--navy);font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--navy)}
+.dividernote{margin:8px 0 0;color:var(--muted);font-size:14px}
+
+/* ───────── Sponsors tab ───────── */
+.topsponsors{margin:22px 0 4px}
+.topsponsors h2{margin:0 0 10px;font-size:15.5px;font-weight:600;color:var(--navy)}
+.topsponsors div{display:flex;flex-wrap:wrap;gap:8px}
+.topsp{display:inline-flex;align-items:center;gap:10px;height:34px;padding:0 6px 0 12px;border:1px solid var(--line-strong);background:#fff;color:var(--navy);font-size:13.5px;transition:background .15s,border-color .15s}
+.topsp:hover{background:var(--mist);border-color:var(--blue)}
+.topsp b{min-width:24px;padding:1px 6px;background:var(--navy);color:#fff;font-size:12px;font-weight:500;text-align:center}
+.tablewrap{margin-top:18px;overflow-x:auto;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:15px 18px;text-align:left;vertical-align:top;font-size:14px;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--mist);color:var(--navy);font-weight:600;font-size:13.5px;white-space:nowrap}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:var(--paper)}
+tr:last-child td{border-bottom:0}
+td .ttl{font-weight:600;color:var(--navy);text-decoration:none}
+td a.ttl:hover{text-decoration:underline;text-underline-offset:3px}
+.small{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
+.muted{color:var(--muted)}
+.source{font-weight:500;text-decoration:none;white-space:nowrap}
+.source:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ───────── States ───────── */
+.empty{margin-top:22px;padding:44px 24px;border:1px dashed var(--line-strong);background:var(--paper);text-align:center;color:var(--muted)}
+.empty strong{display:block;margin-bottom:6px;font-size:17px;font-weight:600;color:var(--navy)}
+.empty .reset{margin-top:16px}
+.skel{height:84px;margin-top:-1px;border:1px solid var(--line);background:linear-gradient(90deg,#fff 0,var(--paper) 50%,#fff 100%) 0 0/200% 100%;animation:sheen 1.4s linear infinite}
+
+/* ───────── About + footer ───────── */
+.about{margin-top:48px;padding:28px clamp(18px,3vw,36px);background:var(--mist);border:1px solid var(--line);scroll-margin-top:calc(var(--bar-h) + 12px)}
+.about h2{margin:0 0 10px;font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--navy)}
+.about p{margin:0;max-width:75ch;color:#2c4470}
+.about details{margin-top:18px}
+.about summary{cursor:pointer;color:var(--blue);font-weight:500;font-size:14px}
+.notes{margin:10px 0 0;padding-left:20px;max-width:80ch;color:var(--muted);font-size:13.5px}
+.notes li{margin:5px 0}
+.footer{margin:0;padding:24px 0 44px;color:var(--muted);font-size:13px}
+
+/* ───────── Motion ───────── */
+@keyframes open{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes sheen{to{background-position:-200% 0}}
+.panel.active .ev:nth-child(-n+14),.panel.active tbody tr:nth-child(-n+14){animation:rise .5s var(--ease) both;animation-delay:calc(var(--i,0) * 28ms)}
+
+/* ───────── Tablet ───────── */
+@media(max-width:1180px){
+  .bar .wrap,.bar .wrap:has(.reset:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+  .searchbox{grid-column:1/-1}
+  .reset{grid-column:auto}
+  .ev{grid-template-columns:84px minmax(0,1fr) 40px;row-gap:12px}
+  .what{grid-column:2}.tags{grid-column:2;grid-row:2}.spc{grid-column:2;grid-row:3}.expand{grid-column:3;grid-row:1}
+  .detail{grid-column:2/-1}
+  .headnote span{display:none}
+}
+@media(min-width:700px) and (max-width:1180px){
+  .ev{grid-template-columns:84px minmax(0,1fr) 220px 40px}
+  .what{grid-column:2;grid-row:1}.tags{grid-column:2;grid-row:2}.spc{grid-column:3;grid-row:1/span 2}.expand{grid-column:4;grid-row:1}
+}
+@media(max-width:820px){
+  .main-nav{gap:20px}
+  .heroart{width:100%;opacity:.3;-webkit-mask-image:none;mask-image:none}
+  .searchbox kbd{display:none}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .filtertoggle{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;height:44px;padding:0 14px;border:1px solid var(--line-strong);background:#fff;color:var(--navy);font-weight:500}
+  .filtertoggle b{min-width:22px;padding:0 6px;background:var(--navy);color:#fff;font-size:12px;font-weight:500;text-align:center}
+  .filtertoggle b:empty{display:none}
+  .bar .wrap,.bar .wrap:has(.reset:not([hidden])){grid-template-columns:1fr auto;gap:8px}
+  .searchbox{grid-column:1}
+  .filters{display:none;grid-column:1/-1;grid-template-columns:1fr 1fr;gap:8px}
+  .bar.open .filters{display:grid}
+  .reset{grid-column:1/-1}
+  .resultsbar{align-items:stretch}
+  .seg{width:100%;overflow-x:auto}.seg button{flex:1;padding:0 12px}
+  .tabs{width:100%}
+}
+@media(min-width:821px){.filters{display:contents}}
+
+/* ───────── Phone ───────── */
+@media(max-width:640px){
+  .site-header .wrap{flex-wrap:wrap;gap:0;min-height:0;padding-top:14px}
+  .brand{margin-right:auto;height:40px}
+  .headnote{display:none}
+  .main-nav{height:40px}
+  .navbtn{display:none}
+  .hero .wrap{min-height:200px;padding-block:28px}
+  h1{font-size:36px}
+  .stat{padding:14px 14px}
+  .week{border-left:0;border-right:0;margin-inline:calc(clamp(16px,3vw,40px) * -1)}
+  .weekhead{position:static;padding:11px 16px;flex-wrap:wrap;gap:4px 10px}
+  .ev{grid-template-columns:62px minmax(0,1fr) 36px;column-gap:12px;padding:16px}
+  .mm{white-space:nowrap;font-size:12.5px}
+  .dd{font-size:28px}
+  .rel{display:none}
+  .detail{grid-column:1/-1;padding:14px}
+  .tab{margin-right:14px;font-size:14px}
+  .tablewrap{border-left:0;border-right:0;margin-inline:calc(clamp(16px,3vw,40px) * -1);overflow:visible}
+  table,thead,tbody,tr,td{display:block}
+  thead{position:absolute;left:-9999px}
+  tr{padding:16px;border-bottom:1px solid var(--line)}
+  tr:last-child{border-bottom:0}
+  td{padding:0 0 12px;border:0}
+  td:last-child{padding-bottom:0}
+  td[data-label]::before{content:attr(data-label);display:block;margin-bottom:3px;color:var(--muted);font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to events</a>
 <header class="site-header">
-<a class="brand" href="#" aria-label="EU Events Mapping home">EU Events Mapping</a>
-<nav class="main-nav" aria-label="Main navigation"><button class="navbtn active" type="button" data-nav="calendarPanel">Calendar</button><button class="navbtn" type="button" data-nav="sponsorsPanel">Sponsors by event</button><a class="navlink" href="#aboutSection">About</a></nav>
-<div class="headnote"><span>A monitoring initiative on<br>EU-focused media events</span>
-<svg class="flag" viewBox="0 0 42 28" role="img" aria-label="European Union flag"><rect width="42" height="28" fill="#0645ad"/><g fill="#ffdf00"><circle cx="21" cy="5" r="1"/><circle cx="27" cy="7" r="1"/><circle cx="31" cy="12" r="1"/><circle cx="30" cy="18" r="1"/><circle cx="25" cy="22" r="1"/><circle cx="18" cy="23" r="1"/><circle cx="13" cy="19" r="1"/><circle cx="11" cy="13" r="1"/><circle cx="15" cy="7" r="1"/></g></svg></div>
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="EU Events Mapping home"><i aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h12M1 7h12M1 11h12"/></svg></i>EU Events Mapping</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="navbtn active" type="button" data-nav="calendarPanel">Calendar</button>
+      <button class="navbtn" type="button" data-nav="sponsorsPanel">Sponsors by event</button>
+      <a class="navlink" href="#aboutSection">About</a>
+    </nav>
+    <div class="headnote"><span>A monitoring initiative on<br>EU-focused media events</span>
+      <svg class="flag" viewBox="0 0 42 28" role="img" aria-label="European Union flag"><rect width="42" height="28" fill="#0645ad"/><g fill="#ffdf00"><circle cx="21" cy="5" r="1"/><circle cx="27" cy="7" r="1"/><circle cx="31" cy="12" r="1"/><circle cx="30" cy="18" r="1"/><circle cx="25" cy="22" r="1"/><circle cx="18" cy="23" r="1"/><circle cx="13" cy="19" r="1"/><circle cx="11" cy="13" r="1"/><circle cx="15" cy="7" r="1"/></g></svg>
+    </div>
+  </div>
 </header>
-<section class="hero" aria-labelledby="heroTitle"><div class="herocopy"><p class="eyebrow">MEDIA. POLICY. PEOPLE.</p><h1 id="heroTitle">EU Events Mapping</h1><p class="subtitle">A week-by-week calendar of EU-focused media events, based on official sources, with mapping of sponsors and co-organisers.</p></div>
-<div class="heroart" aria-hidden="true"><img src="hero-illustration.png" alt=""></div></section>
-<main>
-<section class="stats" aria-label="Dashboard statistics">
-<div class="stat"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="7" width="22" height="21" rx="1"/><path d="M10 3v8M22 3v8M5 13h22M11 17h3m4 0h3m-10 5h3m4 0h3"/></svg><div><strong id="totalEvents">—</strong><span>Events tracked</span></div></div>
-<div class="stat"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="6" width="21" height="21" rx="1"/><path d="M10 2v8M19 2v8M4 12h21"/><circle cx="23" cy="23" r="7" fill="#fff"/><path d="M23 19v4l3 2"/></svg><div><strong id="futureEvents">—</strong><span>Upcoming events</span></div></div>
-<div class="stat"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 11l5-5 8 3 5-2 10 8-4 4-6-4-4 3-6-4-4 2z"/><path d="M9 14l5 5m0-3 5 4m0-3 4 3"/></svg><div><strong id="sponsorEvents">—</strong><span>Events with sponsor/partner</span></div></div>
-<div class="stat"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="16" cy="8" r="4"/><circle cx="6" cy="12" r="3"/><circle cx="26" cy="12" r="3"/><path d="M8 27v-3c0-5 3-8 8-8s8 3 8 8v3zM1 26v-3c0-3 2-5 5-5m25 8v-3c0-3-2-5-5-5"/></svg><div><strong id="orgCount">—</strong><span>Organisations</span></div></div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="heroart" aria-hidden="true"><img src="hero-illustration.png" alt=""></div>
+  <div class="wrap"><div class="herocopy">
+    <h1 id="heroTitle">EU Events Mapping</h1>
+    <p class="subtitle">A week-by-week calendar of EU-focused media events, based on official sources, with mapping of sponsors and co-organisers.</p>
+  </div></div>
 </section>
-<section class="toolbar" aria-label="Search and filters">
-<div class="field searchfield"><label for="searchInput" class="sr-only">Search events</label><div class="searchbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="searchInput" type="search" placeholder="Search events, topics, organisations…"></div></div>
-<div class="field"><label for="orgFilter">Organisation</label><select id="orgFilter"><option value="">All organisations</option></select></div>
-<div class="field"><label for="policyFilter">Policy area</label><select id="policyFilter"><option value="">All policy areas</option></select></div>
-<div class="field"><label for="locationFilter">Location</label><select id="locationFilter"><option value="">All locations</option></select></div>
-<div class="field"><label for="monthFilter">Month</label><select id="monthFilter"><option value="">All months</option></select></div>
-<div class="field"><label for="dateFilter">View</label><select id="dateFilter"><option value="upcoming">Upcoming events</option><option value="all">All events — upcoming first</option><option value="sponsored">With sponsors only</option><option value="past">Past events</option></select></div>
-<button id="resetBtn" class="reset" type="button">Reset filters</button>
-</section>
-<nav class="tabs" aria-label="Dashboard sections"><button class="tab active" type="button" data-tab="calendarPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16"/><path d="M7 2v6m10-6v6M3 10h18M7 14h3m3 0h3m-9 4h3"/></svg>Calendar</button><button class="tab" type="button" data-tab="sponsorsPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20v-2c0-3 2-5 6-5s6 2 6 5v2zm12-6c4 0 6 2 6 5v1h-4"/></svg>Sponsors by event</button></nav>
-<section id="calendarPanel" class="panel active" aria-label="Calendar events"></section><section id="sponsorsPanel" class="panel" aria-label="Sponsors by event"></section>
-<section id="aboutSection" class="about"><h2>About this dashboard</h2><p>EU Events Mapping monitors events published by selected EU-focused media organisations and maps the companies and organisations listed as sponsors, partners or co-organisers on their official event pages.</p><div id="notesArea"></div></section>
-<p class="footer" id="updatedLine">Loading event data…</p>
+
+<div class="wrap">
+  <section class="stats" aria-label="Dashboard statistics">
+    <div class="stat"><strong id="totalEvents">—</strong><span>Events tracked</span></div>
+    <div class="stat"><strong id="futureEvents">—</strong><span>Upcoming events</span></div>
+    <div class="stat"><strong id="sponsorEvents">—</strong><span>Events with sponsor/partner</span></div>
+    <div class="stat"><strong id="orgCount">—</strong><span>Organisations</span></div>
+  </section>
+</div>
+
+<div class="bar" id="bar" role="search" aria-label="Search and filters">
+  <div class="wrap">
+    <div class="searchbox">
+      <label for="searchInput" class="sr-only">Search events, organisations, topics and sponsors</label>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      <input id="searchInput" class="control" type="search" placeholder="Search events" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <button class="filtertoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filters">Filters <b id="filterCount"></b></button>
+    <div class="filters" id="filters">
+      <select id="orgFilter" class="control" aria-label="Organisation"><option value="">All organisations</option></select>
+      <select id="policyFilter" class="control" aria-label="Policy area"><option value="">All policy areas</option></select>
+      <select id="locationFilter" class="control" aria-label="Location"><option value="">All locations</option></select>
+      <select id="monthFilter" class="control" aria-label="Month"><option value="">All months</option></select>
+      <button id="resetBtn" class="reset" type="button" hidden>Reset filters</button>
+    </div>
+  </div>
+</div>
+
+<main id="main" class="wrap">
+  <div class="resultsbar">
+    <nav class="tabs" aria-label="Dashboard sections">
+      <button class="tab active" type="button" data-tab="calendarPanel">Calendar</button>
+      <button class="tab" type="button" data-tab="sponsorsPanel">Sponsors by event</button>
+    </nav>
+    <div class="seg" role="group" aria-label="Which events to show" id="viewSeg">
+      <button type="button" data-mode="upcoming" aria-pressed="true">Upcoming</button>
+      <button type="button" data-mode="all" aria-pressed="false">All events</button>
+      <button type="button" data-mode="sponsored" aria-pressed="false">With sponsors</button>
+      <button type="button" data-mode="past" aria-pressed="false">Past</button>
+    </div>
+  </div>
+  <div class="summary" id="summary" aria-live="polite"></div>
+
+  <section id="calendarPanel" class="panel active" aria-label="Calendar events"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></section>
+  <section id="sponsorsPanel" class="panel" aria-label="Sponsors by event"></section>
+
+  <section id="aboutSection" class="about">
+    <h2>About this dashboard</h2>
+    <p>EU Events Mapping monitors events published by selected EU-focused media organisations and maps the companies and organisations listed as sponsors, partners or co-organisers on their official event pages.</p>
+    <div id="notesArea"></div>
+  </section>
+  <p class="footer" id="updatedLine">Loading event data…</p>
 </main>
+
 <script>
 const DATA_URL="data/events.json";let rawEvents=[],sourceNotes=[],dateWindow=null;
 const state={q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:""};
@@ -108,7 +390,7 @@ const sponsorNoise=new Set(["brussels","online","register here","source","open",
 function normaliseSponsorName(n){n=String(n||"").replace(/\s+/g," ").trim().replace(/\s+logo$/i,"").replace(/^logo\s+/i,"").trim();const k=n.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();const c={"tik tok":"TikTok","tiktok":"TikTok","theon":"THEON Group","theon group":"THEON Group","aegean":"AEGEAN","agean":"AEGEAN","getoffers":"GetOffers.com","getoffers com":"GetOffers.com","get offers com":"GetOffers.com","locatee":"LOCATEE","cleantech for see":"Cleantech for SEE","cyprus chamber":"Cyprus Chamber of Commerce & Industry","cyprus chamber of commerce industry":"Cyprus Chamber of Commerce & Industry","medtech europe":"MedTech Europe","efpia":"EFPIA"};return c[k]||n}
 function isUsefulSponsorName(n){n=normaliseSponsorName(n);const low=n.toLowerCase();if(!n||n.length<2||n.length>100||sponsorNoise.has(low)||low.includes("@"))return false;if(/\b(cookie|privacy|terms|copyright|register|livestream|interested in this event|same topic|schedule|programme|program|panellists|speakers|contact us|google maps|add to calendar)\b/i.test(n))return false;if(/\b(will|should|would|explore|address|discuss|appears|appear here)\b/i.test(n)||n.split(/\s+/).length>12)return false;return true}
 function cleanSponsors(e){const seen=new Set();return(e.sponsors||[]).map(s=>({...s,name:normaliseSponsorName(s.name)})).filter(s=>{const k=s.name.toLowerCase().replace(/\W+/g,"");if(!isUsefulSponsorName(s.name)||seen.has(k))return false;seen.add(k);return true})}
-function eventBlob(e){return[e.organization,e.title,e.category,e.city,e.venue,e.description,...cleanSponsors(e).map(s=>`${s.name} ${s.role||""}`)].join(" ").toLowerCase()}
+function eventBlob(e){return[e.organization,e.title,e.category,e.city,e.venue,usefulDescription(e),...cleanSponsors(e).map(s=>`${s.name} ${s.role||""}`)].join(" ").toLowerCase()}
 function today(){const d=new Date();d.setHours(0,0,0,0);return d}
 function past(e){return parseDate(e.date)<today()}
 function compare(a,b,dir="asc"){return(dir==="desc"?-1:1)*a.date.localeCompare(b.date)||String(a.organization).localeCompare(String(b.organization))||String(a.title).localeCompare(String(b.title))}
@@ -119,14 +401,163 @@ function populateFilters(){fillSelect("orgFilter","All organisations",[...new Se
 function sponsorBadges(e){const s=cleanSponsors(e);return s.length?s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}</span>`).join(""):`<span class="badge none">No sponsor/partner listed</span>`}
 function keyFor(e){return String(e.id||`${e.organization}-${e.date}-${e.title}`).replace(/[^a-zA-Z0-9_-]/g,"-")}
 function categoryTags(e){return String(e.category||"").split(",").map(x=>x.trim()).filter(Boolean).slice(0,2).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}
-function eventRow(e){const d=parseDate(e.date),key=keyFor(e),s=cleanSponsors(e),href=eventHref(e),loc=e.city||e.venue||"Location to be confirmed",venue=e.venue&&e.city&&e.venue!==e.city?e.venue:"";const source=href?`<a class="source" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Open source</a>`:"";const title=href?`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>`:esc(e.title);const status=s.length?`<button class="sponsortoggle" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8l4-4 5 2 3-1 6 6-3 3-4-3-3 3-5-4-3 2z"/><path d="M8 10l4 4m0-2 3 3m0-2 2 2"/></svg>Sponsors &amp; partners</button>`:`<button class="sponsortoggle none" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-9v1"/></svg>No sponsor info yet</button>`;const sponsorsHtml=s.length?s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}</span>`).join(""):`<span class="badge none">No sponsor/partner listed</span>`;return `<article class="eventrow"><div class="datecell"><strong class="day">${String(d.getDate()).padStart(2,"0")}</strong><div class="dateinfo">${esc(d.toLocaleDateString("en-GB",{month:"short"}))}<span>${esc(d.toLocaleDateString("en-GB",{weekday:"short"}))}</span></div></div><div class="namecell"><h3 class="eventtitle">${title}</h3><div class="orgname">${esc(e.organization)}</div></div><div class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>${esc(loc)}${venue?`<span class="venue">${esc(venue)}</span>`:""}${e.time_text?`<span class="venue">${esc(e.time_text)}</span>`:""}</span></div><div class="tags">${categoryTags(e)}${e.confidence?`<span class="badge ${esc(e.confidence)}">confidence: ${esc(e.confidence)}</span>`:""}</div><div class="sponsorcell">${status}</div><button class="expand" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}" aria-label="Expand details for ${esc(e.title)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><div class="detail" id="detail-${key}" hidden><div class="detailtitle">Sponsors and co-organisers</div><div class="sponsorbadges">${sponsorsHtml}</div>${e.description?`<p>${esc(e.description)}</p>`:""}<div class="detail-links">${source}${e.end_date?`<span>Ends ${esc(fmtDate(e.end_date))}</span>`:""}${e.date_text?`<span class="muted">${esc(e.date_text)}</span>`:""}</div></div></article>`}
-function weekSections(events,label=""){const groups=new Map();for(const e of events){const start=isoWeekStart(parseDate(e.date)),key=`${start.getFullYear()}-${String(start.getMonth()+1).padStart(2,"0")}-${String(start.getDate()).padStart(2,"0")}`;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e)}return[...groups.entries()].map(([key,group])=>{const start=parseDate(key),end=new Date(start);end.setDate(start.getDate()+6);const labelText=`${fmtDate(key,{day:"2-digit",month:"short",year:"numeric"})} – ${end.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"})}`;return `<section class="week"><div class="weekhead"><h2>${esc(labelText)}</h2><span>${group.length} event${group.length===1?"":"s"}</span></div>${group.map(eventRow).join("")}</section>`}).join("")}
-function renderCalendar(events){const panel=$("calendarPanel");if(!events.length){panel.innerHTML='<div class="empty">No events match the current filters. Try changing the organisation, policy area, location, month or view.</div>';return}const upcoming=events.filter(e=>!past(e)).sort(compare),old=events.filter(past).sort((a,b)=>compare(a,b,"desc"));if(state.dateMode==="all"){panel.innerHTML=[upcoming.length?weekSections(upcoming,"Upcoming"):"",old.length?`<div class="empty"><strong>Past events</strong><br>These events are shown separately because their dates are before today.</div>`+weekSections(old,"Past"):""].join("");return}panel.innerHTML=weekSections(events,state.dateMode==="past"?"Past":"")}
-function renderSponsors(events){const panel=$("sponsorsPanel");if(!events.length){panel.innerHTML='<div class="empty">No events match the current filters.</div>';return}const rows=events.map(e=>{const href=eventHref(e),s=cleanSponsors(e),sh=s.length?`<div class="sponsorbadges">${s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}</span>`).join("")}</div>`:'<span class="muted">—</span>';const roles=s.length?[...new Set(s.map(x=>x.role||"Sponsor / partner"))].join(", "):"";const title=href?`<a class="source" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>`:esc(e.title);return `<tr><td>${sh}</td><td><strong>${title}</strong><br><span class="small">${esc(e.organization)} · ${esc(fmtDate(e.date))}</span></td><td>${esc(roles)}</td><td>${esc([e.venue,e.city].filter(Boolean).join(", "))}</td><td>${href?`<a class="source" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Open</a>`:""}</td></tr>`}).join("");panel.innerHTML=`<div class="tablewrap"><table><thead><tr><th>Sponsors / partners / co-organisers</th><th>Event</th><th>Role detected</th><th>Location</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>`}
-function renderNotes(){const box=$("notesArea");box.innerHTML=sourceNotes.length?`<p>Source and data notes:</p><ul class="notes">${sourceNotes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}
-function render(){const events=filteredEvents();renderStats();renderCalendar(events);renderSponsors(events);renderNotes()}
-function activateTab(id){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.nav===id));document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===id))}
-function bindUI(){$("searchInput").addEventListener("input",e=>{state.q=e.target.value.trim();render()});$("orgFilter").addEventListener("change",e=>{state.org=e.target.value;render()});$("policyFilter").addEventListener("change",e=>{state.policy=e.target.value;render()});$("locationFilter").addEventListener("change",e=>{state.location=e.target.value;render()});$("monthFilter").addEventListener("change",e=>{state.month=e.target.value;render()});$("dateFilter").addEventListener("change",e=>{state.dateMode=e.target.value;render()});$("resetBtn").addEventListener("click",()=>{Object.assign(state,{q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:""});["searchInput","orgFilter","policyFilter","locationFilter","monthFilter"].forEach(id=>$(id).value="");$("dateFilter").value="upcoming";render()});document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>activateTab(b.dataset.tab)));document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>{activateTab(b.dataset.nav);window.scrollTo({top:document.querySelector(".tabs").offsetTop-10,behavior:"smooth"})}));document.addEventListener("click",e=>{const b=e.target.closest("[data-expand]");if(!b)return;const id=b.dataset.expand,detail=$(id);if(!detail)return;const next=detail.hidden;detail.hidden=!next;document.querySelectorAll(`[data-expand="${CSS.escape(id)}"]`).forEach(btn=>btn.setAttribute("aria-expanded",String(next)))})}
-async function loadData(){const response=await fetch(`${DATA_URL}?cacheBust=${Date.now()}`);if(!response.ok)throw new Error(`Could not load ${DATA_URL}`);const data=await response.json();dateWindow=data.date_window||null;rawEvents=(data.events||[]).filter(e=>e.date&&e.title&&(!dateWindow||(e.date>=dateWindow.start&&e.date<=dateWindow.end)));sourceNotes=data.source_notes||[];populateFilters();render();const updated=data.last_updated_utc?new Date(data.last_updated_utc).toLocaleString("en-GB",{timeZoneName:"short"}):"unknown";const windowText=dateWindow?`${dateWindow.start} to ${dateWindow.end}`:"available event dates";$("updatedLine").textContent=`Last data update: ${updated}. Data window: ${windowText}. Upcoming and past events are sorted automatically using today's date.`}
-bindUI();loadData().catch(err=>{$("calendarPanel").innerHTML=`<div class="empty">Could not load event data: ${esc(err.message)}</div>`;$("updatedLine").textContent="Data load failed. Check that data/events.json is present in the repository.";console.error(err)});
-</script></body></html>
+
+/* ───────── Rendering ───────── */
+const ICON={
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>'
+};
+const countLabel=(n,mode)=>{const w=`event${n===1?"":"s"}`;return mode==="upcoming"?`${n} upcoming ${w}`:mode==="past"?`${n} past ${w}`:mode==="sponsored"?`${n} ${w} with sponsors`:`${n} ${w}`};
+function relDay(d){const n=Math.round((d-today())/864e5);if(n===0)return"Today";if(n===1)return"Tomorrow";if(n>1&&n<=14)return`In ${n} days`;return""}
+/* Some scraped descriptions are site-menu text, not event copy. Hidden on screen only; the data is untouched. */
+function usefulDescription(e){const t=String(e.description||"").trim();return t&&!/^(Home|Menu|Skip)\b|Search for:|Search Edition|PARTNER WITH US|MEMBERSHIP|^Fallback entry/i.test(t)?t:""}
+function sponsorCell(e,key,s){
+  if(!s.length)return `<button class="sp none" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}"><span>No sponsors listed</span></button>`;
+  const names=s.slice(0,2).map(x=>x.name).join(", "),more=s.length>2?` +${s.length-2}`:"";
+  return `<button class="sp" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}" title="Show sponsors and partners"><b>${s.length}</b><span>${esc(names)}${more}</span></button>`;
+}
+function eventRow(e,i=0){
+  const d=parseDate(e.date),key=keyFor(e),s=cleanSponsors(e),href=eventHref(e),rel=past(e)?"":relDay(d);
+  const loc=e.city||e.venue||"Location to be confirmed",venue=e.venue&&e.city&&e.venue!==e.city?e.venue:"";
+  const title=href?`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>`:esc(e.title);
+  const source=href?`<a class="source" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Open official event page</a>`:"";
+  const desc=usefulDescription(e);
+  const sponsorsHtml=s.length?s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}${x.role?` <span style="opacity:.7;margin-left:6px">${esc(x.role)}</span>`:""}</span>`).join(""):`<span class="badge none">No sponsor/partner listed</span>`;
+  return `<article class="ev${rel==="Today"?" today":""}" style="--i:${i}">
+<div class="when"><span class="dd">${String(d.getDate()).padStart(2,"0")}</span><span class="mm">${esc(d.toLocaleDateString("en-GB",{month:"short"}))} · ${esc(d.toLocaleDateString("en-GB",{weekday:"short"}))}</span>${rel?`<span class="rel">${rel}</span>`:""}</div>
+<div class="what"><h3>${title}</h3><p class="meta"><span class="org">${esc(e.organization)}</span><span>${ICON.pin}${esc(loc)}${venue?`, ${esc(venue)}`:""}</span>${e.time_text?`<span>${ICON.clock}${esc(e.time_text)}</span>`:""}</p></div>
+<div class="tags">${categoryTags(e)}${e.confidence?`<span class="conf ${esc(e.confidence)}">${esc(e.confidence[0].toUpperCase()+e.confidence.slice(1))} confidence</span>`:""}</div>
+<div class="spc">${sponsorCell(e,key,s)}</div>
+<button class="expand" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}" aria-label="Show details for ${esc(e.title)}">${ICON.chev}</button>
+<div class="detail" id="detail-${key}" hidden><h4>Sponsors and co-organisers</h4><div class="sponsorbadges">${sponsorsHtml}</div>${desc?`<p>${esc(desc)}</p>`:""}<div class="detail-links">${source}${e.end_date&&e.end_date!==e.date?`<span>Ends ${esc(fmtDate(e.end_date))}</span>`:""}${e.date_text?`<span class="muted">${esc(e.date_text)}</span>`:""}</div></div>
+</article>`;
+}
+function weekSections(events){
+  const groups=new Map(),thisWeek=isoWeekStart(today()).getTime();
+  for(const e of events){const start=isoWeekStart(parseDate(e.date)),key=`${start.getFullYear()}-${String(start.getMonth()+1).padStart(2,"0")}-${String(start.getDate()).padStart(2,"0")}`;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e)}
+  return [...groups.entries()].map(([key,group])=>{
+    const start=parseDate(key),end=new Date(start);end.setDate(start.getDate()+6);
+    const label=`${fmtDate(key)} – ${end.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"})}`;
+    return `<section class="week"><div class="weekhead"><h2>${esc(label)}</h2><span class="wk">Week ${isoWeekNumber(start)}</span>${start.getTime()===thisWeek?'<span class="now">This week</span>':""}<span class="n">${group.length} event${group.length===1?"":"s"}</span></div>${group.map((e,i)=>eventRow(e,i)).join("")}</section>`;
+  }).join("");
+}
+function emptyState(msg){return `<div class="empty"><strong>No events match</strong>${msg}<br><button class="reset" type="button" data-reset>Reset filters</button></div>`}
+function renderCalendar(events){
+  const panel=$("calendarPanel");
+  if(!events.length){panel.innerHTML=emptyState("Try a different organisation, policy area, location, month or view.");return}
+  if(state.dateMode==="all"){
+    const upcoming=events.filter(e=>!past(e)).sort(compare),old=events.filter(past).sort((a,b)=>compare(a,b,"desc"));
+    panel.innerHTML=(upcoming.length?weekSections(upcoming):"")+(old.length?`<h2 class="divider">Past events</h2><p class="dividernote">Shown separately because their dates are before today.</p>${weekSections(old)}`:"");
+    return;
+  }
+  panel.innerHTML=weekSections(events);
+}
+function topSponsors(events){
+  const m=new Map();
+  for(const e of events)for(const s of cleanSponsors(e)){const k=s.name;m.set(k,(m.get(k)||new Set()).add(e.id||e.title))}
+  return [...m.entries()].map(([name,set])=>({name,n:set.size})).filter(x=>x.n>1).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name)).slice(0,12);
+}
+function renderSponsors(events){
+  const panel=$("sponsorsPanel");
+  if(!events.length){panel.innerHTML=emptyState("Try a different organisation, policy area, location, month or view.");return}
+  const top=topSponsors(events);
+  const topHtml=top.length?`<div class="topsponsors"><h2>Sponsors appearing at more than one event</h2><div>${top.map(t=>`<button class="topsp" type="button" data-sponsor="${esc(t.name)}">${esc(t.name)}<b>${t.n}</b></button>`).join("")}</div></div>`:"";
+  const rows=events.map((e,i)=>{
+    const href=eventHref(e),s=cleanSponsors(e);
+    const sh=s.length?`<div class="sponsorbadges">${s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}</span>`).join("")}</div>`:'<span class="muted">None listed</span>';
+    const roles=s.length?[...new Set(s.map(x=>x.role||"Sponsor / partner"))].join(", "):"";
+    const title=href?`<a class="ttl" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>`:`<span class="ttl">${esc(e.title)}</span>`;
+    return `<tr style="--i:${i}"><td data-label="Event">${title}<span class="small">${esc(e.organization)} · ${esc(fmtDate(e.date))}</span></td><td data-label="Sponsors, partners and co-organisers">${sh}</td><td data-label="Role detected">${esc(roles)}</td><td data-label="Location">${esc([e.venue,e.city].filter(Boolean).join(", "))}</td><td data-label="Source">${href?`<a class="source" href="${esc(href)}" target="_blank" rel="noopener noreferrer">Open page</a>`:""}</td></tr>`;
+  }).join("");
+  panel.innerHTML=`${topHtml}<div class="tablewrap"><table><thead><tr><th scope="col">Event</th><th scope="col">Sponsors, partners and co-organisers</th><th scope="col">Role detected</th><th scope="col">Location</th><th scope="col">Source</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function renderNotes(){
+  const box=$("notesArea");
+  box.innerHTML=sourceNotes.length?`<details><summary>Source and data notes</summary><ul class="notes">${sourceNotes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></details>`:"";
+}
+function activeFilters(){
+  const f=[];
+  if(state.q)f.push({key:"q",label:`Search: “${state.q}”`});
+  if(state.org)f.push({key:"org",label:state.org});
+  if(state.policy)f.push({key:"policy",label:state.policy});
+  if(state.location)f.push({key:"location",label:state.location});
+  if(state.month)f.push({key:"month",label:MONTHS[Number(state.month)-1]});
+  return f;
+}
+function renderSummary(events){
+  const f=activeFilters(),n=events.length;
+  $("summary").innerHTML=`<span class="count">${countLabel(n,state.dateMode)}</span>`+
+    f.map(x=>`<button class="chip" type="button" data-clear="${x.key}" aria-label="Remove filter: ${esc(x.label)}">${esc(x.label)}${ICON.x}</button>`).join("")+
+    (f.length>1?'<button class="linkbtn" type="button" data-reset>Clear all</button>':"");
+  const dirty=f.length>0||state.dateMode!=="upcoming";
+  $("resetBtn").hidden=!dirty;
+  const selects=f.filter(x=>x.key!=="q").length;
+  $("filterCount").textContent=selects?String(selects):"";
+  ["orgFilter","policyFilter","locationFilter","monthFilter"].forEach(id=>$(id).classList.toggle("on",!!$(id).value));
+  document.querySelectorAll("#viewSeg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===state.dateMode)));
+}
+function render(){
+  const events=filteredEvents();
+  renderStats();renderSummary(events);renderCalendar(events);renderSponsors(events);renderNotes();
+}
+function activateTab(id){
+  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));
+  document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.nav===id));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===id));
+}
+const FIELD_ID={org:"orgFilter",policy:"policyFilter",location:"locationFilter",month:"monthFilter",q:"searchInput"};
+function resetAll(){
+  Object.assign(state,{q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:""});
+  Object.values(FIELD_ID).forEach(id=>$(id).value="");
+  render();
+}
+function bindUI(){
+  $("searchInput").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
+  [["orgFilter","org"],["policyFilter","policy"],["locationFilter","location"],["monthFilter","month"]].forEach(([id,k])=>$(id).addEventListener("change",e=>{state[k]=e.target.value;render()}));
+  $("resetBtn").addEventListener("click",resetAll);
+  $("filterToggle").addEventListener("click",()=>{const o=$("bar").classList.toggle("open");$("filterToggle").setAttribute("aria-expanded",String(o))});
+  document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>activateTab(b.dataset.tab)));
+  document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>{activateTab(b.dataset.nav);document.querySelector(".resultsbar").scrollIntoView({behavior:"smooth",block:"start"})}));
+  document.addEventListener("click",e=>{
+    const view=e.target.closest("#viewSeg button");if(view){state.dateMode=view.dataset.mode;render();return}
+    if(e.target.closest("[data-reset]")){resetAll();return}
+    const clr=e.target.closest("[data-clear]");if(clr){const k=clr.dataset.clear;state[k]="";$(FIELD_ID[k]).value="";render();return}
+    const sp=e.target.closest("[data-sponsor]");if(sp){state.q=sp.dataset.sponsor;$("searchInput").value=state.q;activateTab("sponsorsPanel");render();return}
+    const b=e.target.closest("[data-expand]");if(!b)return;
+    const id=b.dataset.expand,detail=$(id);if(!detail)return;
+    const open=detail.hidden;detail.hidden=!open;
+    document.querySelectorAll(`[data-expand="${CSS.escape(id)}"]`).forEach(btn=>btn.setAttribute("aria-expanded",String(open)));
+  });
+  document.addEventListener("keydown",e=>{
+    if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)){e.preventDefault();$("searchInput").focus()}
+    if(e.key==="Escape"&&document.activeElement===$("searchInput")&&$("searchInput").value){$("searchInput").value="";state.q="";render()}
+  });
+  /* keep sticky week headers just under the filter bar, and add a shadow once it sticks */
+  const bar=$("bar"),setH=()=>document.documentElement.style.setProperty("--bar-h",bar.offsetHeight+"px");
+  setH();if("ResizeObserver"in window)new ResizeObserver(setH).observe(bar);else addEventListener("resize",setH);
+  const sentinel=document.createElement("div");bar.parentNode.insertBefore(sentinel,bar);
+  if("IntersectionObserver"in window)new IntersectionObserver(([en])=>bar.classList.toggle("stuck",!en.isIntersecting),{threshold:0}).observe(sentinel);
+}
+async function loadData(){
+  const response=await fetch(`${DATA_URL}?cacheBust=${Date.now()}`);
+  if(!response.ok)throw new Error(`Could not load ${DATA_URL}`);
+  const data=await response.json();
+  dateWindow=data.date_window||null;
+  rawEvents=(data.events||[]).filter(e=>e.date&&e.title&&(!dateWindow||(e.date>=dateWindow.start&&e.date<=dateWindow.end)));
+  sourceNotes=data.source_notes||[];
+  populateFilters();render();
+  const updated=data.last_updated_utc?new Date(data.last_updated_utc).toLocaleString("en-GB",{timeZoneName:"short"}):"unknown";
+  const windowText=dateWindow?`${dateWindow.start} to ${dateWindow.end}`:"available event dates";
+  $("updatedLine").textContent=`Last data update: ${updated}. Data window: ${windowText}. Upcoming and past events are sorted automatically using today's date.`;
+}
+bindUI();
+loadData().catch(err=>{
+  $("calendarPanel").innerHTML=`<div class="empty"><strong>Event data could not be loaded</strong>${esc(err.message)}. Check that data/events.json is present.</div>`;
+  $("updatedLine").textContent="Data load failed. Check that data/events.json is present in the repository.";
+  console.error(err);
+});
+</script>
+</body>
+</html>
