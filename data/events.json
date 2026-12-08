@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-07T17:12:45+00:00",
+  "last_updated_utc": "2026-12-08T16:54:22+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -697,23 +697,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "ad2edd0b6a5ff178"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Media Partnership - Reality Check: Delivering Europe’s Industrial Transition",
-      "date": "2026-10-13",
-      "date_text": "13-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Residence Palace",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Digital",
-      "url": "https://events.rapporteur.com/event/info/media-partnership-reality-check-delivering-europes-industrial-transition/",
-      "description": "Opening remarks: Antoine Hoxha, Director-General, Fertilizers Europe Keynote speech: Kerstin Jorna, Director General, DG GROW, European Commission Panel I: Decarbonisation in Frame — ambition, costs and delivery Speakers: - Virginijus Sinkevicius MEP - Max Schulman, Copa-Cogeca - Mónica Andrés Enríquez, Executive Vice President for Europe, Yara International & Vice President, Fertilizers Europe Q&A Session Panel II: ETS and the Competitiveness Test Speakers: - Rosalinde van der Vlies, Director, Carbon Markets and Clean Mobility, DG CLIMA, European Commission - Francesco Lombardi Stocchetti , Policy Manager for Carbon Leakage and International Competitiveness, Bellona - Konrad Tajdus, CEO, An",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "1b2ee496381c70b3"
     },
     {
       "organization": "Rapporteur",
@@ -1531,6 +1514,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "61be354316ae9d51"
+    },
+    {
+      "organization": "Rapporteur",
+      "title": "Digital Sovereignty in the AI Era - From control to proof",
+      "date": "2026-12-08",
+      "date_text": "2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Rapporteur Office",
+      "venue": "",
+      "category": "Technology, Digital, Economy",
+      "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
+      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "f6f5f2a98ad9fb6d"
     },
     {
       "organization": "Rapporteur",
