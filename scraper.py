@@ -1121,6 +1121,8 @@ def dedupe_sponsors(candidates: list[Sponsor]) -> list[Sponsor]:
         )
         name = normalize_friends_partner_name(s.name) if is_friends_partner else normalize_company_name(s.name)
         plausible = is_friends_partner_label(name) if is_friends_partner else is_plausible_sponsor(name)
+        if is_rapporteur_label(s):
+            name, plausible = s.name, True
         if not key_for(name) or not plausible:
             continue
         s.name = name
@@ -1356,6 +1358,70 @@ def extract_euractiv_sponsors(soup: BeautifulSoup, source_url: str) -> list[Spon
     return dedupe_sponsors(candidates)
 
 
+# Rapporteur states its sponsors explicitly, as logos under a heading or as "Label: names" lines.
+RAPPORTEUR_LABEL = (
+    r"(?:organi[sz]ed and sponsored|co[- ]?organi[sz]ed|organi[sz]ed|co[- ]?sponsored|sponsored|"
+    r"co[- ]?hosted|hosted|supported|powered|presented) by|in partnership with|with the support of|"
+    r"(?:(?:associate|knowledge|media|event|strategic|institutional|content|supporting) )?(?:partners?|sponsors?|supporters?)"
+)
+RAPPORTEUR_HEADING_RE = re.compile(rf"^(?:{RAPPORTEUR_LABEL})\s*:?$", re.I)
+RAPPORTEUR_LINE_RE = re.compile(rf"^({RAPPORTEUR_LABEL})\s*:\s*(.+)$", re.I)
+RAPPORTEUR_SENTENCE_RE = re.compile(r"^((?i:sponsored by|supported by)) ([A-Z][^.:]{1,60})\.?$")
+
+
+def split_organisation_list(text: str) -> list[str]:
+    """Split 'A, B and C' without breaking names such as 'Industries and Associations'."""
+    parts = [p.strip() for p in re.split(r"[,;](?![^()]*\))", text) if p.strip()]
+    names: list[str] = []
+    for i, part in enumerate(parts):
+        pieces = re.split(r"\s+(?:and|&)\s+", re.sub(r"^(?:and|&)\s+", "", part))
+        closes_list = i > 0 and i == len(parts) - 1 and not re.match(r"(?:and|&)\s", part)
+        shouty = any(len(x) > 2 and x.isupper() and " " not in x for x in pieces)
+        if len(pieces) == 2 and not (closes_list or shouty):
+            pieces = [" and ".join(pieces) if " and " in part else " & ".join(pieces)]
+        names.extend(pieces)
+    out: list[str] = []
+    for name in names:
+        name = re.sub(r"^the\s+", "", clean(name), flags=re.I).rstrip(" .")
+        # 'Bank Gospodarstwa Krajowego, BGK': the second item only abbreviates the first.
+        if out and name.isupper() and name == "".join(w[0] for w in out[-1].split() if w[0].isupper()):
+            continue
+        if 2 <= len(name) <= 100:
+            out.append(name)
+    return out
+
+
+def is_rapporteur_label(sponsor: Sponsor) -> bool:
+    return (sponsor.extraction or "").startswith("rapporteur-")
+
+
+def extract_rapporteur_sponsors(soup: BeautifulSoup, source_url: str) -> list[Sponsor]:
+    found: list[tuple[str, str, str]] = []
+
+    for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
+        label = clean(heading.get_text(" ", strip=True))
+        if not RAPPORTEUR_HEADING_RE.match(label):
+            continue
+        for sib in heading.find_next_siblings():
+            if "supporter" not in (sib.get("class") or []):
+                break
+            for img in sib.find_all("img"):
+                found.append((clean(img.get("alt", "")), label.rstrip(" :"), "rapporteur-logo"))
+
+    for line in clean_lines(soup):
+        match = RAPPORTEUR_LINE_RE.match(line) or RAPPORTEUR_SENTENCE_RE.match(line)
+        if match and len(line) <= 400:
+            label, names = match.group(1), match.group(2)
+            found.extend((name, label, "rapporteur-text") for name in split_organisation_list(names))
+
+    sponsors: dict[str, Sponsor] = {}
+    for name, role, how in found:
+        key = re.sub(r"\W+", "", name).lower()
+        if key and key not in {"rapporteur", "euractiv"} and "@" not in name:
+            sponsors.setdefault(key, Sponsor(name=name, role=role, source_url=source_url, extraction=how, confidence="high"))
+    return list(sponsors.values())
+
+
 def extract_parliament_sponsors(soup: BeautifulSoup, source_url: str) -> list[Sponsor]:
     candidates: list[Sponsor] = []
     # The Parliament places partner/sponsor logos in a right-hand Partners/Sponsors module.
@@ -1555,6 +1621,8 @@ def extract_sponsors_from_soup(soup: BeautifulSoup, source_url: str) -> list[Spo
     labelled sponsor statements, logo metadata, or external sponsor links.
     """
     host = urlparse(source_url).netloc.lower()
+    if "rapporteur.com" in host:
+        return extract_rapporteur_sponsors(soup, source_url)
     if "euractiv.com" in host:
         return extract_euractiv_sponsors(soup, source_url)
     if "theparliamentmagazine.eu" in host:
@@ -2508,10 +2576,11 @@ def dedupe_events(events: Iterable[Event]) -> list[Event]:
                 "friendsofeurope.org" in (sponsor.source_url or "").lower()
                 and (sponsor.extraction or "").startswith("friends-of-europe")
             )
-            sponsor.name = normalize_friends_partner_name(sponsor.name) if is_friends_partner else normalize_company_name(sponsor.name)
+            if not is_rapporteur_label(sponsor):
+                sponsor.name = normalize_friends_partner_name(sponsor.name) if is_friends_partner else normalize_company_name(sponsor.name)
             key = re.sub(r"\W+", "", sponsor.name).lower()
             plausible = is_friends_partner_label(sponsor.name) if is_friends_partner else is_plausible_sponsor(sponsor.name, require_private=True)
-            if key and key not in seen and plausible:
+            if key and key not in seen and (plausible or is_rapporteur_label(sponsor)):
                 seen.add(key)
                 sponsors.append(sponsor)
         event.sponsors = sponsors
