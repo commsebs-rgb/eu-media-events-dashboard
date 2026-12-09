@@ -68,8 +68,8 @@ h1{margin:0 0 14px;color:var(--navy);font-weight:700;font-size:clamp(36px,4.6vw,
 /* ───────── Sticky filter bar ───────── */
 .bar{position:sticky;top:0;z-index:30;margin-top:22px;background:#fff;border-block:1px solid var(--line);transition:box-shadow .2s}
 .bar.stuck{box-shadow:0 10px 22px -16px rgba(17,41,87,.45)}
-.bar .wrap{display:grid;grid-template-columns:minmax(220px,1.7fr) repeat(4,minmax(120px,1fr));gap:10px;align-items:center;padding-block:12px}
-.bar .wrap:has(.reset:not([hidden])){grid-template-columns:minmax(220px,1.7fr) repeat(4,minmax(120px,1fr)) auto}
+.bar .wrap{display:grid;grid-template-columns:minmax(200px,1.5fr) repeat(5,minmax(105px,1fr));gap:10px;align-items:center;padding-block:12px}
+.bar .wrap:has(.reset:not([hidden])){grid-template-columns:minmax(200px,1.5fr) repeat(5,minmax(105px,1fr)) auto}
 .searchbox{position:relative}
 .searchbox svg{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .searchbox kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);padding:1px 7px;border:1px solid var(--line-strong);color:var(--muted);font:500 12px var(--font);background:var(--paper)}
@@ -151,6 +151,8 @@ select.control.on{border-color:var(--blue);background-color:var(--mist);font-wei
 .detail-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:14px;font-size:13.5px}
 .detail-links a{font-weight:500;text-underline-offset:3px}
 .sponsorbadges{display:flex;flex-wrap:wrap;gap:6px}
+.sponsorlink{border:0;border-radius:0;font:inherit;font-size:13px;line-height:1.4;cursor:pointer;text-align:left}.sponsorlink:hover{outline:2px solid #1c4690;outline-offset:0}.sponsorlink:focus-visible{outline:2px solid #1c4690;outline-offset:2px}
+.rolegroup{margin-top:10px}.rolelabel{display:block;margin-bottom:5px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#52657f}
 .badge{display:inline-flex;align-items:center;padding:3px 10px;background:#e9eff8;color:#243d68;font-size:13px;line-height:1.4}
 .badge.high,.badge.has-sponsor{background:var(--ok-bg);color:var(--ok)}
 .badge.low,.badge.manual{background:var(--warn-bg);color:var(--warn)}
@@ -316,6 +318,7 @@ td a.ttl:hover{text-decoration:underline;text-underline-offset:3px}
       <select id="policyFilter" class="control" aria-label="Policy area"><option value="">All policy areas</option></select>
       <select id="locationFilter" class="control" aria-label="Location"><option value="">All locations</option></select>
       <select id="monthFilter" class="control" aria-label="Month"><option value="">All months</option></select>
+      <select id="sponsorFilter" class="control" aria-label="Sponsor or partner"><option value="">All sponsors</option></select>
       <button id="resetBtn" class="reset" type="button" hidden>Reset filters</button>
     </div>
   </div>
@@ -349,7 +352,7 @@ td a.ttl:hover{text-decoration:underline;text-underline-offset:3px}
 
 <script>
 const DATA_URL="data/events.json";let rawEvents=[],sourceNotes=[],dateWindow=null;
-const state={q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:""};
+const state={q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:"",sponsor:""};
 const $=id=>document.getElementById(id);
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 function parseDate(v){const [y,m,d]=String(v||"").split("-").map(Number);return new Date(y,(m||1)-1,d||1)}
@@ -386,18 +389,22 @@ function eventHref(e){
   }catch{return ""}
 }
 
-const sponsorNoise=new Set(["brussels","online","register here","source","open","events calendar","event","events","email protected","[email protected]","image","logo","want to partner with us","click to find out more","european parliament","euractiv","politico","the parliament","euronews","logos","add to calendar","contact","category","start date","end date","location","venue","www","ship"]);
-function normaliseSponsorName(n){n=String(n||"").replace(/\s+/g," ").trim().replace(/\s+logo$/i,"").replace(/^logo\s+/i,"").trim();const k=n.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();const c={"tik tok":"TikTok","tiktok":"TikTok","theon":"THEON Group","theon group":"THEON Group","aegean":"AEGEAN","agean":"AEGEAN","getoffers":"GetOffers.com","getoffers com":"GetOffers.com","get offers com":"GetOffers.com","locatee":"LOCATEE","cleantech for see":"Cleantech for SEE","cyprus chamber":"Cyprus Chamber of Commerce & Industry","cyprus chamber of commerce industry":"Cyprus Chamber of Commerce & Industry","medtech europe":"MedTech Europe","efpia":"EFPIA"};return c[k]||n}
-function isUsefulSponsorName(n){n=normaliseSponsorName(n);const low=n.toLowerCase();if(!n||n.length<2||n.length>100||sponsorNoise.has(low)||low.includes("@"))return false;if(/\b(cookie|privacy|terms|copyright|register|livestream|interested in this event|same topic|schedule|programme|program|panellists|speakers|contact us|google maps|add to calendar)\b/i.test(n))return false;if(/\b(will|should|would|explore|address|discuss|appears|appear here)\b/i.test(n)||n.split(/\s+/).length>12)return false;return true}
-function cleanSponsors(e){const seen=new Set();return(e.sponsors||[]).map(s=>({...s,name:normaliseSponsorName(s.name)})).filter(s=>{const k=s.name.toLowerCase().replace(/\W+/g,"");if(!isUsefulSponsorName(s.name)||seen.has(k))return false;seen.add(k);return true})}
+const sponsorNoise=new Set(["brussels","online","register here","source","open","events calendar","event","events","email protected","[email protected]","image","logo","want to partner with us","click to find out more","european parliament","euractiv","politico","the parliament","euronews","logos","add to calendar","contact","category","start date","end date","location","venue","www","ship","network","banners","screenshot","jdfoe","jacques delors friends of europe foundation","jacques delors friends of europe fondation","link"]);
+function normaliseSponsorName(n){n=String(n||"").replace(/\s+/g," ").trim().replace(/\s+logo$/i,"").replace(/^logo\s+/i,"").replace(/\s+\d{1,2}$/,"").trim();const k=n.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();const c={"tik tok":"TikTok","tiktok":"TikTok","theon":"THEON Group","theon group":"THEON Group","aegean":"AEGEAN","agean":"AEGEAN","getoffers":"GetOffers.com","getoffers com":"GetOffers.com","get offers com":"GetOffers.com","locatee":"LOCATEE","cleantech for see":"Cleantech for SEE","cyprus chamber":"Cyprus Chamber of Commerce & Industry","cyprus chamber of commerce industry":"Cyprus Chamber of Commerce & Industry","medtech europe":"MedTech Europe","aboutamazon":"Amazon","aegeanair":"AEGEAN","aboica":"Aboca","camparigroup":"Campari Group","tata":"Tata Consultancy Services","tcs consultancy services":"Tata Consultancy Services","iru":"International Road Transport Union (IRU)","eib":"European Investment Bank","coca cola europe":"Coca-Cola","astrazeneca":"AstraZeneca","efpia":"EFPIA","european federation of pharmaceutical industries and associations efpia":"EFPIA","european federation of pharmaceutical industries and associations":"EFPIA"};return c[k]||n}
+function sponsorKey(n){return normaliseSponsorName(n).toLowerCase().replace(/\([^)]*\)/g," ").replace(/^the\s+/,"").replace(/\W+/g,"")}
+function isUsefulSponsorName(n){n=normaliseSponsorName(n);const low=n.toLowerCase();if(!n||n.length<2||n.length>100||sponsorNoise.has(low)||low.includes("@"))return false;if(/\b(cookie|privacy|terms|copyright|register|livestream|interested in this event|same topic|schedule|programme|program|panellists|speakers|contact us|google maps|add to calendar)\b/i.test(n))return false;if(/\b(banners?|screenshot|monochrome|svg|slides|vector|wordmark|mono|mix)\b/i.test(n)||/\d{3,}/.test(n))return false;if(/\b(will|should|would|explore|address|discuss|appears|appear here)\b/i.test(n)||n.split(/\s+/).length>12)return false;return true}
+function cleanSponsors(e){const seen=new Set();return(e.sponsors||[]).map(s=>({...s,name:normaliseSponsorName(s.name)})).filter(s=>{const k=sponsorKey(s.name);if(!isUsefulSponsorName(s.name)||seen.has(k))return false;seen.add(k);return true})}
 function eventBlob(e){return[e.organization,e.title,e.category,e.city,e.venue,usefulDescription(e),...cleanSponsors(e).map(s=>`${s.name} ${s.role||""}`)].join(" ").toLowerCase()}
 function today(){const d=new Date();d.setHours(0,0,0,0);return d}
 function past(e){return parseDate(e.date)<today()}
 function compare(a,b,dir="asc"){return(dir==="desc"?-1:1)*a.date.localeCompare(b.date)||String(a.organization).localeCompare(String(b.organization))||String(a.title).localeCompare(String(b.title))}
-function filteredEvents(){const now=today();return rawEvents.filter(e=>{const d=parseDate(e.date),has=cleanSponsors(e).length>0;const cats=String(e.category||"").split(",").map(x=>x.trim());const loc=[e.city,e.venue].filter(Boolean);const month=String(d.getMonth()+1).padStart(2,"0");return(!state.q||eventBlob(e).includes(state.q.toLowerCase()))&&(!state.org||e.organization===state.org)&&(!state.policy||cats.includes(state.policy))&&(!state.location||loc.includes(state.location))&&(!state.month||month===state.month)&&(state.dateMode==="all"||(state.dateMode==="upcoming"&&d>=now)||(state.dateMode==="past"&&d<now)||(state.dateMode==="sponsored"&&has))}).sort((a,b)=>{if(state.dateMode==="past")return compare(a,b,"desc");if(state.dateMode==="all"||state.dateMode==="sponsored"){if(past(a)!==past(b))return past(a)?1:-1;if(past(a))return compare(a,b,"desc")}return compare(a,b)})}
+function filteredEvents(){const now=today();return rawEvents.filter(e=>{const d=parseDate(e.date),has=cleanSponsors(e).length>0;const cats=String(e.category||"").split(",").map(x=>x.trim());const loc=[e.city,e.venue].filter(Boolean);const month=String(d.getMonth()+1).padStart(2,"0");return(!state.q||eventBlob(e).includes(state.q.toLowerCase()))&&(!state.org||e.organization===state.org)&&(!state.sponsor||cleanSponsors(e).some(x=>sponsorKey(x.name)===state.sponsor))&&(!state.policy||cats.includes(state.policy))&&(!state.location||loc.includes(state.location))&&(!state.month||month===state.month)&&(state.dateMode==="all"||(state.dateMode==="upcoming"&&d>=now)||(state.dateMode==="past"&&d<now)||(state.dateMode==="sponsored"&&has))}).sort((a,b)=>{if(state.dateMode==="past")return compare(a,b,"desc");if(state.dateMode==="all"||state.dateMode==="sponsored"){if(past(a)!==past(b))return past(a)?1:-1;if(past(a))return compare(a,b,"desc")}return compare(a,b)})}
 function renderStats(){$("totalEvents").textContent=rawEvents.length;$("futureEvents").textContent=rawEvents.filter(e=>parseDate(e.date)>=today()).length;$("sponsorEvents").textContent=rawEvents.filter(e=>cleanSponsors(e).length).length;$("orgCount").textContent=new Set(rawEvents.map(e=>e.organization)).size}
 function fillSelect(id,first,values){const el=$(id),old=el.value;el.innerHTML=`<option value="">${first}</option>`+values.map(v=>`<option value="${esc(v.value)}">${esc(v.label)}</option>`).join("");if([...el.options].some(o=>o.value===old))el.value=old}
-function populateFilters(){fillSelect("orgFilter","All organisations",[...new Set(rawEvents.map(e=>e.organization).filter(Boolean))].sort().map(v=>({value:v,label:v})));const policies=[...new Set(rawEvents.flatMap(e=>String(e.category||"").split(",").map(s=>s.trim()).filter(Boolean)))].sort();fillSelect("policyFilter","All policy areas",policies.map(v=>({value:v,label:v})));const locations=[...new Set(rawEvents.flatMap(e=>[e.city,e.venue]).filter(Boolean))].sort();fillSelect("locationFilter","All locations",locations.map(v=>({value:v,label:v})));fillSelect("monthFilter","All months",MONTHS.map((m,i)=>({value:String(i+1).padStart(2,"0"),label:m})))}
+function populateFilters(){fillSelect("orgFilter","All organisations",[...new Set(rawEvents.map(e=>e.organization).filter(Boolean))].sort().map(v=>({value:v,label:v})));const policies=[...new Set(rawEvents.flatMap(e=>String(e.category||"").split(",").map(s=>s.trim()).filter(Boolean)))].sort();fillSelect("policyFilter","All policy areas",policies.map(v=>({value:v,label:v})));const locations=[...new Set(rawEvents.flatMap(e=>[e.city,e.venue]).filter(Boolean))].sort();fillSelect("locationFilter","All locations",locations.map(v=>({value:v,label:v})));fillSelect("monthFilter","All months",MONTHS.map((m,i)=>({value:String(i+1).padStart(2,"0"),label:m})));sponsorNames=new Map();rawEvents.forEach(e=>cleanSponsors(e).forEach(x=>{const k=sponsorKey(x.name),o=sponsorNames.get(k)||{name:x.name,n:0};o.n++;sponsorNames.set(k,o)}));fillSelect("sponsorFilter","All sponsors",[...sponsorNames].sort((a,b)=>a[1].name.localeCompare(b[1].name,"en",{sensitivity:"base"})).map(([k,o])=>({value:k,label:`${o.name} (${o.n})`})))}
+let sponsorNames=new Map();function sponsorLabel(k){return(sponsorNames.get(k)||{name:k}).name}
+function sponsorBadge(x){return `<button type="button" class="badge sponsorlink ${esc(x.confidence||"medium")}" data-sponsor="${esc(x.name)}" title="${esc(x.role||"Sponsor / partner")} — show all events with ${esc(x.name)}">${esc(x.name)}</button>`}
+function groupedSponsors(s){const g=new Map();s.forEach(x=>{const r=x.role||"Sponsor / partner";if(!g.has(r))g.set(r,[]);g.get(r).push(x)});return [...g].map(([r,list])=>`<div class="rolegroup"><span class="rolelabel">${esc(r)}</span><div class="sponsorbadges">${list.map(sponsorBadge).join("")}</div></div>`).join("")}
 function sponsorBadges(e){const s=cleanSponsors(e);return s.length?s.map(x=>`<span class="badge ${esc(x.confidence||"medium")}" title="${esc(x.role||"Sponsor / partner")}">${esc(x.name)}</span>`).join(""):`<span class="badge none">No sponsor/partner listed</span>`}
 function keyFor(e){return String(e.id||`${e.organization}-${e.date}-${e.title}`).replace(/[^a-zA-Z0-9_-]/g,"-")}
 function categoryTags(e){return String(e.category||"").split(",").map(x=>x.trim()).filter(Boolean).slice(0,2).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}
@@ -431,7 +438,7 @@ function eventRow(e,i=0){
 <div class="tags">${categoryTags(e)}${e.confidence?`<span class="conf ${esc(e.confidence)}">${esc(e.confidence[0].toUpperCase()+e.confidence.slice(1))} confidence</span>`:""}</div>
 <div class="spc">${sponsorCell(e,key,s)}</div>
 <button class="expand" type="button" data-expand="detail-${key}" aria-expanded="false" aria-controls="detail-${key}" aria-label="Show details for ${esc(e.title)}">${ICON.chev}</button>
-<div class="detail" id="detail-${key}" hidden><h4>Sponsors and co-organisers</h4><div class="sponsorbadges">${sponsorsHtml}</div>${desc?`<p>${esc(desc)}</p>`:""}<div class="detail-links">${source}${e.end_date&&e.end_date!==e.date?`<span>Ends ${esc(fmtDate(e.end_date))}</span>`:""}${e.date_text?`<span class="muted">${esc(e.date_text)}</span>`:""}</div></div>
+<div class="detail" id="detail-${key}" hidden><h4>Sponsors and co-organisers</h4>${s.length?groupedSponsors(s):sponsorsHtml}${desc?`<p>${esc(desc)}</p>`:""}<div class="detail-links">${source}${e.end_date&&e.end_date!==e.date?`<span>Ends ${esc(fmtDate(e.end_date))}</span>`:""}${e.date_text?`<span class="muted">${esc(e.date_text)}</span>`:""}</div></div>
 </article>`;
 }
 function weekSections(events){
@@ -484,6 +491,7 @@ function activeFilters(){
   if(state.policy)f.push({key:"policy",label:state.policy});
   if(state.location)f.push({key:"location",label:state.location});
   if(state.month)f.push({key:"month",label:MONTHS[Number(state.month)-1]});
+  if(state.sponsor)f.push({key:"sponsor",label:`Sponsor: ${sponsorLabel(state.sponsor)}`});
   return f;
 }
 function renderSummary(events){
@@ -495,7 +503,7 @@ function renderSummary(events){
   $("resetBtn").hidden=!dirty;
   const selects=f.filter(x=>x.key!=="q").length;
   $("filterCount").textContent=selects?String(selects):"";
-  ["orgFilter","policyFilter","locationFilter","monthFilter"].forEach(id=>$(id).classList.toggle("on",!!$(id).value));
+  ["orgFilter","policyFilter","locationFilter","monthFilter","sponsorFilter"].forEach(id=>$(id).classList.toggle("on",!!$(id).value));
   document.querySelectorAll("#viewSeg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===state.dateMode)));
 }
 function render(){
@@ -507,15 +515,16 @@ function activateTab(id){
   document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.nav===id));
   document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===id));
 }
-const FIELD_ID={org:"orgFilter",policy:"policyFilter",location:"locationFilter",month:"monthFilter",q:"searchInput"};
+const FIELD_ID={org:"orgFilter",policy:"policyFilter",location:"locationFilter",month:"monthFilter",sponsor:"sponsorFilter",q:"searchInput"};
 function resetAll(){
-  Object.assign(state,{q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:""});
+  Object.assign(state,{q:"",org:"",dateMode:"upcoming",policy:"",location:"",month:"",sponsor:""});
   Object.values(FIELD_ID).forEach(id=>$(id).value="");
   render();
 }
 function bindUI(){
   $("searchInput").addEventListener("input",e=>{state.q=e.target.value.trim();render()});
-  [["orgFilter","org"],["policyFilter","policy"],["locationFilter","location"],["monthFilter","month"]].forEach(([id,k])=>$(id).addEventListener("change",e=>{state[k]=e.target.value;render()}));
+  [["orgFilter","org"],["policyFilter","policy"],["locationFilter","location"],["monthFilter","month"],["sponsorFilter","sponsor"]].forEach(([id,k])=>$(id).addEventListener("change",e=>{state[k]=e.target.value;render()}));
+  $("sponsorFilter").addEventListener("change",e=>{if(e.target.value&&state.dateMode==="upcoming"){state.dateMode="all";render()}});
   $("resetBtn").addEventListener("click",resetAll);
   $("filterToggle").addEventListener("click",()=>{const o=$("bar").classList.toggle("open");$("filterToggle").setAttribute("aria-expanded",String(o))});
   document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>activateTab(b.dataset.tab)));
@@ -524,7 +533,7 @@ function bindUI(){
     const view=e.target.closest("#viewSeg button");if(view){state.dateMode=view.dataset.mode;render();return}
     if(e.target.closest("[data-reset]")){resetAll();return}
     const clr=e.target.closest("[data-clear]");if(clr){const k=clr.dataset.clear;state[k]="";$(FIELD_ID[k]).value="";render();return}
-    const sp=e.target.closest("[data-sponsor]");if(sp){state.q=sp.dataset.sponsor;$("searchInput").value=state.q;activateTab("sponsorsPanel");render();return}
+    const sp=e.target.closest("[data-sponsor]");if(sp){state.sponsor=sponsorKey(sp.dataset.sponsor);state.dateMode="all";$("sponsorFilter").value=state.sponsor;activateTab("calendarPanel");render();document.querySelector(".resultsbar").scrollIntoView({behavior:"smooth",block:"start"});return}
     const b=e.target.closest("[data-expand]");if(!b)return;
     const id=b.dataset.expand,detail=$(id);if(!detail)return;
     const open=detail.hidden;detail.hidden=!open;
