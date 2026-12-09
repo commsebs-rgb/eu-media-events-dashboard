@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-08T16:54:22+00:00",
+  "last_updated_utc": "2026-12-09T19:07:31+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -683,40 +683,6 @@
     },
     {
       "organization": "Rapporteur",
-      "title": "Media Partnership - Global Dialogues 2026. Rethinking Cancer Care, Together: A Person-Centred Approach",
-      "date": "2026-10-13",
-      "date_text": "13-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Press Club",
-      "venue": "",
-      "category": "Health and Consumers, Digital, Health",
-      "url": "https://events.rapporteur.com/event/info/global-dialogues-2026-rethinking-cancer-care-together-a-person-centred-approach/",
-      "description": "WATCH THE RECORDING HERE Cancer diagnoses are projected to rise by nearly 77 per cent by 2050. No health system can absorb that by doing more of the same. The All.Can Global Dialogues 2026 bring together the All.Can community, patient organisations, healthcare professionals, researchers, policymakers and industry partners for a working day in Brussels on how cancer care becomes both better for people and more sustainable for the systems that fund it. The day is anchored in All.Can's 2026 global report, Implementing Person-Centred Cancer Care to Improve Outcomes, Experiences and Efficiency, which draws on evidence from 11 countries and sets out a seven-step pathway for reform. The evidence fo",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "ad2edd0b6a5ff178"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "On the Road to 2040 - Is transport fit for a 90% GHG reduction?",
-      "date": "2026-10-13",
-      "date_text": "13-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Rapporteur Office",
-      "venue": "",
-      "category": "Awards, Energy and Environment, Technology",
-      "url": "https://events.rapporteur.com/event/info/on-the-road-to-2040-is-transport-fit-for-a-90-ghg-reduction/",
-      "description": "Please note that this event is in-person only and will not be livestreamed. The European transport sector remains heavily reliant on fossil liquid fuels and has struggled to reduce its greenhouse gas emissions. While battery electric vehicles (BEVs) are expected to play the leading role in decarbonising road transport, internal combustion engine vehicles will remain a significant part of Europe's fleet in the coming decade, particularly in legacy fleets and harder-to-abate segments. At the same time, renewable fuels, including advanced biofuels and synthetic fuels, are increasingly seen as part of the solution for reducing transport emissions and strengthening Europe's energy security. While",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8d502088ad488120"
-    },
-    {
-      "organization": "Rapporteur",
       "title": "Transport Policy Conference 2026",
       "date": "2026-10-15",
       "date_text": "15-10-2026",
@@ -1041,31 +1007,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "ba6b080825990c98"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "Unlocking the Potential of Biocontrol: Towards a Future-Proof, Science-Based Framework for European Agriculture",
-      "date": "2026-11-12",
-      "date_text": "November 12, 2026",
-      "end_date": "2026-11-12",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/unlocking-the-potential-of-biocontrol-towards-a-future-proof-science-based-framework-for-european-agriculture/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Corteva",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/unlocking-the-potential-of-biocontrol-towards-a-future-proof-science-based-framework-for-european-agriculture/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "d1bb41dafddceaf7"
     },
     {
       "organization": "The Parliament",
@@ -1517,23 +1458,6 @@
     },
     {
       "organization": "Rapporteur",
-      "title": "Digital Sovereignty in the AI Era - From control to proof",
-      "date": "2026-12-08",
-      "date_text": "2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Rapporteur Office",
-      "venue": "",
-      "category": "Technology, Digital, Economy",
-      "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
-      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "f6f5f2a98ad9fb6d"
-    },
-    {
-      "organization": "Rapporteur",
       "title": "How can the revised EU Standardisation Regulation strengthen Europe’s future competitiveness?",
       "date": "2026-12-08",
       "date_text": "08-12-2026",
@@ -1610,6 +1534,23 @@
     },
     {
       "organization": "Rapporteur",
+      "title": "Digital Sovereignty in the AI Era - From control to proof",
+      "date": "2026-12-09",
+      "date_text": "2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Rapporteur Office",
+      "venue": "",
+      "category": "Technology, Digital, Economy",
+      "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
+      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "c31764fb121aaeec"
+    },
+    {
+      "organization": "Rapporteur",
       "title": "Media Partnership: Sovereignty Through Partnership: Trusted Technology in an Interconnected World",
       "date": "2026-12-09",
       "date_text": "09-12-2026",
@@ -1619,7 +1560,7 @@
       "venue": "",
       "category": "Technology, Digital, Economy",
       "url": "https://events.rapporteur.com/event/info/media-partnership-sovereignty-through-partnership-trusted-technology-in-an-interconnected-world/",
-      "description": "REGISTER HERE Europe is entering an important phase in the debate over technology sovereignty. As the European Union seeks to strengthen its security, economic resilience, and AI competitiveness, policymakers are considering how Europe can exercise greater control over critical technologies, infrastructure, and data. At the same time, cloud computing, AI, and other advanced technologies are increasingly global in their development and deployment, making openness, competition, and international partnerships crucial components of Europe’s ability to innovate and scale. Sovereignty Through Partnership: Trusted Technology in an Interconnected World will take place in Brussels at a pivotal moment",
+      "description": "watch livestream HERE Europe is entering an important phase in the debate over technology sovereignty. As the European Union seeks to strengthen its security, economic resilience, and AI competitiveness, policymakers are considering how Europe can exercise greater control over critical technologies, infrastructure, and data. At the same time, cloud computing, AI, and other advanced technologies are increasingly global in their development and deployment, making openness, competition, and international partnerships crucial components of Europe’s ability to innovate and scale. Sovereignty Through Partnership: Trusted Technology in an Interconnected World will take place in Brussels at a pivota",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
