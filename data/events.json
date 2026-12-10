@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-09T19:07:31+00:00",
+  "last_updated_utc": "2026-12-10T21:03:39+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2026-12-31"
+    "end": "2028-06-10"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -24,6 +24,211 @@
     "Sponsor confidence is high for manual entries, medium for labelled text/logo extraction, and low for affiliation/programme inference."
   ],
   "events": [
+    {
+      "organization": "Friends of Europe",
+      "title": "Energy and Climate Summit 2026",
+      "date": "2026-01-07",
+      "date_text": "2026-07-01T18:00:00+00:00",
+      "end_date": "",
+      "time_text": "09:15 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Climate, Energy & Natural Resources",
+      "url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "ENGIE",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "European Investment Bank",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "European Space Agency",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Google",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "International Road Transport Union (IRU)",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Microsoft",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Redeia",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Umicore",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "JDFOE",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "6d33a04644738ab7"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "The Festival of Politics and Ideas – 2026 State of Europe",
+      "date": "2026-01-10",
+      "date_text": "2026-10-01T08:00:00+00:00",
+      "end_date": "",
+      "time_text": "08:00 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Scrub through the track",
+      "url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Coca-Cola",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "John S. Latsis Public Benefit Foundation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "McKinsey",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "TheMerode",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Jacques Delors Friends of Europe Foundation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "EIB",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Umicore",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "The School of Moral Ambition",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "035951ec396a9929"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "From satellites to policy: how Copernicus can support sustainable agriculture, forests and climate resilience",
+      "date": "2026-01-12",
+      "date_text": "2026-12-01T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Digital & Data Governance",
+      "url": "https://www.friendsofeurope.org/events/from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "European Space Agency",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "47c147e5cf9d5eb9"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Back in the game? Europe’s race for digital leadership",
+      "date": "2026-01-27",
+      "date_text": "January 27, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Digital",
+      "url": "https://www.politico.eu/event/back-in-the-game-europes-race-for-digital-leadership/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [
+        {
+          "name": "Connect Europe",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.politico.eu/event/back-in-the-game-europes-race-for-digital-leadership/",
+          "extraction": "auto-section-logo",
+          "confidence": "medium"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "c73c0e47a4301ae1"
+    },
     {
       "organization": "The Parliament",
       "title": "APA Awards 2026",
@@ -109,6 +314,120 @@
       "id": "7eb7f7972daf1a58"
     },
     {
+      "organization": "Friends of Europe",
+      "title": "AI Choice without compromise: privacy, security and consumer control",
+      "date": "2026-02-12",
+      "date_text": "2026-12-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "19:00 ",
+      "city": "Online",
+      "venue": "",
+      "category": "Digital & Data Governance",
+      "url": "https://www.friendsofeurope.org/events/ai-choice-without-compromise-privacy-security-and-consumer-control/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "E+ Europe",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/ai-choice-without-compromise-privacy-security-and-consumer-control/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "e003876e8e251aa8"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Europe’s competitiveness: building what comes next",
+      "date": "2026-02-12",
+      "date_text": "2026-12-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "19:00 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Digital & Data Governance",
+      "url": "https://www.friendsofeurope.org/events/europes-competitiveness-building-what-comes-next/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Tata Consultancy Services",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europes-competitiveness-building-what-comes-next/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Tata",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europes-competitiveness-building-what-comes-next/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "853e0b3c8d32d9dc"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Europe’s next growth engine: building an AI-ready Single Market",
+      "date": "2026-02-12",
+      "date_text": "2026-12-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "13:00 ",
+      "city": "Paris",
+      "venue": "",
+      "category": "Digital & Data Governance",
+      "url": "https://www.friendsofeurope.org/events/europes-next-growth-engine-building-an-ai-ready-single-market/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Google",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europes-next-growth-engine-building-an-ai-ready-single-market/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "JDFOE",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europes-next-growth-engine-building-an-ai-ready-single-market/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "4f4ecc581837dff0"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "TEPS 2027: Digital and Competitiveness Summit",
+      "date": "2026-02-12",
+      "date_text": "2026-12-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "09:00 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Digital & Data Governance",
+      "url": "https://www.friendsofeurope.org/events/teps-2027/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "TCS Consultancy Services",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/teps-2027/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "14536d781ada4e98"
+    },
+    {
       "organization": "The Parliament",
       "title": "International Women’s Day Talks 2026",
       "date": "2026-03-04",
@@ -141,6 +460,38 @@
       "id": "e3df981a963a0215"
     },
     {
+      "organization": "Friends of Europe",
+      "title": "From lessons to capability: delivering NATO’s next generation force",
+      "date": "2026-03-11",
+      "date_text": "2026-11-03T16:30:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Online",
+      "venue": "",
+      "category": "Peace, Security & Defence",
+      "url": "https://www.friendsofeurope.org/events/from-lessons-to-capability-delivering-natos-next-generation-force/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Jacques Delors Friends of Europe Foundation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-lessons-to-capability-delivering-natos-next-generation-force/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "MINDS",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-lessons-to-capability-delivering-natos-next-generation-force/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "25a5592a70c676dc"
+    },
+    {
       "organization": "Euronews",
       "title": "Euronews Health Summit 2026",
       "date": "2026-03-17",
@@ -164,23 +515,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "e0247dcbca38386b"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Agrifood Policy Conference 2027",
-      "date": "2026-04-22",
-      "date_text": "22-04-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Provided upon registration",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Digital",
-      "url": "https://events.rapporteur.com/event/info/agrifood-policy-conference-2027/",
-      "description": "CAP, Cages & Trade: The next chapter for EU farming & food Register here This year’s conference takes place at a pivotal moment for Europe's food and farming sector. The event will bring together policymakers, industry leaders and other stakeholders to discuss some of the key issues shaping the EU agrifood agenda: the future of the Common Agricultural Policy in the context of the long-term budget and possible transitional measures; bargaining power and trading practices in the food supply chain, as the Commission advances work on Unfair Trading Practices (UTPs) and Territorial Supply Constraints (TSCs); the planned phase-out of hen cages; and the expected transition from crates to pen system",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "add387aa93427295"
     },
     {
       "organization": "POLITICO",
@@ -280,6 +614,38 @@
       "confidence": "high",
       "source_official": true,
       "id": "9c50cad627bec8e0"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Europe-China Forum 2026",
+      "date": "2026-05-11",
+      "date_text": "2026-11-05T09:00:00+00:00",
+      "end_date": "",
+      "time_text": "09:00 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Global Europe",
+      "url": "https://www.friendsofeurope.org/events/europe-china-forum-2026/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "JDFOE",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europe-china-forum-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Mission of China to the EU",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/europe-china-forum-2026/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "fa1a207f008cc562"
     },
     {
       "organization": "The Parliament",
@@ -422,6 +788,40 @@
       "id": "91b1d99f837e50f5"
     },
     {
+      "organization": "POLITICO",
+      "title": "Brüssel-Alumni Stammtisch – Special Edition",
+      "date": "2026-06-04",
+      "date_text": "June 4, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/brussel-alumni-stammtisch/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "5d9025f06ec1e9a1"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO Pro Petit-Déjeuner – Budget 2027 : est-ce que ça va (vraiment) mal finir ?",
+      "date": "2026-06-10",
+      "date_text": "2026-10-06T08:15:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/budget-2027-est-ce-que-ca-va-vraiment-mal-finir/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "8eaade38dbfae217"
+    },
+    {
       "organization": "The Parliament",
       "title": "European Biotech Forum 2026",
       "date": "2026-06-11",
@@ -452,6 +852,48 @@
       "confidence": "high",
       "source_official": true,
       "id": "db31efcd44690c58"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "AperoPro: The incoming Irish Presidency of the Council of the EU",
+      "date": "2026-06-17",
+      "date_text": "June 17, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Digital",
+      "url": "https://www.politico.eu/event/aperopro-the-incoming-irish-presidency-of-the-council-of-the-eu/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "8fc2194b29467423"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "AI and future of work: Is the EU prepared for the transition?",
+      "date": "2026-06-29",
+      "date_text": "June 29, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Digital",
+      "url": "https://www.politico.eu/event/ai-and-future-of-work/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [
+        {
+          "name": "OpenAI",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.politico.eu/event/ai-and-future-of-work/",
+          "extraction": "auto-section-logo",
+          "confidence": "medium"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "714fd6ff0b503607"
     },
     {
       "organization": "The Parliament",
@@ -557,7 +999,29 @@
       "category": "Euronews Events",
       "url": "https://events.euronews.com/travel-tourism-summit-2026/",
       "description": "Travel and tourism are entering a new era, shaped by changing traveller expectations, digital innovation, sustainability goals, and an increasingly interconnected global economy.",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Azerbaijan",
+          "role": "Supported by",
+          "source_url": "https://events.euronews.com/travel-tourism-summit-2026/",
+          "extraction": "manual",
+          "confidence": "high"
+        },
+        {
+          "name": "MSC",
+          "role": "Supported by",
+          "source_url": "https://events.euronews.com/travel-tourism-summit-2026/",
+          "extraction": "manual",
+          "confidence": "high"
+        },
+        {
+          "name": "Gran Canaria",
+          "role": "Supported by",
+          "source_url": "https://events.euronews.com/travel-tourism-summit-2026/",
+          "extraction": "manual",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "e7bac9ffb56e4c7b"
@@ -663,55 +1127,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "ce612768d591b2ba"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "From pilot to scale: How can Europe create the right conditions for regenerative agriculture?",
-      "date": "2026-10-13",
-      "date_text": "13-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Rapporteur Office",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Digital",
-      "url": "https://events.rapporteur.com/event/info/from-pilot-to-scale-how-can-europe-create-the-right-conditions-for-regenerative-agriculture/",
-      "description": "Regenerative agriculture is gaining attention as a way to improve soil health, strengthen biodiversity, increase resilience to extreme weather, and support more sustainable food production. Across Europe, farmers are adopting practices such as cover cropping, reduced tillage and crop diversification, while policymakers explore ways to support the transition. Initiatives including the EU Soil Strategy, the Nature Restoration Law, CAP reform discussions and the 2024 Carbon Removal and Carbon Farming Certification Framework highlight the growing focus on climate-smart farming and the role of agriculture in delivering the EU’s environmental objectives. At the same time, interest in regenerative ",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "09dc3307896570b1"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Transport Policy Conference 2026",
-      "date": "2026-10-15",
-      "date_text": "15-10-2026",
-      "end_date": "",
-      "time_text": "09:30",
-      "city": "Provided upon registration",
-      "venue": "",
-      "category": "Technology, Digital, Transport",
-      "url": "https://events.rapporteur.com/event/info/transport-policy-conference-2026/",
-      "description": "On the move to a greener path Watch the recording 09:30 - 09:35 KEYNOTE ADDRESS: Decarbonising transport in the EU – What impact on industry? The EU’s push to decarbonise transport is accelerating, with new rules on CO2 standards, clean fuels, batteries, and infrastructure set to reshape the sector in the coming years. While these measures are central to meeting Europe’s climate goals, they also raise difficult questions about costs, investment needs, and global competitiveness. Industry faces the challenge of adapting to ambitious targets while maintaining production, innovation, and jobs in Europe. This plenary will open the discussion by looking at the broader industrial implications of t",
-      "sponsors": [
-        {
-          "name": "Tyres Europe",
-          "role": "Supported by",
-          "source_url": "https://events.rapporteur.com/event/info/transport-policy-conference-2026/",
-          "extraction": "auto-labelled-text",
-          "confidence": "medium"
-        },
-        {
-          "name": "WGMM",
-          "role": "Supported by",
-          "source_url": "https://events.rapporteur.com/event/info/transport-policy-conference-2026/",
-          "extraction": "auto-labelled-text",
-          "confidence": "medium"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "3873acabe28b5ce8"
     },
     {
       "organization": "Logos",
@@ -876,7 +1291,15 @@
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/energy-efficiency-how-can-it-shape-europes-post-2030-energy-and-climate-framework/",
       "description": "WATCH THE RECORDING As the EU prepares its post-2030 energy and climate framework, energy efficiency is expected to remain a key pillar of the Energy Union. Building on the revised Energy Efficiency Directive, policymakers are now reflecting on how to boost implementation and align the framework with the challenges of the decade ahead. Discussions are evolving beyond targets alone to consider the broader value of energy efficiency, including its contribution to affordability, competitiveness and energy security. While approaches such as Energy Efficiency First and the valuation of wider benefits are gaining attention, stakeholders continue to debate whether these tools help unlock investment",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Enefirst plus",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/energy-efficiency-how-can-it-shape-europes-post-2030-energy-and-climate-framework/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "8f2bdb6eff34c3af"
@@ -893,7 +1316,15 @@
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/global-europe-instrument-role-of-european-development-banks-in-delivering-eu-external-action/",
       "description": "We have now reached full capacity and are unable to accommodate further registrations. More information about the event is available here . As discussions on the European Union's next Multiannual Financial Framework (MFF) advance, development finance is emerging as a key pillar of the EU's external action. Against a backdrop of geopolitical uncertainty, growing investment needs and constrained public resources, the Joint European Financiers for International Cooperation (JEFIC) will convene a high-level discussion on the role of European development banks in delivering the Union's external action objectives. The event will bring together representatives of EU institutions, Member States, dev",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Bank Gospodarstwa Krajowego",
+          "role": "Organised by",
+          "source_url": "https://events.rapporteur.com/event/info/global-europe-instrument-role-of-european-development-banks-in-delivering-eu-external-action/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "ec7c48e453e64d36"
@@ -910,7 +1341,22 @@
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
       "description": "REGISTER HERE A quarter of European children aged seven to nine are overweight or obese, and smoking remains a major cause of preventable death in the EU. The Commission's proposal for the next EU budget leans on new own resources, including a tobacco levy, and a tax on foods high in fat, sugar and salt is now openly discussed. Can a tax designed to discourage consumption also be a reliable source of revenue? Who ends up paying: consumers, businesses or lower-income households? Drawing on the Nanny State Index and Hungary's own food-tax experiment, the panel will ask how Europe can improve health through growth, prosperity and a disciplined EU budget, rather than through a levy on the weekly",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "William Martens Center for European Studies",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "EPICENTER",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "bb7e88f329bcd7b3"
@@ -943,8 +1389,44 @@
       "venue": "",
       "category": "Politics, Enlargement",
       "url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
-      "description": "",
-      "sponsors": [],
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "UNOPS",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "WMG Foundation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "EUmeter",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Regional Cooperation Council (RCC)",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "JDFOE",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "6b56b2a278c3e1be"
@@ -961,7 +1443,22 @@
       "category": "Technology, Digital, Energy",
       "url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
       "description": "REGISTER HERE The Commission's proposed EU KIDS Act would bar children under 13 from social media and set 15 as the EU-wide minimum age for opening an account of their own. Few dispute that children need better protection online. The harder question is what will actually work, and at what cost to privacy, competition and digital freedoms. This forum brings together policymakers, researchers, civil society and industry to test whether age limits can be enforced in practice, how age verification would operate, and what else could make platforms safer: better design, more transparent recommender systems and stronger digital literacy. Sponsored by: The European Liberal Forum and EPICENTER Media ",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "European Liberal Forum",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "EPICENTER",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "9452c07683506993"
@@ -1003,35 +1500,18 @@
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/from-deployment-to-scale-building-europes-co2-transportation-infrastructure-and-markets/",
       "description": "REGISTER HERE Please note that this event is in-person only and will not be livestreamed. Achieving the EU's climate objectives will require emissions reductions across a wide range of sectors, including industries where decarbonisation remains particularly challenging. Within this context, Carbon Capture and Storage (CCS) is increasingly being considered alongside electrification, renewable energy and energy efficiency measures as part of Europe's broader approach to decarbonisation. CCS may play a role in reducing emissions from sectors such as cement, chemicals, refining, steel and other energy-intensive industries. As interest in CCS grows, attention is increasingly turning to the infras",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "ba6b080825990c98"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "Hotel Europe: The Future Of Travel & Technology",
-      "date": "2026-11-16",
-      "date_text": "November 16, 2026",
-      "end_date": "2026-11-19",
-      "time_text": "9:00 am",
-      "city": "Brussels",
-      "venue": "Bump Policy Experience Space",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/hotel-europe-the-future-of-travel-technology/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [
         {
-          "name": "Booking",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/hotel-europe-the-future-of-travel-technology/",
-          "extraction": "auto-section-logo",
+          "name": "ENI",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/from-deployment-to-scale-building-europes-co2-transportation-infrastructure-and-markets/",
+          "extraction": "rapporteur-logo",
           "confidence": "high"
         }
       ],
       "confidence": "high",
       "source_official": true,
-      "id": "a3ca6aafe3d02987"
+      "id": "ba6b080825990c98"
     },
     {
       "organization": "Rapporteur",
@@ -1045,7 +1525,15 @@
       "category": "Technology, Digital, Transport",
       "url": "https://events.rapporteur.com/event/info/ecosystems-brussels-buzzword-or-europes-best-bet-to-scale/",
       "description": "Watch the recording here Europe does not lack ideas, entrepreneurs or world-class research. Its challenge is turning innovation into successful companies that can scale, create industrial jobs and compete globally. As highlighted in the Draghi report, Europe's innovation gap is increasingly a competitiveness issue, while global competitors have developed powerful industrial and innovation ecosystems capable of moving rapidly from technological breakthroughs to commercial deployment. This challenge is particularly visible in mobility. As Europe seeks to decarbonise transport while protecting its industrial base, competition from China and the US is intensifying across electric vehicles, batte",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "EIT mob",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/ecosystems-brussels-buzzword-or-europes-best-bet-to-scale/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "826ef08f8173577e"
@@ -1062,7 +1550,15 @@
       "category": "Health and Consumers, Digital, Economy",
       "url": "https://events.rapporteur.com/event/info/europes-life-sciences-competitiveness-agenda-innovation-investment-and-global-leadership-in-a-changing-world/",
       "description": "Watch the recording here Time: 12:30 - 12:45 KEYNOTE ADDRESS by Olivér Várhelyi, European Commissioner for Health and Animal Welfare --------------------------------------------------------------------------------------------- Time: 12:45 - 13:30 CET Panel 1: The EU Biotech Act - Europe's opportunity to reclaim innovation leadership Europe's life sciences sector remains one of the continent's greatest scientific assets, yet concerns continue to grow over its ability to compete with increasingly attractive innovation ecosystems in the United States and Asia. Investment decisions, research activity and clinical development programmes are increasingly shaped by global competition, raising quest",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "EFPIA",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/europes-life-sciences-competitiveness-agenda-innovation-investment-and-global-leadership-in-a-changing-world/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "ea2243328160f13c"
@@ -1168,7 +1664,15 @@
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/from-ambition-to-action-is-the-critical-raw-materials-act-delivering-for-nickel/",
       "description": "Watch the recording here The EU’s Critical Raw Materials Act (CRMA) was designed to strengthen Europe’s access to the materials essential for its green, digital and defence ambitions. With targets for domestic extraction, processing and recycling, faster permitting and the designation of Strategic Projects, the legislation represents a significant attempt to reduce Europe’s strategic dependencies and build more resilient supply chains. Nickel, classified by the EU as both a critical and strategic raw material, provides an important test of whether these ambitions are translating into improved conditions on the ground. European nickel producers face high energy and operating costs, lengthy in",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Nickel Institute",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/from-ambition-to-action-is-the-critical-raw-materials-act-delivering-for-nickel/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "9f913d580364e71e"
@@ -1277,7 +1781,15 @@
       "category": "Technology, Digital, Transport",
       "url": "https://events.rapporteur.com/event/info/made-with-europe-building-a-competitive-and-open-european-automotive-industry/",
       "description": "WATCH THE RECORDING HERE As the EU seeks to strengthen its industrial base and accelerate the transition to clean mobility, the debate over what constitutes a European-made vehicle is becoming increasingly important. The proposed Industrial Accelerator Act (IAA) and its “Made in Europe” provisions raise fundamental questions about competitiveness, investment, supply chain resilience, and Europe’s relationships with trusted international partners. While strengthening European manufacturing is a shared objective, overly restrictive local-content and assembly requirements risk disrupting established supply chains, increasing costs and undermining the benefits of the EU’s international trade agr",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Hyundai Honda",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/made-with-europe-building-a-competitive-and-open-european-automotive-industry/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "5f8cf92ee4a743a4"
@@ -1311,10 +1823,50 @@
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/federalism-a-route-to-complete-the-single-market/",
       "description": "This event is in-person only and will not be livestreamed. REGISTER HERE The single market is Europe’s biggest economic achievement, and it is still unfinished. IMF estimates suggest the non-tariff barriers left between member states work like a 45% tariff on goods and a 110% tariff on services. That is far higher than the 15% tariff the US now charges on European goods. The European Parliamentary Research Service puts the gain from completing the single market at between €651 billion and €1.1 trillion a year. So why, after more than thirty years, is the single market still incomplete? One answer blames how the Union is built. The treaties give the EU five exclusive competences and fifteen s",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "EPICENTER",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/federalism-a-route-to-complete-the-single-market/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "f9485ff70a3fba11"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO Health Care Summit 2026",
+      "date": "2026-12-01",
+      "date_text": "1–2 December 2026",
+      "end_date": "2026-12-02",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Health",
+      "url": "https://www.politico.eu/health-care-summit-2026/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [
+        {
+          "name": "MedTech Europe",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        },
+        {
+          "name": "EFPIA",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "8c798c8412cf3203"
     },
     {
       "organization": "Rapporteur",
@@ -1327,8 +1879,23 @@
       "venue": "",
       "category": "Technology, Economy, Health",
       "url": "https://events.rapporteur.com/event/info/the-resilience-of-the-future-tax-base-tax-circular-economy-symposium/",
-      "description": "WATCH LIVESTREAM Tax systems play a vital role in shaping economies and society. Major trends, including demographic change, climate risks, the adoption of artificial intelligence, and declining multilateralism are transforming economic activity and the future of tax revenues. The European Business Tax Forum (EBTF) and The Ex’tax Project Foundation invite you to explore how tax frameworks can respond to these developments while supporting Europe’s long-term competitiveness and resilience. The event brings together senior policy makers, business leaders, and fiscal experts for two complementary sessions. Resilience of the Future Tax Base | 12:30-14:15 CET The first session will feature the la",
-      "sponsors": [],
+      "description": "WATCH RECORDING Tax systems play a vital role in shaping economies and society. Major trends, including demographic change, climate risks, the adoption of artificial intelligence, and declining multilateralism are transforming economic activity and the future of tax revenues. The European Business Tax Forum (EBTF) and The Ex’tax Project Foundation invite you to explore how tax frameworks can respond to these developments while supporting Europe’s long-term competitiveness and resilience. The event brings together senior policy makers, business leaders, and fiscal experts for two complementary sessions. Resilience of the Future Tax Base | 12:30-14:15 CET The first session will feature the lau",
+      "sponsors": [
+        {
+          "name": "EBTF",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/the-resilience-of-the-future-tax-base-tax-circular-economy-symposium/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "EX’TAX",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/the-resilience-of-the-future-tax-base-tax-circular-economy-symposium/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "65ed2dd514b958fc"
@@ -1395,7 +1962,15 @@
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/europes-refining-and-fuel-manufacturing-sector-competitiveness-decarbonisation-and-strategic-resilience/",
       "description": "WAtch livestream HERE Europe’s ability to compete globally increasingly depends on how effectively it aligns industrial competitiveness with climate and energy objectives, as reflected in initiatives such as the European Green Deal, Fit for 55, REPowerEU and the Clean Industrial Deal. Within this framework, the role of the refining and fuel manufacturing sector remains debated. While some see it as gradually phasing down as the energy system becomes electrified, others consider it will remain essential for the decarbonisation of heavy duty/long distance transports and many manufacturing processes. The sector is also deeply integrated into Europe’s industrial value chains, supplying not only ",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "FuelsEurope",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/europes-refining-and-fuel-manufacturing-sector-competitiveness-decarbonisation-and-strategic-resilience/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "e5a9565b6a42d5d1"
@@ -1417,22 +1992,22 @@
           "name": "MOL Group",
           "role": "Supported by",
           "source_url": "https://events.rapporteur.com/event/info/energy-environment-policy-conference-2026/",
-          "extraction": "auto-labelled-text",
-          "confidence": "medium"
+          "extraction": "rapporteur-text",
+          "confidence": "high"
         },
         {
           "name": "GSCC",
           "role": "Supported by",
           "source_url": "https://events.rapporteur.com/event/info/energy-environment-policy-conference-2026/",
-          "extraction": "auto-labelled-text",
-          "confidence": "medium"
+          "extraction": "rapporteur-text",
+          "confidence": "high"
         },
         {
           "name": "Iberdrola",
           "role": "Supported by",
           "source_url": "https://events.rapporteur.com/event/info/energy-environment-policy-conference-2026/",
-          "extraction": "auto-labelled-text",
-          "confidence": "medium"
+          "extraction": "rapporteur-text",
+          "confidence": "high"
         }
       ],
       "confidence": "high",
@@ -1468,7 +2043,15 @@
       "category": "Economy and Jobs, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/how-can-the-revised-eu-standardisation-regulation-strengthen-europes-future-competitiveness/",
       "description": "We have now reached full in-person capacity and are no longer able to accomodate further registrations. Please note that this event is in-person only and will not be livestreamed. European standards are a key component of the Single Market. They support innovation, market access, and the implementation of EU legislation by translating policy objectives into practical technical solutions. As the EU seeks to strengthen its competitiveness, leadership, and technological sovereignty, policymakers are reviewing the Standardisation Regulation 1025/2012 as part of the broader European Product Act package, alongside revisions to the New Legislative Framework and the Market Surveillance Regulation. T",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "CEN-CENELEC",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/how-can-the-revised-eu-standardisation-regulation-strengthen-europes-future-competitiveness/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "1235b49d7c007747"
@@ -1485,7 +2068,71 @@
       "category": "Economy and Jobs, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
       "description": "The EU’s civil justice and liability framework is entering a decisive phase. The revised Product Liability Directive (PLD), the Representative Actions Directive (RAD) and the debate on Third-Party Litigation Funding (TPLF) are reshaping the balance between consumer protection and business exposure. The reforms come as the EU makes competitiveness, simplification and better regulation its political priority. The central question is whether the cumulative effect of new liability rules is compatible with the EU’s ambition to reduce regulatory burden and strengthen innovation. The economic stakes are significant. ECIPE estimates that the revised PLD could reduce EU GDP by 0.17–0.24 per cent and ",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "European Justice Forum",
+          "role": "Organised and sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "CMS",
+          "role": "Powered by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "Kennedys",
+          "role": "Powered by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "Jones Day",
+          "role": "Powered by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "U.S. Chamber of Commerce Institute for Legal Reform",
+          "role": "Associate partners",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "MedTech Europe",
+          "role": "Associate partners",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "Fair Civil Justice",
+          "role": "Associate partners",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "European Federation of Pharmaceutical Industries and Associations (EFPIA)",
+          "role": "Associate partners",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        },
+        {
+          "name": "Confederation of Finnish Industries (EK)",
+          "role": "Associate partners",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-annual-eu-civil-justice-conference/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "dd26544ead4c1180"
@@ -1534,23 +2181,6 @@
     },
     {
       "organization": "Rapporteur",
-      "title": "Digital Sovereignty in the AI Era - From control to proof",
-      "date": "2026-12-09",
-      "date_text": "2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Rapporteur Office",
-      "venue": "",
-      "category": "Technology, Digital, Economy",
-      "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
-      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "c31764fb121aaeec"
-    },
-    {
-      "organization": "Rapporteur",
       "title": "Media Partnership: Sovereignty Through Partnership: Trusted Technology in an Interconnected World",
       "date": "2026-12-09",
       "date_text": "09-12-2026",
@@ -1561,7 +2191,15 @@
       "category": "Technology, Digital, Economy",
       "url": "https://events.rapporteur.com/event/info/media-partnership-sovereignty-through-partnership-trusted-technology-in-an-interconnected-world/",
       "description": "watch livestream HERE Europe is entering an important phase in the debate over technology sovereignty. As the European Union seeks to strengthen its security, economic resilience, and AI competitiveness, policymakers are considering how Europe can exercise greater control over critical technologies, infrastructure, and data. At the same time, cloud computing, AI, and other advanced technologies are increasingly global in their development and deployment, making openness, competition, and international partnerships crucial components of Europe’s ability to innovate and scale. Sovereignty Through Partnership: Trusted Technology in an Interconnected World will take place in Brussels at a pivota",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "ITI",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/media-partnership-sovereignty-through-partnership-trusted-technology-in-an-interconnected-world/",
+          "extraction": "rapporteur-text",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "3421ca7ed37e702d"
@@ -1584,6 +2222,38 @@
       "id": "b1873fc06ef871fe"
     },
     {
+      "organization": "Friends of Europe",
+      "title": "Innovation, adaptation and the future force: translating Ukraine’s lessons for NATO",
+      "date": "2026-12-10",
+      "date_text": "2026-10-12T16:00:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Online",
+      "venue": "",
+      "category": "Peace, Security & Defence",
+      "url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Jacques Delors Friends of Europe Foundation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "MINDS",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "cbfbcf9b98d94546"
+    },
+    {
       "organization": "Rapporteur",
       "title": "Delivering 'clean ammonia' - Making EU climate and energy policy fit-for-purpose",
       "date": "2026-12-10",
@@ -1594,8 +2264,16 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/delivering-clean-ammonia-making-eu-climate-and-energy-policy-fit-for-purpose/",
-      "description": "Register here As the EU seeks to balance climate ambitions, energy security and industrial competitiveness, clean ammonia can contribute to the decarbonisation of industry and transport. However, high production costs, uncertain demand, and investment risks continue to constrain its deployment. The review of the Renewable Energy Directive (RED IV), and the revision of the EU Emissions Trading System (ETS) offer opportunities to address these challenges. This Rapporteur Hybrid Conference will explore how the two frameworks can support clean ammonia production and uptake, provide clearer investment signals and safeguard Europe’s industrial competitiveness. OPENING REMARKS: Stephen Jackson , Ch",
-      "sponsors": [],
+      "description": "watch the recording here As the EU seeks to balance climate ambitions, energy security and industrial competitiveness, clean ammonia can contribute to the decarbonisation of industry and transport. However, high production costs, uncertain demand, and investment risks continue to constrain its deployment. The review of the Renewable Energy Directive (RED IV), and the revision of the EU Emissions Trading System (ETS) offer opportunities to address these challenges. This Rapporteur Hybrid Conference will explore how the two frameworks can support clean ammonia production and uptake, provide clearer investment signals and safeguard Europe’s industrial competitiveness. OPENING REMARKS: Stephen J",
+      "sponsors": [
+        {
+          "name": "Ammonia Europe",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/delivering-clean-ammonia-making-eu-climate-and-energy-policy-fit-for-purpose/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "981a09738a53960e"
@@ -1611,8 +2289,16 @@
       "venue": "",
       "category": "Digital, Politics, Sustainability",
       "url": "https://events.rapporteur.com/event/info/eu-china-relations-rebalancing-trade-while-keeping-europe-competitive/",
-      "description": "REGISTER HERE Relations between the EU and China are entering a decisive phase. China remains one of Europe’s most important trading partners, yet growing trade imbalances, industrial overcapacity, unequal market access and concerns over state-supported competition are putting the economic relationship under increasing strain. In her SOTEU address on September 16th, European Commission President Ursula von der Leyen said the EU will use every possible means to reduce its \"unsustainable\" trade deficit trade with China. Von der Leyen said that the imbalance, with a goods trade deficit of €1 billion a day last year, had reached a tipping point and that Europe was already suffering from the seco",
-      "sponsors": [],
+      "description": "WATCH THE RECORDING Relations between the EU and China are entering a decisive phase. China remains one of Europe’s most important trading partners, yet growing trade imbalances, industrial overcapacity, unequal market access and concerns over state-supported competition are putting the economic relationship under increasing strain. In her SOTEU address on September 16th, European Commission President Ursula von der Leyen said the EU will use every possible means to reduce its \"unsustainable\" trade deficit trade with China. Von der Leyen said that the imbalance, with a goods trade deficit of €1 billion a day last year, had reached a tipping point and that Europe was already suffering from th",
+      "sponsors": [
+        {
+          "name": "VDMA",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/eu-china-relations-rebalancing-trade-while-keeping-europe-competitive/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "e1c3f8e2c584f65f"
@@ -1628,8 +2314,16 @@
       "venue": "",
       "category": "Agriculture and Food, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/food-additives-under-the-microscope-lessons-from-the-eu-sweetener-re-evaluations/",
-      "description": "REGISTER HERE The European Union's food additive re-evaluation programme is entering its final phase for low and no-calorie sweeteners. Over the past decade, the European Food Safety Authority (EFSA) has undertaken extensive reviews of authorised sweeteners, applying evolving scientific methodologies and increasingly robust risk assessment practices as part of a broader programme to re-evaluate food additives used across the EU. These assessments have provided valuable insights into how science informs regulatory decision-making and how risk assessment frameworks adapt to new evidence and methodological advances. Low and no-calorie sweeteners have been among the most closely scrutinised food",
-      "sponsors": [],
+      "description": "WACTH LIVESTREAM The European Union's food additive re-evaluation programme is entering its final phase for low and no-calorie sweeteners. Over the past decade, the European Food Safety Authority (EFSA) has undertaken extensive reviews of authorised sweeteners, applying evolving scientific methodologies and increasingly robust risk assessment practices as part of a broader programme to re-evaluate food additives used across the EU. These assessments have provided valuable insights into how science informs regulatory decision-making and how risk assessment frameworks adapt to new evidence and methodological advances. Low and no-calorie sweeteners have been among the most closely scrutinised f",
+      "sponsors": [
+        {
+          "name": "ISA",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/food-additives-under-the-microscope-lessons-from-the-eu-sweetener-re-evaluations/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "1a0cf628cd0c9c0a"
@@ -1645,7 +2339,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/media-partnership-powering-europe-baltic-sea-offshore-wind-momentum/",
-      "description": "REGISTER HERE The development of offshore wind in the Baltic Sea is a regional endeavour, extending beyond individual projects and national markets. With estimated offshore wind potential of around 93 GW, the Baltic Sea offers a major opportunity to advance Europe’s energy transition and strengthen energy security. Turning this potential into operational capacity will require cross-border cooperation, strategic partnerships and a resilient energy system. Poland’s plans for up to 18 GW of offshore wind capacity by 2040 are central to this regional ambition. PGE Polska Grupa Energetyczna holds the country’s largest offshore wind development portfolio, with contracts for difference secured for ",
+      "description": "WATCH THE LIVESTREAM HERE The development of offshore wind in the Baltic Sea is a regional endeavour, extending beyond individual projects and national markets. With estimated offshore wind potential of around 93 GW, the Baltic Sea offers a major opportunity to advance Europe’s energy transition and strengthen energy security. Turning this potential into operational capacity will require cross-border cooperation, strategic partnerships and a resilient energy system. Poland’s plans for up to 18 GW of offshore wind capacity by 2040 are central to this regional ambition. PGE Polska Grupa Energetyczna holds the country’s largest offshore wind development portfolio, with contracts for difference ",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -1675,6 +2369,509 @@
       "confidence": "high",
       "source_official": true,
       "id": "ee7b301019c9a659"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Apero Pro – The Incoming Lithuanian Presidency of the Council of the EU",
+      "date": "2026-12-14",
+      "date_text": "December 14, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/apero-pro-the-incoming-lithuanian-presidency-of-the-council-of-the-eu/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "1f0d4420bd385d86"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Closing the competitiveness gap: Strengthening Trade Enforcement at Home and Abroad",
+      "date": "2027-01-12",
+      "date_text": "January 12, 2027",
+      "end_date": "2027-01-12",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "Policy Events",
+      "url": "https://events.theparliamentmagazine.eu/event/closing-the-competitiveness-gap-strengthening-trade-enforcement-at-home-and-abroad/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "Link",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/closing-the-competitiveness-gap-strengthening-trade-enforcement-at-home-and-abroad/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "ae7729a465f1895d"
+    },
+    {
+      "organization": "Euronews",
+      "title": "Euronews Hub Davos 2027",
+      "date": "2027-01-18",
+      "date_text": "18 January 2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Davos Platz Promenade",
+      "venue": "",
+      "category": "Euronews Events",
+      "url": "https://events.euronews.com/davos2027/",
+      "description": "Euronews House Davos 2027 When: 18-22 January, 2027 Where: Davos Platz Promenade As the world comes together in Davos, Euronews brings Europe and the world into conversation The Euronews House Davos is a space for meaningful dialogue, thought-provoking debate and conversations with the people shaping our future. For an entire week, Euronews will bring together decision-makers, business leaders, policymakers, innovators and thought leaders to explore the issues defining Europe and the world. One shared ambition: impactful conversation to shape a better future. Whether you want to bring your own event to Davos with Euronews or join one of our conversations , there are two ways to be part of th",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "d93cd9c0c23bc061"
+    },
+    {
+      "organization": "Euronews",
+      "title": "Morocco NOW: Road to Davos 2027",
+      "date": "2027-01-19",
+      "date_text": "19 January 2027",
+      "end_date": "",
+      "time_text": "4:00 pm",
+      "city": "Euronews House Davos",
+      "venue": "",
+      "category": "Euronews Events",
+      "url": "https://events.euronews.com/roadtodavos2027/",
+      "description": "Morocco NOW: Road to Davos 2027 When: Tuesday, 19 January 2027 Time: 4:00 pm - 6:30 pm Where: Euronews House Davos Promenade 50 7270 Davos Platz Switzerland Join AMDIE (Moroccan Agency for Investment and Export Development) and Euronews in Davos for an exclusive executive discussion bringing together senior government representatives , international business leaders and investors . As global economic dynamics evolve , the discussion will explore Morocco's growing role as a strategic investment destination, its industrial development ambitions and the opportunities for international partnerships and sustainable growth. The event will offer valuable insights into the future of global investmen",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "da056d4ae9690abf"
+    },
+    {
+      "organization": "Rapporteur",
+      "title": "Digital Sovereignty in the AI Era - From control to proof",
+      "date": "2027-01-26",
+      "date_text": "26-01-2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Rapporteur Office",
+      "venue": "",
+      "category": "Technology, Digital, Economy",
+      "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
+      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
+      "sponsors": [
+        {
+          "name": "IBM",
+          "role": "Sponsored by",
+          "source_url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
+          "extraction": "rapporteur-logo",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "2a374ab810e0629a"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "EU Presidency Outlook: Lithuania",
+      "date": "2027-01-26",
+      "date_text": "January 26, 2027",
+      "end_date": "2027-01-26",
+      "time_text": "6:00 pm",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "PM+ Talks",
+      "url": "https://events.theparliamentmagazine.eu/event/eu-presidency-outlook-lithuania/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "EFPIA",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/eu-presidency-outlook-lithuania/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "ad42b805c1f0381b"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Power imbalance in the agri-food chain: causes and solutions of unfair trading practices",
+      "date": "2027-01-26",
+      "date_text": "January 26, 2027",
+      "end_date": "2027-01-26",
+      "time_text": "8:00 am",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "Policy Events",
+      "url": "https://events.theparliamentmagazine.eu/event/trading-fairly-in-europes-food-supply-chain-how-can-the-eu-improve-its-legislative-framework-and-ensure-better-enforcement/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "FoodDrinkEurope CMYK 300dpi Full BG 01 15 24 798650",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/trading-fairly-in-europes-food-supply-chain-how-can-the-eu-improve-its-legislative-framework-and-ensure-better-enforcement/",
+          "extraction": "auto-section-logo",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "e14990ea70f95a66"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Rare Diseases Roadshow 2027",
+      "date": "2027-01-26",
+      "date_text": "January 26, 2027",
+      "end_date": "2027-06-01",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-roadshow/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "4e1e52dd48c28f1b"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "APA Awards 2027",
+      "date": "2027-01-27",
+      "date_text": "January 27, 2027",
+      "end_date": "2027-01-27",
+      "time_text": "6:30 pm",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "Awards",
+      "url": "https://events.theparliamentmagazine.eu/event/apa-awards-2027/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "3cd5b0e231869a2e"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness",
+      "date": "2027-02-02",
+      "date_text": "2027-02-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "",
+      "venue": "",
+      "category": "Health Systems",
+      "url": "https://www.friendsofeurope.org/events/achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Gilead",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "2e44034ab218616b"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "From evidence to action: delivering Europe’s cardiovascular health agenda",
+      "date": "2027-02-02",
+      "date_text": "2027-02-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "19:00 ",
+      "city": "Warsaw",
+      "venue": "",
+      "category": "Health Systems",
+      "url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "PHSSR",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "AstraZeneca",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        },
+        {
+          "name": "Philips",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "d3dbacf19c3b0e98"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "From innovation to access: can Europe become a launchpad for breakthrough cardiovascular care?",
+      "date": "2027-02-02",
+      "date_text": "2027-02-02T19:00:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "",
+      "venue": "",
+      "category": "Health Systems",
+      "url": "https://www.friendsofeurope.org/events/from-innovation-to-access-can-europe-become-a-launchpad-for-breakthrough-cardiovascular-care/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Edwards",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/from-innovation-to-access-can-europe-become-a-launchpad-for-breakthrough-cardiovascular-care/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "a1d9c650627ccf3a"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
+      "date": "2027-02-02",
+      "date_text": "February 2, 2027",
+      "end_date": "2027-02-02",
+      "time_text": "8:30 am",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "Policy Events",
+      "url": "https://events.theparliamentmagazine.eu/event/from-evidence-to-action-at-breakfast-science-innovation-and-europes-health-agenda/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "c297d3e0b4d35f0f"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Moldova's accession journey: insights on economic governance and modernisation",
+      "date": "2027-02-03",
+      "date_text": "2027-03-02T09:30:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Online",
+      "venue": "",
+      "category": "Peace, Security & Defence",
+      "url": "https://www.friendsofeurope.org/events/moldovas-accession-journey-insights-on-economic-governance-and-modernisation/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [
+        {
+          "name": "Jacques Delors Friends of Europe Fondation",
+          "role": "Sponsor / partner",
+          "source_url": "https://www.friendsofeurope.org/events/moldovas-accession-journey-insights-on-economic-governance-and-modernisation/",
+          "extraction": "friends-of-europe-partners-tab",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "294feac7512c062f"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Peace, Security & Defence Forum 2027",
+      "date": "2027-02-03",
+      "date_text": "2027-03-02T09:30:00+00:00",
+      "end_date": "",
+      "time_text": "09:30 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Peace, Security & Defence",
+      "url": "https://www.friendsofeurope.org/events/peace-security-defence-forum-2027/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "aabb6bdfb7035b18"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Circular Economy Forum 2027",
+      "date": "2027-02-03",
+      "date_text": "February 3, 2027",
+      "end_date": "2027-02-03",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "TownHall Europe",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "Screenshot",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-logo",
+          "confidence": "high"
+        },
+        {
+          "name": "Steel Packaging 24 11 51 896710",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-logo",
+          "confidence": "high"
+        },
+        {
+          "name": "Metalpackagingeurope",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
+          "name": "Suez",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
+          "name": "Steelforpackagingeurope",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
+          "name": "Unesda",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "59c05f901bc47249"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Digital and AI Summit 2027",
+      "date": "2027-03-16",
+      "date_text": "March 16, 2027",
+      "end_date": "2027-03-16",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "TownHall Europe",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/digital-and-ai-summit/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "Qualcomm",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/digital-and-ai-summit/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "2a007e3ffab4d28d"
+    },
+    {
+      "organization": "Rapporteur",
+      "title": "Agrifood Policy Conference 2027",
+      "date": "2027-03-18",
+      "date_text": "18-03-2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Provided upon registration",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Digital",
+      "url": "https://events.rapporteur.com/event/info/agrifood-policy-conference-2027/",
+      "description": "CAP, Cages & Trade: The next chapter for EU farming & food Register here This year’s conference takes place at a pivotal moment for Europe's food and farming sector. The event will bring together policymakers, industry leaders and other stakeholders to discuss some of the key issues shaping the EU agrifood agenda: the future of the Common Agricultural Policy in the context of the long-term budget and possible transitional measures; bargaining power and trading practices in the food supply chain, as the Commission advances work on Unfair Trading Practices (UTPs) and Territorial Supply Constraints (TSCs); the planned phase-out of hen cages; and the expected transition from crates to pen system",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "024ccca66aa6c743"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "European Investment Forum 2027",
+      "date": "2027-04-20",
+      "date_text": "April 20, 2027",
+      "end_date": "2027-04-20",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "TownHall Europe",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/european-investment-forum/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "26d0901736c69d50"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "European Industry Forum 2027",
+      "date": "2027-05-11",
+      "date_text": "May 11, 2027",
+      "end_date": "2027-05-11",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "TownHall Europe",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/european-industry-forum/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "295a372d8c575fd6"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Rare Diseases Forum 2027",
+      "date": "2027-06-01",
+      "date_text": "June 1, 2027",
+      "end_date": "2027-06-02",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "TownHall Europe",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-forum-2/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "0ff7a0cf182e42a7"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "The Festival of Politics and Ideas – State of Europe 2027",
+      "date": "2027-09-30",
+      "date_text": "30 Sep 2027",
+      "end_date": "",
+      "time_text": "08:00 ",
+      "city": "",
+      "venue": "",
+      "category": "Scrub through the track",
+      "url": "https://www.friendsofeurope.org/events/the-festival-of-politics-and-ideas-state-of-europe-2027/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "1dfc342b6471fe4d"
     }
   ]
 }
