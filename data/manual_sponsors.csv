@@ -1,3 +1,6 @@
 organization,title_contains,event_date,sponsor,role,source_url
 # Example row - delete or replace this line,,,,,
 # Euractiv,Tech Policy Conference,2026-06-23,Example Sponsor,Main sponsor,https://example.com
+Euronews,Travel & Tourism Summit,2026-09-29,Azerbaijan,Supported by,https://events.euronews.com/travel-tourism-summit-2026/
+Euronews,Travel & Tourism Summit,2026-09-29,MSC,Supported by,https://events.euronews.com/travel-tourism-summit-2026/
+Euronews,Travel & Tourism Summit,2026-09-29,Gran Canaria,Supported by,https://events.euronews.com/travel-tourism-summit-2026/

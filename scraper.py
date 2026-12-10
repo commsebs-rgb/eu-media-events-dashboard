@@ -25,6 +25,7 @@ Important:
 
 from __future__ import annotations
 
+import copy
 import csv
 import hashlib
 import json
@@ -33,7 +34,7 @@ import re
 import time
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Iterable, Optional
 from urllib.parse import urljoin, urlparse, urlunparse, parse_qsl, urlencode
@@ -48,7 +49,7 @@ OUTPUT_FILE = DATA_DIR / "events.json"
 MANUAL_SPONSORS_FILE = DATA_DIR / "manual_sponsors.csv"
 
 START_DATE = date.fromisoformat(os.getenv("START_DATE", "2026-01-01"))
-END_DATE = date.fromisoformat(os.getenv("END_DATE", "2026-12-31"))
+END_DATE = date.fromisoformat(os.getenv("END_DATE") or (date.today() + timedelta(days=548)).isoformat())
 
 USER_AGENT = os.getenv(
     "USER_AGENT",
@@ -333,7 +334,12 @@ class Scraper:
         html = self.get(url)
         if not html:
             return None
-        return BeautifulSoup(html, "lxml")
+        soup = BeautifulSoup(html, "lxml")
+        # lxml silently stops at some malformed markup (Friends of Europe pages lose 85% of their content);
+        # when that happens, parse again with the slower but forgiving built-in parser.
+        if len(str(soup)) < 0.5 * len(html):
+            soup = BeautifulSoup(html, "html.parser")
+        return soup
 
 
 def clean(text: str) -> str:
@@ -485,7 +491,7 @@ def title_from_image_src(src: str) -> str:
 
 
 def clean_lines(soup: BeautifulSoup) -> list[str]:
-    clone = BeautifulSoup(str(soup), "lxml")
+    clone = copy.copy(soup)  # copy the tree; re-parsing the string with lxml would truncate some pages again
     for tag in clone(["script", "style", "noscript", "svg"]):
         tag.decompose()
     text = clone.get_text("\n")
@@ -1121,6 +1127,8 @@ def dedupe_sponsors(candidates: list[Sponsor]) -> list[Sponsor]:
         )
         name = normalize_friends_partner_name(s.name) if is_friends_partner else normalize_company_name(s.name)
         plausible = is_friends_partner_label(name) if is_friends_partner else is_plausible_sponsor(name)
+        if is_rapporteur_label(s):
+            name, plausible = s.name, True
         if not key_for(name) or not plausible:
             continue
         s.name = name
@@ -1356,6 +1364,70 @@ def extract_euractiv_sponsors(soup: BeautifulSoup, source_url: str) -> list[Spon
     return dedupe_sponsors(candidates)
 
 
+# Rapporteur states its sponsors explicitly, as logos under a heading or as "Label: names" lines.
+RAPPORTEUR_LABEL = (
+    r"(?:organi[sz]ed and sponsored|co[- ]?organi[sz]ed|organi[sz]ed|co[- ]?sponsored|sponsored|"
+    r"co[- ]?hosted|hosted|supported|powered|presented) by|in partnership with|with the support of|"
+    r"(?:(?:associate|knowledge|media|event|strategic|institutional|content|supporting) )?(?:partners?|sponsors?|supporters?)"
+)
+RAPPORTEUR_HEADING_RE = re.compile(rf"^(?:{RAPPORTEUR_LABEL})\s*:?$", re.I)
+RAPPORTEUR_LINE_RE = re.compile(rf"^({RAPPORTEUR_LABEL})\s*:\s*(.+)$", re.I)
+RAPPORTEUR_SENTENCE_RE = re.compile(r"^((?i:sponsored by|supported by)) ([A-Z][^.:]{1,60})\.?$")
+
+
+def split_organisation_list(text: str) -> list[str]:
+    """Split 'A, B and C' without breaking names such as 'Industries and Associations'."""
+    parts = [p.strip() for p in re.split(r"[,;](?![^()]*\))", text) if p.strip()]
+    names: list[str] = []
+    for i, part in enumerate(parts):
+        pieces = re.split(r"\s+(?:and|&)\s+", re.sub(r"^(?:and|&)\s+", "", part))
+        closes_list = i > 0 and i == len(parts) - 1 and not re.match(r"(?:and|&)\s", part)
+        shouty = any(len(x) > 2 and x.isupper() and " " not in x for x in pieces)
+        if len(pieces) == 2 and not (closes_list or shouty):
+            pieces = [" and ".join(pieces) if " and " in part else " & ".join(pieces)]
+        names.extend(pieces)
+    out: list[str] = []
+    for name in names:
+        name = re.sub(r"^the\s+", "", clean(name), flags=re.I).rstrip(" .")
+        # 'Bank Gospodarstwa Krajowego, BGK': the second item only abbreviates the first.
+        if out and name.isupper() and name == "".join(w[0] for w in out[-1].split() if w[0].isupper()):
+            continue
+        if 2 <= len(name) <= 100:
+            out.append(name)
+    return out
+
+
+def is_rapporteur_label(sponsor: Sponsor) -> bool:
+    return (sponsor.extraction or "").startswith("rapporteur-")
+
+
+def extract_rapporteur_sponsors(soup: BeautifulSoup, source_url: str) -> list[Sponsor]:
+    found: list[tuple[str, str, str]] = []
+
+    for heading in soup.find_all(["h2", "h3", "h4", "h5"]):
+        label = clean(heading.get_text(" ", strip=True))
+        if not RAPPORTEUR_HEADING_RE.match(label):
+            continue
+        for sib in heading.find_next_siblings():
+            if "supporter" not in (sib.get("class") or []):
+                break
+            for img in sib.find_all("img"):
+                found.append((clean(img.get("alt", "")), label.rstrip(" :"), "rapporteur-logo"))
+
+    for line in clean_lines(soup):
+        match = RAPPORTEUR_LINE_RE.match(line) or RAPPORTEUR_SENTENCE_RE.match(line)
+        if match and len(line) <= 400:
+            label, names = match.group(1), match.group(2)
+            found.extend((name, label, "rapporteur-text") for name in split_organisation_list(names))
+
+    sponsors: dict[str, Sponsor] = {}
+    for name, role, how in found:
+        key = re.sub(r"\W+", "", name).lower()
+        if key and key not in {"rapporteur", "euractiv"} and "@" not in name:
+            sponsors.setdefault(key, Sponsor(name=name, role=role, source_url=source_url, extraction=how, confidence="high"))
+    return list(sponsors.values())
+
+
 def extract_parliament_sponsors(soup: BeautifulSoup, source_url: str) -> list[Sponsor]:
     candidates: list[Sponsor] = []
     # The Parliament places partner/sponsor logos in a right-hand Partners/Sponsors module.
@@ -1555,6 +1627,8 @@ def extract_sponsors_from_soup(soup: BeautifulSoup, source_url: str) -> list[Spo
     labelled sponsor statements, logo metadata, or external sponsor links.
     """
     host = urlparse(source_url).netloc.lower()
+    if "rapporteur.com" in host:
+        return extract_rapporteur_sponsors(soup, source_url)
     if "euractiv.com" in host:
         return extract_euractiv_sponsors(soup, source_url)
     if "theparliamentmagazine.eu" in host:
@@ -1686,6 +1760,12 @@ def extract_event_from_detail(scraper: Scraper, organization: str, url: str, def
         return None
 
     date_text = select_event_date_text(soup, lines, full_text, title, url, organization)
+    if not date_text:
+        # Friends of Europe prints the date as separate <span>s that run together as "03Jul2026" in plain text;
+        # the machine-readable <time datetime> next to it is reliable.
+        stamp = soup.select_one(".e-head__date time[datetime]")
+        if stamp:
+            date_text = stamp.get("datetime", "")[:10]
     date_iso = parse_iso_date(date_text)
     if not date_iso or not in_range(date_iso):
         return None
@@ -2508,10 +2588,11 @@ def dedupe_events(events: Iterable[Event]) -> list[Event]:
                 "friendsofeurope.org" in (sponsor.source_url or "").lower()
                 and (sponsor.extraction or "").startswith("friends-of-europe")
             )
-            sponsor.name = normalize_friends_partner_name(sponsor.name) if is_friends_partner else normalize_company_name(sponsor.name)
+            if not is_rapporteur_label(sponsor):
+                sponsor.name = normalize_friends_partner_name(sponsor.name) if is_friends_partner else normalize_company_name(sponsor.name)
             key = re.sub(r"\W+", "", sponsor.name).lower()
             plausible = is_friends_partner_label(sponsor.name) if is_friends_partner else is_plausible_sponsor(sponsor.name, require_private=True)
-            if key and key not in seen and plausible:
+            if key and key not in seen and (plausible or is_rapporteur_label(sponsor)):
                 seen.add(key)
                 sponsors.append(sponsor)
         event.sponsors = sponsors
@@ -2552,6 +2633,43 @@ def build_payload(events: list[Event]) -> dict:
     }
 
 
+def fix_generic_titles(events: list[Event]) -> None:
+    """Some pages only expose a tab name such as "Agenda" as title; the real title opens the description."""
+    for e in events:
+        if e.title.strip().lower() in {"agenda", "programme", "program", "overview", "home", "register"}:
+            m = re.match(r"(.{8,120}?)\s+(?:When|Date):", e.description or "")
+            if m:
+                e.title = clean(m.group(1))
+
+
+def check_coverage(events: list[Event]) -> None:
+    """Stop before overwriting good data if a site change made sponsor detection collapse."""
+    def per_org(items) -> dict[str, tuple[int, int]]:
+        out: dict[str, list[int]] = {}
+        for e in items:
+            org = e["organization"] if isinstance(e, dict) else e.organization
+            has = bool(e["sponsors"] if isinstance(e, dict) else e.sponsors)
+            c = out.setdefault(org, [0, 0])
+            c[0] += has
+            c[1] += 1
+        return {k: (v[0], v[1]) for k, v in out.items()}
+
+    new = per_org(events)
+    print("[ok] sponsor coverage by organisation: " + ", ".join(f"{o} {h}/{n}" for o, (h, n) in sorted(new.items())))
+    try:
+        old = per_org(json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))["events"])
+    except (OSError, ValueError, KeyError):
+        return
+    for org, (old_has, old_n) in old.items():
+        new_has, new_n = new.get(org, (0, 0))
+        # Only organisations that had a meaningful number of sponsored events are compared.
+        if old_has >= 5 and new_has < old_has * 0.5:
+            raise SystemExit(
+                f"[error] {org}: events with sponsors fell from {old_has}/{old_n} to {new_has}/{new_n}. "
+                "The source site probably changed; keeping the previous events.json untouched."
+            )
+
+
 def main() -> None:
     DATA_DIR.mkdir(exist_ok=True)
     scraper = Scraper()
@@ -2570,8 +2688,10 @@ def main() -> None:
     events = dedupe_events(all_events)
     apply_manual_sponsors(events)
     apply_known_event_fixes(events)
+    fix_generic_titles(events)
     events = remove_unreliable_politico_dates(events)
     events = dedupe_events(events)
+    check_coverage(events)
     payload = build_payload(events)
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[ok] wrote {len(events)} events to {OUTPUT_FILE}")

@@ -30,8 +30,10 @@ jobs:
       - name: Scrape official event sources
         env:
           START_DATE: "2026-01-01"
-          END_DATE: "2026-12-31"
-        run: python scraper.py
+        run: |
+          # Rolling window: always look 18 months ahead, so new events never fall outside it.
+          export END_DATE="$(date -u -d '+18 months' +%F)"
+          python scraper.py
 
       - name: Show output summary
         run: |
