@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-10T21:03:39+00:00",
+  "last_updated_utc": "2026-12-11T22:07:42+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-10"
+    "end": "2028-06-11"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -205,31 +205,6 @@
       "id": "47c147e5cf9d5eb9"
     },
     {
-      "organization": "POLITICO",
-      "title": "Back in the game? Europe’s race for digital leadership",
-      "date": "2026-01-27",
-      "date_text": "January 27, 2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Digital",
-      "url": "https://www.politico.eu/event/back-in-the-game-europes-race-for-digital-leadership/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "Connect Europe",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.politico.eu/event/back-in-the-game-europes-race-for-digital-leadership/",
-          "extraction": "auto-section-logo",
-          "confidence": "medium"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "c73c0e47a4301ae1"
-    },
-    {
       "organization": "The Parliament",
       "title": "APA Awards 2026",
       "date": "2026-01-28",
@@ -426,38 +401,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "14536d781ada4e98"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "International Women’s Day Talks 2026",
-      "date": "2026-03-04",
-      "date_text": "March 4, 2026",
-      "end_date": "2026-03-04",
-      "time_text": "9:00 am",
-      "city": "Brussels",
-      "venue": "TownHall Europe",
-      "category": "Summits",
-      "url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Besins Healthcare",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        },
-        {
-          "name": "Abbvie",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "e3df981a963a0215"
     },
     {
       "organization": "Friends of Europe",
@@ -788,40 +731,6 @@
       "id": "91b1d99f837e50f5"
     },
     {
-      "organization": "POLITICO",
-      "title": "Brüssel-Alumni Stammtisch – Special Edition",
-      "date": "2026-06-04",
-      "date_text": "June 4, 2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Politics",
-      "url": "https://www.politico.eu/event/brussel-alumni-stammtisch/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "5d9025f06ec1e9a1"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "POLITICO Pro Petit-Déjeuner – Budget 2027 : est-ce que ça va (vraiment) mal finir ?",
-      "date": "2026-06-10",
-      "date_text": "2026-10-06T08:15:00+00:00",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Politics",
-      "url": "https://www.politico.eu/event/budget-2027-est-ce-que-ca-va-vraiment-mal-finir/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8eaade38dbfae217"
-    },
-    {
       "organization": "The Parliament",
       "title": "European Biotech Forum 2026",
       "date": "2026-06-11",
@@ -852,48 +761,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "db31efcd44690c58"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "AperoPro: The incoming Irish Presidency of the Council of the EU",
-      "date": "2026-06-17",
-      "date_text": "June 17, 2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Digital",
-      "url": "https://www.politico.eu/event/aperopro-the-incoming-irish-presidency-of-the-council-of-the-eu/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8fc2194b29467423"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "AI and future of work: Is the EU prepared for the transition?",
-      "date": "2026-06-29",
-      "date_text": "June 29, 2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Digital",
-      "url": "https://www.politico.eu/event/ai-and-future-of-work/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "OpenAI",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.politico.eu/event/ai-and-future-of-work/",
-          "extraction": "auto-section-logo",
-          "confidence": "medium"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "714fd6ff0b503607"
     },
     {
       "organization": "The Parliament",
@@ -1280,88 +1147,6 @@
       "id": "c26238e9c7d7da3b"
     },
     {
-      "organization": "Rapporteur",
-      "title": "Energy efficiency – How can it shape Europe’s post-2030 energy and climate framework?",
-      "date": "2026-10-29",
-      "date_text": "29-10-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Online",
-      "venue": "",
-      "category": "Awards, Energy and Environment, Technology",
-      "url": "https://events.rapporteur.com/event/info/energy-efficiency-how-can-it-shape-europes-post-2030-energy-and-climate-framework/",
-      "description": "WATCH THE RECORDING As the EU prepares its post-2030 energy and climate framework, energy efficiency is expected to remain a key pillar of the Energy Union. Building on the revised Energy Efficiency Directive, policymakers are now reflecting on how to boost implementation and align the framework with the challenges of the decade ahead. Discussions are evolving beyond targets alone to consider the broader value of energy efficiency, including its contribution to affordability, competitiveness and energy security. While approaches such as Energy Efficiency First and the valuation of wider benefits are gaining attention, stakeholders continue to debate whether these tools help unlock investment",
-      "sponsors": [
-        {
-          "name": "Enefirst plus",
-          "role": "Sponsored by",
-          "source_url": "https://events.rapporteur.com/event/info/energy-efficiency-how-can-it-shape-europes-post-2030-energy-and-climate-framework/",
-          "extraction": "rapporteur-logo",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8f2bdb6eff34c3af"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Media Partnership - Global Europe Instrument: Role of European Development Banks in Delivering EU External Action",
-      "date": "2026-11-03",
-      "date_text": "03-11-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Permanent Representation of Poland to the EU",
-      "venue": "",
-      "category": "Technology, Economy, Health",
-      "url": "https://events.rapporteur.com/event/info/global-europe-instrument-role-of-european-development-banks-in-delivering-eu-external-action/",
-      "description": "We have now reached full capacity and are unable to accommodate further registrations. More information about the event is available here . As discussions on the European Union's next Multiannual Financial Framework (MFF) advance, development finance is emerging as a key pillar of the EU's external action. Against a backdrop of geopolitical uncertainty, growing investment needs and constrained public resources, the Joint European Financiers for International Cooperation (JEFIC) will convene a high-level discussion on the role of European development banks in delivering the Union's external action objectives. The event will bring together representatives of EU institutions, Member States, dev",
-      "sponsors": [
-        {
-          "name": "Bank Gospodarstwa Krajowego",
-          "role": "Organised by",
-          "source_url": "https://events.rapporteur.com/event/info/global-europe-instrument-role-of-european-development-banks-in-delivering-eu-external-action/",
-          "extraction": "rapporteur-text",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "ec7c48e453e64d36"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Media Partnership: Who Foots the Bill? Health Taxes and the EU's Search for Revenue",
-      "date": "2026-11-03",
-      "date_text": "03-11-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Martens Centre HQ",
-      "venue": "",
-      "category": "Technology, Economy, Health",
-      "url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
-      "description": "REGISTER HERE A quarter of European children aged seven to nine are overweight or obese, and smoking remains a major cause of preventable death in the EU. The Commission's proposal for the next EU budget leans on new own resources, including a tobacco levy, and a tax on foods high in fat, sugar and salt is now openly discussed. Can a tax designed to discourage consumption also be a reliable source of revenue? Who ends up paying: consumers, businesses or lower-income households? Drawing on the Nanny State Index and Hungary's own food-tax experiment, the panel will ask how Europe can improve health through growth, prosperity and a disciplined EU budget, rather than through a levy on the weekly",
-      "sponsors": [
-        {
-          "name": "William Martens Center for European Studies",
-          "role": "Sponsored by",
-          "source_url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
-          "extraction": "rapporteur-text",
-          "confidence": "high"
-        },
-        {
-          "name": "EPICENTER",
-          "role": "Sponsored by",
-          "source_url": "https://events.rapporteur.com/event/info/media-partnership-who-foots-the-bill-health-taxes-and-the-eus-search-for-revenue/",
-          "extraction": "rapporteur-text",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "bb7e88f329bcd7b3"
-    },
-    {
       "organization": "Euronews",
       "title": "Euronews EU Enlargement Summit 2026",
       "date": "2026-11-04",
@@ -1430,38 +1215,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "6b56b2a278c3e1be"
-    },
-    {
-      "organization": "Rapporteur",
-      "title": "Media Partnership: U15 Social Media Forum. Beyond Prohibition: Would a Social Media Ban Save Our Children?",
-      "date": "2026-11-04",
-      "date_text": "04-11-2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "European Parliament, Spinelli building, room 7F387",
-      "venue": "",
-      "category": "Technology, Digital, Energy",
-      "url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
-      "description": "REGISTER HERE The Commission's proposed EU KIDS Act would bar children under 13 from social media and set 15 as the EU-wide minimum age for opening an account of their own. Few dispute that children need better protection online. The harder question is what will actually work, and at what cost to privacy, competition and digital freedoms. This forum brings together policymakers, researchers, civil society and industry to test whether age limits can be enforced in practice, how age verification would operate, and what else could make platforms safer: better design, more transparent recommender systems and stronger digital literacy. Sponsored by: The European Liberal Forum and EPICENTER Media ",
-      "sponsors": [
-        {
-          "name": "European Liberal Forum",
-          "role": "Sponsored by",
-          "source_url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
-          "extraction": "rapporteur-text",
-          "confidence": "high"
-        },
-        {
-          "name": "EPICENTER",
-          "role": "Sponsored by",
-          "source_url": "https://events.rapporteur.com/event/info/u15-social-media-forum-beyond-prohibition-would-a-social-media-ban-save-our-children/",
-          "extraction": "rapporteur-text",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "9452c07683506993"
     },
     {
       "organization": "The Parliament",
@@ -1837,38 +1590,6 @@
       "id": "f9485ff70a3fba11"
     },
     {
-      "organization": "POLITICO",
-      "title": "POLITICO Health Care Summit 2026",
-      "date": "2026-12-01",
-      "date_text": "1–2 December 2026",
-      "end_date": "2026-12-02",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Health",
-      "url": "https://www.politico.eu/health-care-summit-2026/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        },
-        {
-          "name": "EFPIA",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8c798c8412cf3203"
-    },
-    {
       "organization": "Rapporteur",
       "title": "Media Partnership: The Resilience of the Future Tax Base, and Tax & Circular Economy Symposium",
       "date": "2026-12-01",
@@ -2139,31 +1860,6 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Insects for Europe: A blueprint for EU leadership in a circular bioeconomy",
-      "date": "2026-12-08",
-      "date_text": "December 8, 2026",
-      "end_date": "2026-12-08",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/insects-for-europe-a-blueprint-for-eu-leadership-in-a-circular-bioeconomy/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Ipiff",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/insects-for-europe-a-blueprint-for-eu-leadership-in-a-circular-bioeconomy/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "3953c20d36959c04"
-    },
-    {
-      "organization": "The Parliament",
       "title": "The Year Ahead",
       "date": "2026-12-08",
       "date_text": "December 8, 2026",
@@ -2190,7 +1886,7 @@
       "venue": "",
       "category": "Technology, Digital, Economy",
       "url": "https://events.rapporteur.com/event/info/media-partnership-sovereignty-through-partnership-trusted-technology-in-an-interconnected-world/",
-      "description": "watch livestream HERE Europe is entering an important phase in the debate over technology sovereignty. As the European Union seeks to strengthen its security, economic resilience, and AI competitiveness, policymakers are considering how Europe can exercise greater control over critical technologies, infrastructure, and data. At the same time, cloud computing, AI, and other advanced technologies are increasingly global in their development and deployment, making openness, competition, and international partnerships crucial components of Europe’s ability to innovate and scale. Sovereignty Through Partnership: Trusted Technology in an Interconnected World will take place in Brussels at a pivota",
+      "description": "WATCH THE RECORDING HERE Europe is entering an important phase in the debate over technology sovereignty. As the European Union seeks to strengthen its security, economic resilience, and AI competitiveness, policymakers are considering how Europe can exercise greater control over critical technologies, infrastructure, and data. At the same time, cloud computing, AI, and other advanced technologies are increasingly global in their development and deployment, making openness, competition, and international partnerships crucial components of Europe’s ability to innovate and scale. Sovereignty Through Partnership: Trusted Technology in an Interconnected World will take place in Brussels at a piv",
       "sponsors": [
         {
           "name": "ITI",
@@ -2339,7 +2035,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/media-partnership-powering-europe-baltic-sea-offshore-wind-momentum/",
-      "description": "WATCH THE LIVESTREAM HERE The development of offshore wind in the Baltic Sea is a regional endeavour, extending beyond individual projects and national markets. With estimated offshore wind potential of around 93 GW, the Baltic Sea offers a major opportunity to advance Europe’s energy transition and strengthen energy security. Turning this potential into operational capacity will require cross-border cooperation, strategic partnerships and a resilient energy system. Poland’s plans for up to 18 GW of offshore wind capacity by 2040 are central to this regional ambition. PGE Polska Grupa Energetyczna holds the country’s largest offshore wind development portfolio, with contracts for difference ",
+      "description": "WATCH THE RECORDING HERE The development of offshore wind in the Baltic Sea is a regional endeavour, extending beyond individual projects and national markets. With estimated offshore wind potential of around 93 GW, the Baltic Sea offers a major opportunity to advance Europe’s energy transition and strengthen energy security. Turning this potential into operational capacity will require cross-border cooperation, strategic partnerships and a resilient energy system. Poland’s plans for up to 18 GW of offshore wind capacity by 2040 are central to this regional ambition. PGE Polska Grupa Energetyczna holds the country’s largest offshore wind development portfolio, with contracts for difference s",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -2369,23 +2065,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "ee7b301019c9a659"
-    },
-    {
-      "organization": "POLITICO",
-      "title": "Apero Pro – The Incoming Lithuanian Presidency of the Council of the EU",
-      "date": "2026-12-14",
-      "date_text": "December 14, 2026",
-      "end_date": "",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Agriculture and Food, Technology, Politics",
-      "url": "https://www.politico.eu/event/apero-pro-the-incoming-lithuanian-presidency-of-the-council-of-the-eu/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "1f0d4420bd385d86"
     },
     {
       "organization": "The Parliament",
@@ -2457,7 +2136,7 @@
       "venue": "",
       "category": "Technology, Digital, Economy",
       "url": "https://events.rapporteur.com/event/info/digital-sovereignty-in-the-ai-era-from-control-to-proof/",
-      "description": "REGISTER HERE As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability to provide credible evidence of it when needed. This Rapporteur In-Person Pol",
+      "description": "REGISTER HERE Please note that this event is in-person only and will not be live-streamed. As Europe navigates rapid AI adoption, complex technology supply chains and growing digital dependencies, digital sovereignty has become a strategic priority. Yet sovereignty is emerging as a strategic, technical and regulatory question that goes beyond where data is stored or which jurisdiction applies. IBM’s Digital Sovereignty Index highlights that the real test is whether organisations can demonstrate meaningful control over their technology, data and AI when their dependencies come under pressure. The research also reveals a gap between organisations’ confidence in their control and their ability ",
       "sponsors": [
         {
           "name": "IBM",
