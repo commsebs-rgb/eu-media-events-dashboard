@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-13T20:06:17+00:00",
+  "last_updated_utc": "2026-12-14T22:53:20+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-13"
+    "end": "2028-06-14"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -1622,6 +1622,38 @@
       "id": "f9485ff70a3fba11"
     },
     {
+      "organization": "POLITICO",
+      "title": "POLITICO Health Care Summit 2026",
+      "date": "2026-12-01",
+      "date_text": "1–2 December 2026",
+      "end_date": "2026-12-02",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Health",
+      "url": "https://www.politico.eu/health-care-summit-2026/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [
+        {
+          "name": "MedTech Europe",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        },
+        {
+          "name": "EFPIA",
+          "role": "Partner",
+          "source_url": "https://www.politico.eu/health-care-summit-2026/",
+          "extraction": "known-official-page",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "8c798c8412cf3203"
+    },
+    {
       "organization": "Rapporteur",
       "title": "Media Partnership: The Resilience of the Future Tax Base, and Tax & Circular Economy Symposium",
       "date": "2026-12-01",
@@ -2067,7 +2099,7 @@
       "venue": "",
       "category": "Agriculture and Food, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/food-additives-under-the-microscope-lessons-from-the-eu-sweetener-re-evaluations/",
-      "description": "WACTH LIVESTREAM The European Union's food additive re-evaluation programme is entering its final phase for low and no-calorie sweeteners. Over the past decade, the European Food Safety Authority (EFSA) has undertaken extensive reviews of authorised sweeteners, applying evolving scientific methodologies and increasingly robust risk assessment practices as part of a broader programme to re-evaluate food additives used across the EU. These assessments have provided valuable insights into how science informs regulatory decision-making and how risk assessment frameworks adapt to new evidence and methodological advances. Low and no-calorie sweeteners have been among the most closely scrutinised f",
+      "description": "WACTH the recording The European Union's food additive re-evaluation programme is entering its final phase for low and no-calorie sweeteners. Over the past decade, the European Food Safety Authority (EFSA) has undertaken extensive reviews of authorised sweeteners, applying evolving scientific methodologies and increasingly robust risk assessment practices as part of a broader programme to re-evaluate food additives used across the EU. These assessments have provided valuable insights into how science informs regulatory decision-making and how risk assessment frameworks adapt to new evidence and methodological advances. Low and no-calorie sweeteners have been among the most closely scrutinise",
       "sponsors": [
         {
           "name": "ISA",
@@ -2238,7 +2270,7 @@
       "date": "2027-01-26",
       "date_text": "January 26, 2027",
       "end_date": "2027-01-26",
-      "time_text": "8:00 am",
+      "time_text": "1:00 pm",
       "city": "Brussels",
       "venue": "European Parliament, Brussels",
       "category": "Policy Events",
@@ -2280,13 +2312,28 @@
       "date": "2027-01-27",
       "date_text": "January 27, 2027",
       "end_date": "2027-01-27",
-      "time_text": "6:30 pm",
+      "time_text": "7:30 pm",
       "city": "Brussels",
       "venue": "European Parliament, Brussels",
       "category": "Awards",
       "url": "https://events.theparliamentmagazine.eu/event/apa-awards-2027/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Herbalife",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards-2027/",
+          "extraction": "auto-section-logo",
+          "confidence": "high"
+        },
+        {
+          "name": "Microsoft",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/apa-awards-2027/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "3cd5b0e231869a2e"
@@ -2553,7 +2600,15 @@
       "category": "Summits",
       "url": "https://events.theparliamentmagazine.eu/event/european-investment-forum/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
+      "sponsors": [
+        {
+          "name": "Christinageorgaki",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/european-investment-forum/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
       "confidence": "high",
       "source_official": true,
       "id": "26d0901736c69d50"
