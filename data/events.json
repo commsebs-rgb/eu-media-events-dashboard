@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-14T22:53:20+00:00",
+  "last_updated_utc": "2026-12-16T01:23:23+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-14"
+    "end": "2028-06-16"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -1622,38 +1622,6 @@
       "id": "f9485ff70a3fba11"
     },
     {
-      "organization": "POLITICO",
-      "title": "POLITICO Health Care Summit 2026",
-      "date": "2026-12-01",
-      "date_text": "1–2 December 2026",
-      "end_date": "2026-12-02",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Health",
-      "url": "https://www.politico.eu/health-care-summit-2026/",
-      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
-      "sponsors": [
-        {
-          "name": "MedTech Europe",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        },
-        {
-          "name": "EFPIA",
-          "role": "Partner",
-          "source_url": "https://www.politico.eu/health-care-summit-2026/",
-          "extraction": "known-official-page",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "8c798c8412cf3203"
-    },
-    {
       "organization": "Rapporteur",
       "title": "Media Partnership: The Resilience of the Future Tax Base, and Tax & Circular Economy Symposium",
       "date": "2026-12-01",
@@ -1746,7 +1714,7 @@
       "venue": "",
       "category": "Awards, Energy and Environment, Technology",
       "url": "https://events.rapporteur.com/event/info/europes-refining-and-fuel-manufacturing-sector-competitiveness-decarbonisation-and-strategic-resilience/",
-      "description": "WAtch livestream HERE Europe’s ability to compete globally increasingly depends on how effectively it aligns industrial competitiveness with climate and energy objectives, as reflected in initiatives such as the European Green Deal, Fit for 55, REPowerEU and the Clean Industrial Deal. Within this framework, the role of the refining and fuel manufacturing sector remains debated. While some see it as gradually phasing down as the energy system becomes electrified, others consider it will remain essential for the decarbonisation of heavy duty/long distance transports and many manufacturing processes. The sector is also deeply integrated into Europe’s industrial value chains, supplying not only ",
+      "description": "WAtch the recording here Europe’s ability to compete globally increasingly depends on how effectively it aligns industrial competitiveness with climate and energy objectives, as reflected in initiatives such as the European Green Deal, Fit for 55, REPowerEU and the Clean Industrial Deal. Within this framework, the role of the refining and fuel manufacturing sector remains debated. While some see it as gradually phasing down as the energy system becomes electrified, others consider it will remain essential for the decarbonisation of heavy duty/long distance transports and many manufacturing processes. The sector is also deeply integrated into Europe’s industrial value chains, supplying not on",
       "sponsors": [
         {
           "name": "FuelsEurope",
@@ -1827,7 +1795,7 @@
       "venue": "",
       "category": "Economy and Jobs, Technology, Digital",
       "url": "https://events.rapporteur.com/event/info/how-can-the-revised-eu-standardisation-regulation-strengthen-europes-future-competitiveness/",
-      "description": "We have now reached full in-person capacity and are no longer able to accomodate further registrations. Please note that this event is in-person only and will not be livestreamed. European standards are a key component of the Single Market. They support innovation, market access, and the implementation of EU legislation by translating policy objectives into practical technical solutions. As the EU seeks to strengthen its competitiveness, leadership, and technological sovereignty, policymakers are reviewing the Standardisation Regulation 1025/2012 as part of the broader European Product Act package, alongside revisions to the New Legislative Framework and the Market Surveillance Regulation. T",
+      "description": "European standards are a key component of the Single Market. They support innovation, market access, and the implementation of EU legislation by translating policy objectives into practical technical solutions. As the EU seeks to strengthen its competitiveness, leadership, and technological sovereignty, policymakers are reviewing the Standardisation Regulation 1025/2012 as part of the broader European Product Act package, alongside revisions to the New Legislative Framework and the Market Surveillance Regulation. The debate comes at a pivotal moment where standardisation is moving from a technical policy file to a strategic question for Europe’s industrial future. The revised Regulation offe",
       "sponsors": [
         {
           "name": "CEN-CENELEC",
@@ -2548,6 +2516,23 @@
     },
     {
       "organization": "The Parliament",
+      "title": "International Women’s Day Talks 2027",
+      "date": "2027-03-03",
+      "date_text": "March 3, 2027",
+      "end_date": "2027-03-03",
+      "time_text": "8:00 am",
+      "city": "Brussels",
+      "venue": "European Parliament, Brussels",
+      "category": "Policy Events, Summits, PM+ Talks",
+      "url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2027/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "a110acbd1bc88f60"
+    },
+    {
+      "organization": "The Parliament",
       "title": "Digital and AI Summit 2027",
       "date": "2027-03-16",
       "date_text": "March 16, 2027",
@@ -2574,8 +2559,8 @@
     {
       "organization": "Rapporteur",
       "title": "Agrifood Policy Conference 2027",
-      "date": "2027-03-18",
-      "date_text": "18-03-2027",
+      "date": "2027-04-07",
+      "date_text": "07-04-2027",
       "end_date": "",
       "time_text": "",
       "city": "Provided upon registration",
@@ -2586,7 +2571,7 @@
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
-      "id": "024ccca66aa6c743"
+      "id": "1e0aa088554a431f"
     },
     {
       "organization": "The Parliament",
