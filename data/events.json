@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-17T11:50:48+00:00",
+  "last_updated_utc": "2026-12-18T11:31:05+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-17"
+    "end": "2028-06-18"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -24,87 +24,6 @@
     "Sponsor confidence is high for manual entries, medium for labelled text/logo extraction, and low for affiliation/programme inference."
   ],
   "events": [
-    {
-      "organization": "Friends of Europe",
-      "title": "Energy and Climate Summit 2026",
-      "date": "2026-01-07",
-      "date_text": "2026-07-01T18:00:00+00:00",
-      "end_date": "",
-      "time_text": "09:15 ",
-      "city": "Brussels",
-      "venue": "",
-      "category": "Climate, Energy & Natural Resources",
-      "url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
-      "sponsors": [
-        {
-          "name": "ENGIE",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "European Investment Bank",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "European Space Agency",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "Google",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "International Road Transport Union (IRU)",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "Microsoft",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "Redeia",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "Umicore",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "JDFOE",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/energy-geopolitics-and-europes-strategic-transition/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "6d33a04644738ab7"
-    },
     {
       "organization": "Friends of Europe",
       "title": "From satellites to policy: how Copernicus can support sustainable agriculture, forests and climate resilience",
@@ -1901,38 +1820,6 @@
       "id": "b1873fc06ef871fe"
     },
     {
-      "organization": "Friends of Europe",
-      "title": "Innovation, adaptation and the future force: translating Ukraine’s lessons for NATO",
-      "date": "2026-12-10",
-      "date_text": "2026-10-12T16:00:00+00:00",
-      "end_date": "",
-      "time_text": "",
-      "city": "Online",
-      "venue": "",
-      "category": "Peace, Security & Defence",
-      "url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
-      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
-      "sponsors": [
-        {
-          "name": "Jacques Delors Friends of Europe Foundation",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "MINDS",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/innovation-adaptation-and-the-future-force/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "cbfbcf9b98d94546"
-    },
-    {
       "organization": "Rapporteur",
       "title": "Delivering 'clean ammonia' - Making EU climate and energy policy fit-for-purpose",
       "date": "2026-12-10",
@@ -2085,7 +1972,7 @@
       "venue": "",
       "category": "Euronews Events",
       "url": "https://events.euronews.com/davos2027/",
-      "description": "Euronews House Davos 2027 When: 18-22 January, 2027 Where: Davos Platz Promenade As the world comes together in Davos, Euronews brings Europe and the world into conversation The Euronews House Davos is a space for meaningful dialogue, thought-provoking debate and conversations with the people shaping our future. For an entire week, Euronews will bring together decision-makers, business leaders, policymakers, innovators and thought leaders to explore the issues defining Europe and the world. One shared ambition: impactful conversation to shape a better future. Whether you want to bring your own event to Davos with Euronews or join one of our conversations , there are two ways to be part of th",
+      "description": "Euronews House Davos 2027 When: 18-22 January, 2027 Where: Davos Platz Promenade As the world comes together in Davos, Euronews brings Europe and the world into conversation The Euronews House Davos is a space for meaningful dialogue, thought-provoking debate and conversations with the people shaping our future. For an entire week, Euronews will bring together decision-makers, business leaders, policymakers, innovators and thought leaders to explore the issues defining Europe and the world. One shared ambition: impactful conversation to shape a better future. Whether you want to bring your own event to Davos with Euronews or join one of our conversations, there are two ways to be part of the",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -2102,7 +1989,7 @@
       "venue": "",
       "category": "Euronews Events",
       "url": "https://events.euronews.com/roadtodavos2027/",
-      "description": "Morocco NOW: Road to Davos 2027 When: Tuesday, 19 January 2027 Time: 4:00 pm - 6:30 pm Where: Euronews House Davos Promenade 50 7270 Davos Platz Switzerland Join AMDIE (Moroccan Agency for Investment and Export Development) and Euronews in Davos for an exclusive executive discussion bringing together senior government representatives , international business leaders and investors . As global economic dynamics evolve , the discussion will explore Morocco's growing role as a strategic investment destination, its industrial development ambitions and the opportunities for international partnerships and sustainable growth. The event will offer valuable insights into the future of global investmen",
+      "description": "Morocco NOW: Road to Davos 2027 When: Tuesday, 19 January 2027 Time: 4:00 pm - 6:30 pm Where: Euronews House Davos Promenade 50 7270 Davos Platz Switzerland Join AMDIE (Moroccan Agency for Investment and Export Development) and Euronews in Davos for an exclusive executive discussion bringing together senior government representatives, international business leaders and investors. As global economic dynamics evolve, the discussion will explore Morocco's growing role as a strategic investment destination, its industrial development ambitions and the opportunities for international partnerships and sustainable growth. The event will offer valuable insights into the future of global investment a",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
@@ -2185,20 +2072,20 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Rare Diseases Roadshow 2027",
+      "title": "Rare Diseases Roadshow: France",
       "date": "2027-01-26",
       "date_text": "January 26, 2027",
-      "end_date": "2027-06-01",
+      "end_date": "2027-01-26",
       "time_text": "",
-      "city": "Brussels",
-      "venue": "",
+      "city": "Paris",
+      "venue": "Sénat – Palais du Luxembourg",
       "category": "Summits",
-      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-roadshow/",
+      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-roadshow-france/",
       "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
-      "id": "4e1e52dd48c28f1b"
+      "id": "67f7d7f1a6b6d489"
     },
     {
       "organization": "The Parliament",
@@ -2365,6 +2252,13 @@
           "confidence": "high"
         },
         {
+          "name": "Rpeurope",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        },
+        {
           "name": "Unesda",
           "role": "Partner",
           "source_url": "https://events.theparliamentmagazine.eu/event/circular-economy-forum-2/",
@@ -2496,6 +2390,23 @@
     },
     {
       "organization": "Friends of Europe",
+      "title": "Single Market Summit 2027",
+      "date": "2027-06-30",
+      "date_text": "30 Jun 2027",
+      "end_date": "",
+      "time_text": "09:00 ",
+      "city": "",
+      "venue": "",
+      "category": "Scrub through the track",
+      "url": "https://www.friendsofeurope.org/events/single-market-summit-2027/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "12630e50b2e1f2ef"
+    },
+    {
+      "organization": "Friends of Europe",
       "title": "From evidence to action: delivering Europe’s cardiovascular health agenda",
       "date": "2027-08-06",
       "date_text": "2027-06-08T09:30:00+00:00",
@@ -2591,6 +2502,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "1dfc342b6471fe4d"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Energy and Climate Summit 2027",
+      "date": "2027-12-10",
+      "date_text": "2027-10-12T09:30:00+00:00",
+      "end_date": "",
+      "time_text": "09:30 ",
+      "city": "Online",
+      "venue": "",
+      "category": "Climate, Energy & Natural Resources",
+      "url": "https://www.friendsofeurope.org/events/energy-and-climate-summit-2027/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "5489548e3860297b"
     }
   ]
 }
