@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-21T13:11:02+00:00",
+  "last_updated_utc": "2026-12-22T12:51:49+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-21"
+    "end": "2028-06-22"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -444,7 +444,7 @@
       "time_text": "09:00 ",
       "city": "Brussels",
       "venue": "",
-      "category": "Global Europe",
+      "category": "Democracy",
       "url": "https://www.friendsofeurope.org/events/europe-china-forum-2026/",
       "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
       "sponsors": [
@@ -466,6 +466,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "fa1a207f008cc562"
+    },
+    {
+      "organization": "Friends of Europe",
+      "title": "Inside Track: Europe in 2027 – a political and policy outlook",
+      "date": "2026-05-11",
+      "date_text": "2026-11-05T09:00:00+00:00",
+      "end_date": "",
+      "time_text": "17:00 ",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Democracy",
+      "url": "https://www.friendsofeurope.org/events/inside-track-europe-in-2027-a-political-and-policy-outlook/",
+      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "6544bbdd6e0e1e4d"
     },
     {
       "organization": "The Parliament",
@@ -2436,45 +2453,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "12630e50b2e1f2ef"
-    },
-    {
-      "organization": "Friends of Europe",
-      "title": "From evidence to action: delivering Europe’s cardiovascular health agenda",
-      "date": "2027-08-06",
-      "date_text": "2027-06-08T09:30:00+00:00",
-      "end_date": "",
-      "time_text": "19:00 ",
-      "city": "Warsaw",
-      "venue": "",
-      "category": "Health Systems",
-      "url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
-      "description": "Friends of Europe Jacques Delors Friends of EuropeFoundation Main navigation Search Menu",
-      "sponsors": [
-        {
-          "name": "PHSSR",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "AstraZeneca",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        },
-        {
-          "name": "Philips",
-          "role": "Sponsor / partner",
-          "source_url": "https://www.friendsofeurope.org/events/from-evidence-to-action-delivering-europes-cardiovascular-health-agenda/",
-          "extraction": "friends-of-europe-partners-tab",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "0e76a82145dddf4e"
     },
     {
       "organization": "Friends of Europe",
