@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-22T12:51:49+00:00",
+  "last_updated_utc": "2026-12-23T12:26:21+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-22"
+    "end": "2028-06-23"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -747,6 +747,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "231d12a9c18ca3f1"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Pro Roundtable – Energy and Climate",
+      "date": "2026-08-12",
+      "date_text": "2026-12-08T08:30:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Energy",
+      "url": "https://www.politico.eu/event/pro-roundtable-energy-and-climate/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "3cf9723478a1158a"
     },
     {
       "organization": "Euronews",
@@ -1986,6 +2003,74 @@
       "id": "ee7b301019c9a659"
     },
     {
+      "organization": "POLITICO",
+      "title": "Apero Pro – The Incoming Lithuanian Presidency of the Council of the EU",
+      "date": "2026-12-14",
+      "date_text": "December 14, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/apero-pro-the-incoming-lithuanian-presidency-of-the-council-of-the-eu/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "1f0d4420bd385d86"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO Pro Petit-Déjeuner – Tech",
+      "date": "2026-12-15",
+      "date_text": "December 15, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/politico-pro-petit-dejeuner-tech-2/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "4de3c4c2e90c87ed"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Pro Roundtable – Health Care",
+      "date": "2026-12-15",
+      "date_text": "December 15, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Health",
+      "url": "https://www.politico.eu/event/pro-roundtable-health-care/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "466de8193522f764"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Pro Briefing – Burnham’s 10-year plan: what to expect – The recording",
+      "date": "2026-12-16",
+      "date_text": "December 16, 2026",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Digital",
+      "url": "https://www.politico.eu/event/burnhams-10-year-plan-what-to-expect/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "109528e94b0ee962"
+    },
+    {
       "organization": "The Parliament",
       "title": "Closing the competitiveness gap: Strengthening Trade Enforcement at Home and Abroad",
       "date": "2027-01-12",
@@ -2009,6 +2094,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "ae7729a465f1895d"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Pro Roundtable – Trade",
+      "date": "2027-01-14",
+      "date_text": "January 14, 2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Trade",
+      "url": "https://www.politico.eu/event/pro-roundtable-trade-4/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "dc02e8e07d628350"
     },
     {
       "organization": "Euronews",
@@ -2043,6 +2145,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "da056d4ae9690abf"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO PRO Petit-Déjeuner Cluster17: Identités de marques et risques réputationnels dans une société polarisée",
+      "date": "2027-01-19",
+      "date_text": "January 19, 2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/politico-pro-petit-dejeuner-cluster17-identites-de-marques-et-risques-reputationnels-dans-une-societe-polarisee/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "46702d0ac010c80c"
     },
     {
       "organization": "Rapporteur",
@@ -2167,6 +2286,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "3cd5b0e231869a2e"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "Pro Roundtable – Competition & Industrial Policy",
+      "date": "2027-01-28",
+      "date_text": "January 28, 2027",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/pro-roundtable-competition-industrial-policy-2/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "5b0e050f155541ab"
     },
     {
       "organization": "Friends of Europe",
@@ -2512,6 +2648,23 @@
       "confidence": "high",
       "source_official": true,
       "id": "1dfc342b6471fe4d"
+    },
+    {
+      "organization": "POLITICO",
+      "title": "POLITICO Pro Petit-Déjeuner – Présidentielle 2027 : les trois tests du début de campagne",
+      "date": "2027-12-01",
+      "date_text": "2027-01-12T08:15:00+00:00",
+      "end_date": "",
+      "time_text": "",
+      "city": "Brussels",
+      "venue": "",
+      "category": "Agriculture and Food, Technology, Politics",
+      "url": "https://www.politico.eu/event/politico-pro-petit-dejeuner-presidentielle-le-point-sur-la-campagne-a-moins-de-5-mois-du-premier-tour/",
+      "description": "Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie & Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie & Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie & KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Pla",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "cc99b82734b6f682"
     },
     {
       "organization": "Friends of Europe",
