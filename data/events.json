@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-23T12:26:21+00:00",
+  "last_updated_utc": "2026-12-24T12:35:14+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-23"
+    "end": "2028-06-24"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -2131,7 +2131,7 @@
     },
     {
       "organization": "Euronews",
-      "title": "Morocco NOW: Road to Davos 2027",
+      "title": "INVESTING IN MOROCCO: DAVOS 2027",
       "date": "2027-01-19",
       "date_text": "19 January 2027",
       "end_date": "",
@@ -2140,11 +2140,11 @@
       "venue": "",
       "category": "Euronews Events",
       "url": "https://events.euronews.com/roadtodavos2027/",
-      "description": "Morocco NOW: Road to Davos 2027 When: Tuesday, 19 January 2027 Time: 4:00 pm - 6:30 pm Where: Euronews House Davos Promenade 50 7270 Davos Platz Switzerland Join AMDIE (Moroccan Agency for Investment and Export Development) and Euronews in Davos for an exclusive executive discussion bringing together senior government representatives, international business leaders and investors. As global economic dynamics evolve, the discussion will explore Morocco's growing role as a strategic investment destination, its industrial development ambitions and the opportunities for international partnerships and sustainable growth. The event will offer valuable insights into the future of global investment a",
+      "description": "INVESTING IN MOROCCO: DAVOS 2027 When: Tuesday, 19 January 2027 Time: 4:00 pm - 6:30 pm Where: Euronews House Davos Promenade 50 7270 Davos Platz Switzerland Join AMDIE (Moroccan Agency for Investment and Export Development) and Euronews in Davos for an exclusive executive discussion bringing together senior government representatives, international business leaders and investors. As global economic dynamics evolve, the discussion will explore Morocco's growing role as a strategic investment destination, its industrial development ambitions and the opportunities for international partnerships and sustainable growth. The event will offer valuable insights into the future of global investment ",
       "sponsors": [],
       "confidence": "high",
       "source_official": true,
-      "id": "da056d4ae9690abf"
+      "id": "d12cb2131c060f29"
     },
     {
       "organization": "POLITICO",
