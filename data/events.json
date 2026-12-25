@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-24T12:35:14+00:00",
+  "last_updated_utc": "2026-12-25T12:21:17+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-24"
+    "end": "2028-06-25"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -2471,6 +2471,31 @@
       "confidence": "high",
       "source_official": true,
       "id": "a110acbd1bc88f60"
+    },
+    {
+      "organization": "The Parliament",
+      "title": "Meeting the AI Safety Moment: Keeping Children Safe in the Age of AI",
+      "date": "2027-03-09",
+      "date_text": "March 9, 2027",
+      "end_date": "2027-03-09",
+      "time_text": "6:30 pm",
+      "city": "Strasbourg",
+      "venue": "European Parliament, Strasbourg",
+      "category": "Policy Events",
+      "url": "https://events.theparliamentmagazine.eu/event/meeting-the-ai-safety-moment-keeping-children-safe-in-the-age-of-ai/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [
+        {
+          "name": "Microsoft",
+          "role": "Partner",
+          "source_url": "https://events.theparliamentmagazine.eu/event/meeting-the-ai-safety-moment-keeping-children-safe-in-the-age-of-ai/",
+          "extraction": "auto-section-link-domain",
+          "confidence": "high"
+        }
+      ],
+      "confidence": "high",
+      "source_official": true,
+      "id": "89b373402df620fe"
     },
     {
       "organization": "The Parliament",
