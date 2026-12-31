@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-28T14:28:04+00:00",
+  "last_updated_utc": "2026-12-31T13:14:42+00:00",
   "date_window": {
     "start": "2026-01-01",
-    "end": "2028-06-28"
+    "end": "2028-07-01"
   },
   "official_sources": [
     "https://www.politico.eu/events/",
@@ -1229,31 +1229,6 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Energy Infrastructure for Europe’s Next Decade: Delivering Decarbonisation, Competitiveness and Resilience through the Mediterranean",
-      "date": "2026-11-17",
-      "date_text": "November 17, 2026",
-      "end_date": "2026-11-17",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/infrastructure-for-europes-next-decade-delivering-decarbonisation-competitiveness-and-resilience-through-southeast-europe/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "DESFA",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/infrastructure-for-europes-next-decade-delivering-decarbonisation-competitiveness-and-resilience-through-southeast-europe/",
-          "extraction": "auto-section-logo",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "dc9687144b9fc867"
-    },
-    {
-      "organization": "The Parliament",
       "title": "Startup Acquisitions and European Growth: The Role of M&A in Scaling Companies",
       "date": "2026-11-17",
       "date_text": "November 17, 2026",
@@ -1803,31 +1778,6 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Insects for Europe: A blueprint for EU leadership in a circular bioeconomy",
-      "date": "2026-12-08",
-      "date_text": "December 8, 2026",
-      "end_date": "2026-12-08",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/insects-for-europe-a-blueprint-for-eu-leadership-in-a-circular-bioeconomy/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Ipiff",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/insects-for-europe-a-blueprint-for-eu-leadership-in-a-circular-bioeconomy/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "3953c20d36959c04"
-    },
-    {
-      "organization": "The Parliament",
       "title": "The Year Ahead",
       "date": "2026-12-08",
       "date_text": "December 8, 2026",
@@ -2240,23 +2190,6 @@
     },
     {
       "organization": "The Parliament",
-      "title": "Rare Diseases Roadshow: France",
-      "date": "2027-01-26",
-      "date_text": "January 26, 2027",
-      "end_date": "2027-01-26",
-      "time_text": "",
-      "city": "Paris",
-      "venue": "Sénat – Palais du Luxembourg",
-      "category": "Summits",
-      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-roadshow-france/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "67f7d7f1a6b6d489"
-    },
-    {
-      "organization": "The Parliament",
       "title": "APA Awards 2027",
       "date": "2027-01-27",
       "date_text": "January 27, 2027",
@@ -2328,23 +2261,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "2e44034ab218616b"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
-      "date": "2027-02-02",
-      "date_text": "February 2, 2027",
-      "end_date": "2027-02-02",
-      "time_text": "8:30 am",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events",
-      "url": "https://events.theparliamentmagazine.eu/event/from-evidence-to-action-at-breakfast-science-innovation-and-europes-health-agenda/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "c297d3e0b4d35f0f"
     },
     {
       "organization": "Friends of Europe",
@@ -2538,31 +2454,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "1e0aa088554a431f"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "European Investment Forum 2027",
-      "date": "2027-04-20",
-      "date_text": "April 20, 2027",
-      "end_date": "2027-04-20",
-      "time_text": "",
-      "city": "Brussels",
-      "venue": "TownHall Europe",
-      "category": "Summits",
-      "url": "https://events.theparliamentmagazine.eu/event/european-investment-forum/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Christinageorgaki",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/european-investment-forum/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "26d0901736c69d50"
     },
     {
       "organization": "The Parliament",
