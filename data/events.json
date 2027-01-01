@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T13:14:42+00:00",
+  "last_updated_utc": "2027-01-01T13:46:44+00:00",
   "date_window": {
     "start": "2026-01-01",
     "end": "2028-07-01"
@@ -246,38 +246,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "14536d781ada4e98"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "International Women’s Day Talks 2026",
-      "date": "2026-03-04",
-      "date_text": "March 4, 2026",
-      "end_date": "2026-03-04",
-      "time_text": "9:00 am",
-      "city": "Brussels",
-      "venue": "TownHall Europe",
-      "category": "Summits",
-      "url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [
-        {
-          "name": "Besins Healthcare",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        },
-        {
-          "name": "Abbvie",
-          "role": "Partner",
-          "source_url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2/",
-          "extraction": "auto-section-link-domain",
-          "confidence": "high"
-        }
-      ],
-      "confidence": "high",
-      "source_official": true,
-      "id": "e3df981a963a0215"
     },
     {
       "organization": "Friends of Europe",
@@ -2190,6 +2158,23 @@
     },
     {
       "organization": "The Parliament",
+      "title": "Rare Diseases Roadshow: France",
+      "date": "2027-01-26",
+      "date_text": "January 26, 2027",
+      "end_date": "2027-01-26",
+      "time_text": "",
+      "city": "Paris",
+      "venue": "Sénat – Palais du Luxembourg",
+      "category": "Summits",
+      "url": "https://events.theparliamentmagazine.eu/event/rare-diseases-roadshow-france/",
+      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
+      "sponsors": [],
+      "confidence": "high",
+      "source_official": true,
+      "id": "67f7d7f1a6b6d489"
+    },
+    {
+      "organization": "The Parliament",
       "title": "APA Awards 2027",
       "date": "2027-01-27",
       "date_text": "January 27, 2027",
@@ -2370,23 +2355,6 @@
       "confidence": "high",
       "source_official": true,
       "id": "59c05f901bc47249"
-    },
-    {
-      "organization": "The Parliament",
-      "title": "International Women’s Day Talks 2027",
-      "date": "2027-03-03",
-      "date_text": "March 3, 2027",
-      "end_date": "2027-03-03",
-      "time_text": "8:00 am",
-      "city": "Brussels",
-      "venue": "European Parliament, Brussels",
-      "category": "Policy Events, Summits, PM+ Talks",
-      "url": "https://events.theparliamentmagazine.eu/event/international-womens-day-talks-2027/",
-      "description": "Home Policy Events Summits PM+ Talks Awards About Us Partnership PARTNER WITH US PM+ MEMBERSHIP The Parliament",
-      "sponsors": [],
-      "confidence": "high",
-      "source_official": true,
-      "id": "a110acbd1bc88f60"
     },
     {
       "organization": "The Parliament",
